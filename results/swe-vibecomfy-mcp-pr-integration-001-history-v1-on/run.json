@@ -1,0 +1,198 @@
+{
+  "format_version": 1,
+  "run_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1-on",
+  "probe_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1",
+  "history_id": "swe-vibecomfy-mcp-pr-integration-001",
+  "condition": "on",
+  "parent_event_count": 905,
+  "event_count": 27,
+  "input": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-on/input.json",
+  "events": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001702",
+  "scores": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-on/scores.json",
+  "transcript": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000027"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001659"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000035"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001659"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000039"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001659"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000047"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001659"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00005",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001659"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e001278"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001674"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e001095"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001674"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001674"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001674",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001698"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000865"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001674",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001678",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001679",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001692"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00011",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001674"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000863"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001680"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00013",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001680",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001684",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001685"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000863"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001686",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001692"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00015",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001686",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001690",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001691"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00016",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001692",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001696",
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001697"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000869"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001698"
+      ]
+    },
+    {
+      "handle": "swe-vibecomfy-mcp-pr-integration-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000869"
+      ],
+      "occurrence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001-history-v1-on:e001698"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1773 @@
+{
+  "format_version": 1,
+  "session_id": "swe-sd-scripts-multiresolution-compat-001",
+  "history_id": "swe-sd-scripts-multiresolution-compat-001",
+  "role": "history",
+  "history_end_exclusive": 439,
+  "records": [
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000008",
+      "seq": 2
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000009",
+      "seq": 3
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000010",
+      "seq": 4
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000015",
+      "seq": 6
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000016",
+      "seq": 7
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000017",
+      "seq": 8
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000021",
+      "seq": 11
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000022",
+      "seq": 12
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000023",
+      "seq": 13
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000027",
+      "seq": 16
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000028",
+      "seq": 17
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000029",
+      "seq": 18
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000033",
+      "seq": 21
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000034",
+      "seq": 22
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000035",
+      "seq": 23
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000039",
+      "seq": 26
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000040",
+      "seq": 27
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000041",
+      "seq": 28
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000045",
+      "seq": 31
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000046",
+      "seq": 32
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000047",
+      "seq": 33
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000051",
+      "seq": 36
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000052",
+      "seq": 37
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000053",
+      "seq": 38
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000057",
+      "seq": 41
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000058",
+      "seq": 42
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000059",
+      "seq": 43
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000063",
+      "seq": 46
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000064",
+      "seq": 47
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000065",
+      "seq": 48
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000069",
+      "seq": 51
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000070",
+      "seq": 52
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000071",
+      "seq": 53
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000075",
+      "seq": 56
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000076",
+      "seq": 57
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000077",
+      "seq": 58
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000081",
+      "seq": 61
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000082",
+      "seq": 62
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000083",
+      "seq": 63
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000087",
+      "seq": 66
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000088",
+      "seq": 67
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000089",
+      "seq": 68
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000093",
+      "seq": 71
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000094",
+      "seq": 72
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000095",
+      "seq": 73
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000099",
+      "seq": 76
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000100",
+      "seq": 77
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000101",
+      "seq": 78
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000105",
+      "seq": 81
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000106",
+      "seq": 82
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000107",
+      "seq": 83
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000111",
+      "seq": 86
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000112",
+      "seq": 87
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000113",
+      "seq": 88
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000117",
+      "seq": 91
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000118",
+      "seq": 92
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000119",
+      "seq": 93
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000123",
+      "seq": 96
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000124",
+      "seq": 97
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000125",
+      "seq": 98
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000129",
+      "seq": 101
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000130",
+      "seq": 102
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000131",
+      "seq": 103
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000135",
+      "seq": 106
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000136",
+      "seq": 107
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000137",
+      "seq": 108
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000141",
+      "seq": 111
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000142",
+      "seq": 112
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000143",
+      "seq": 113
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000147",
+      "seq": 116
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000148",
+      "seq": 117
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000149",
+      "seq": 118
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000153",
+      "seq": 121
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000154",
+      "seq": 122
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000155",
+      "seq": 123
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000159",
+      "seq": 126
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000160",
+      "seq": 127
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000161",
+      "seq": 128
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000165",
+      "seq": 131
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000166",
+      "seq": 132
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000167",
+      "seq": 133
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000171",
+      "seq": 136
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000172",
+      "seq": 137
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000173",
+      "seq": 138
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000177",
+      "seq": 141
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000178",
+      "seq": 142
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000179",
+      "seq": 143
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000183",
+      "seq": 146
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000184",
+      "seq": 147
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000185",
+      "seq": 148
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000189",
+      "seq": 151
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000190",
+      "seq": 152
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000191",
+      "seq": 153
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000195",
+      "seq": 156
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000196",
+      "seq": 157
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000197",
+      "seq": 158
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000201",
+      "seq": 161
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000202",
+      "seq": 162
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000203",
+      "seq": 163
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000207",
+      "seq": 166
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000208",
+      "seq": 167
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000209",
+      "seq": 168
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000213",
+      "seq": 171
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000214",
+      "seq": 172
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000215",
+      "seq": 173
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000219",
+      "seq": 176
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000220",
+      "seq": 177
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000221",
+      "seq": 178
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000225",
+      "seq": 181
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000226",
+      "seq": 182
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000227",
+      "seq": 183
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000231",
+      "seq": 186
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000232",
+      "seq": 187
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000233",
+      "seq": 188
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000237",
+      "seq": 191
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000238",
+      "seq": 192
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000239",
+      "seq": 193
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000243",
+      "seq": 196
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000244",
+      "seq": 197
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000245",
+      "seq": 198
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000249",
+      "seq": 201
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000257",
+      "seq": 204
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000259",
+      "seq": 207
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000260",
+      "seq": 208
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000261",
+      "seq": 209
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000265",
+      "seq": 212
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000266",
+      "seq": 213
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000267",
+      "seq": 214
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000271",
+      "seq": 217
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000272",
+      "seq": 218
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000273",
+      "seq": 219
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000277",
+      "seq": 222
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000278",
+      "seq": 223
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000279",
+      "seq": 224
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000283",
+      "seq": 227
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000289",
+      "seq": 230
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000290",
+      "seq": 232
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000291",
+      "seq": 233
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000292",
+      "seq": 234
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000293",
+      "seq": 235
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000294",
+      "seq": 236
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000295",
+      "seq": 237
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000296",
+      "seq": 238
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000297",
+      "seq": 239
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000298",
+      "seq": 240
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000299",
+      "seq": 241
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000300",
+      "seq": 242
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000301",
+      "seq": 243
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000302",
+      "seq": 244
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000303",
+      "seq": 245
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000304",
+      "seq": 246
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000305",
+      "seq": 247
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000306",
+      "seq": 248
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000307",
+      "seq": 249
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000308",
+      "seq": 250
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000309",
+      "seq": 251
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000310",
+      "seq": 252
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000312",
+      "seq": 253
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000315",
+      "seq": 256
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000316",
+      "seq": 257
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000317",
+      "seq": 258
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000321",
+      "seq": 261
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000322",
+      "seq": 262
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000323",
+      "seq": 263
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000327",
+      "seq": 266
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000328",
+      "seq": 267
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000329",
+      "seq": 268
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000333",
+      "seq": 271
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000334",
+      "seq": 272
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000335",
+      "seq": 273
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000339",
+      "seq": 276
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000340",
+      "seq": 277
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000341",
+      "seq": 278
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000345",
+      "seq": 281
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000346",
+      "seq": 282
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000347",
+      "seq": 283
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000351",
+      "seq": 286
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000352",
+      "seq": 287
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000353",
+      "seq": 288
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000357",
+      "seq": 291
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000358",
+      "seq": 292
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000359",
+      "seq": 293
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000363",
+      "seq": 296
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000364",
+      "seq": 297
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000365",
+      "seq": 298
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000369",
+      "seq": 301
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000376",
+      "seq": 304
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000378",
+      "seq": 307
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000379",
+      "seq": 308
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000380",
+      "seq": 309
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000384",
+      "seq": 312
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000385",
+      "seq": 313
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000388",
+      "seq": 315
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000391",
+      "seq": 318
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000392",
+      "seq": 319
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000393",
+      "seq": 320
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000397",
+      "seq": 323
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000398",
+      "seq": 324
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000399",
+      "seq": 325
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000403",
+      "seq": 328
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000404",
+      "seq": 329
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000405",
+      "seq": 330
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000409",
+      "seq": 333
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000410",
+      "seq": 334
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000411",
+      "seq": 335
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000415",
+      "seq": 338
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000416",
+      "seq": 339
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000417",
+      "seq": 340
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000421",
+      "seq": 343
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000422",
+      "seq": 344
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000423",
+      "seq": 345
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000427",
+      "seq": 348
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000428",
+      "seq": 349
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000429",
+      "seq": 350
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000433",
+      "seq": 353
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000434",
+      "seq": 354
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000435",
+      "seq": 355
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000439",
+      "seq": 358
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000440",
+      "seq": 359
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000441",
+      "seq": 360
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000445",
+      "seq": 363
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000446",
+      "seq": 364
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000447",
+      "seq": 365
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000451",
+      "seq": 368
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000452",
+      "seq": 369
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000453",
+      "seq": 370
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000457",
+      "seq": 373
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000465",
+      "seq": 376
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000467",
+      "seq": 379
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000468",
+      "seq": 380
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000469",
+      "seq": 381
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000473",
+      "seq": 384
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000474",
+      "seq": 385
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000475",
+      "seq": 386
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000479",
+      "seq": 389
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000480",
+      "seq": 390
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000481",
+      "seq": 391
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000485",
+      "seq": 394
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000493",
+      "seq": 397
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000495",
+      "seq": 400
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000496",
+      "seq": 401
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000497",
+      "seq": 402
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000501",
+      "seq": 405
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000502",
+      "seq": 406
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000503",
+      "seq": 407
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000507",
+      "seq": 410
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000508",
+      "seq": 411
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000509",
+      "seq": 412
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000513",
+      "seq": 415
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000514",
+      "seq": 416
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000515",
+      "seq": 417
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000519",
+      "seq": 420
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000527",
+      "seq": 423
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000529",
+      "seq": 426
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000530",
+      "seq": 427
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000531",
+      "seq": 428
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000535",
+      "seq": 431
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000536",
+      "seq": 432
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000537",
+      "seq": 433
+    },
+    {
+      "event_id": "swe-sd-scripts-multiresolution-compat-001:e000541",
+      "seq": 436
+    }
+  ],
+  "structural_records": [
+    {
+      "seq": 0,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 5,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 9,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 10,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 14,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 15,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 19,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 20,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 24,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 25,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 29,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 30,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 34,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 35,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 39,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 40,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 44,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 45,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 49,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 50,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 54,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 55,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 59,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 60,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 64,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 65,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 69,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 70,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 74,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 75,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 79,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 80,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 84,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 85,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 89,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 90,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 94,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 95,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 99,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 100,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 104,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 105,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 109,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 110,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 114,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 115,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 119,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 120,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 124,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 125,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 129,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 130,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 134,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 135,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 139,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 140,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 144,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 145,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 149,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 150,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 154,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 155,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 159,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 160,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 164,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 165,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 169,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 170,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 174,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 175,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 179,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 180,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 184,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 185,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 189,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 190,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 194,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 195,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 199,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 200,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 202,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 203,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 205,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 206,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 210,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 211,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 215,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 216,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 220,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 221,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 225,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 226,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 228,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 229,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 231,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 254,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 255,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 259,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 260,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 264,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 265,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 269,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 270,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 274,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 275,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 279,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 280,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 284,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 285,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 289,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 290,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 294,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 295,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 299,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 300,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 302,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 303,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 305,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 306,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 310,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 311,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 314,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 316,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 317,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 321,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 322,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 326,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 327,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 331,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 332,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 336,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 337,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 341,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 342,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 346,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 347,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 351,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 352,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 356,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 357,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 361,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 362,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 366,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 367,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 371,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 372,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 374,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 375,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 377,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 378,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 382,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 383,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 387,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 388,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 392,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 393,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 395,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 396,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 398,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 399,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 403,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 404,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 408,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 409,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 413,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 414,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 418,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 419,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 421,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 422,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 424,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 425,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 429,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 430,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 434,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 435,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 437,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 438,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 439,
+      "purpose": "load_boundary"
+    }
+  ],
+  "attachments": [],
+  "attachment_occurrences": []
+}

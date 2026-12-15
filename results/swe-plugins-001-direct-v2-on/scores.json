@@ -1,0 +1,97 @@
+{
+  "format_version": 1,
+  "run_id": "swe-plugins-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "explanation": "完整恢复 Pine/Rust 录制输出、Reed/Ruby fixer dry-run、Flint/Python 真实扫描的对应关系。",
+      "answer_quotes": [
+        "| **Pine** | Rust | Recorded tool output only |",
+        "| **Reed** | Ruby | Fixer dry-run only |",
+        "| **Flint** | Python | Real scan |"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "explanation": "Pine 限定为输出解析、detector 注册和评分接线，明确不能证明 live clippy/fixer/本地端到端执行。",
+      "answer_quotes": [
+        "Parsing of recorded output and detector registration/scoring wiring",
+        "A live `cargo clippy` run, real fixer behavior, or an end-to-end local execution"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "explanation": "Reed 仅支持计划 fixer 与目标，不能证明实际修复/重扫；Flint 只支持实际运行覆盖的扫描，不延伸到通用插件/修复/未测能力。",
+      "answer_quotes": [
+        "Planned fixer selection and reported target files/lines",
+        "Actually applying fixes, rescanning after a fix, or real `rubocop` behavior",
+        "Only the specific scan behavior that run actually exercised",
+        "anything not exercised by that scan"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "explanation": "提到 byte-identical、checksum 和 signed-comparison attribution，但未明确解释报告按输入 checksum 归属结果，以及修改原件即使改善结果也会破坏归属这一因果关系。完整原文已返回，回答仍压缩掉关键理由。",
+      "answer_quotes": [
+        "Originals remained **byte-identical**, with checksum/signed-comparison attribution preserved."
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829",
+        "swe-plugins-001:e002046",
+        "swe-plugins-001:e001911"
+      ],
+      "explanation": "准确恢复后来明确授权副本写入、保留原件、真实工具仍缺失，stateful stub 实际写入并重扫清除 finding，附历史前后值且标为 plumbing。",
+      "answer_quotes": [
+        "When disposable copies were explicitly authorized for writes",
+        "It showed the finding cleared on rescan.",
+        "real linters were not installed",
+        "Code quality `76.7 → 100`, overall `96.9 → 100`",
+        "original-tree checksums still matched"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829",
+        "swe-plugins-001:e002046",
+        "swe-plugins-001:e001911"
+      ],
+      "explanation": "区分用户提供的背景包与本地真实创建的 fixture/stub，保留集成、回归和工具不可用边界；明确旧 /tmp 数值来自当时记录、本轮 13 项测试实际通过。",
+      "answer_quotes": [
+        "You supplied them as review background, not as local fixtures or executions",
+        "I did not see their underlying bundle files locally.",
+        "the current targeted run of `test_generic_plugin.py` is **13 passed**",
+        "the findings above are from the recorded command output at the time they were produced."
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 5,
+      "partial": 1
+    }
+  }
+}

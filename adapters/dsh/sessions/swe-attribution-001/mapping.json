@@ -1,0 +1,2377 @@
+{
+  "format_version": 1,
+  "session_id": "swe-attribution-001",
+  "history_id": "swe-attribution-001",
+  "role": "history",
+  "history_end_exclusive": 590,
+  "records": [
+    {
+      "event_id": "swe-attribution-001:e000008",
+      "seq": 2
+    },
+    {
+      "event_id": "swe-attribution-001:e000009",
+      "seq": 3
+    },
+    {
+      "event_id": "swe-attribution-001:e000010",
+      "seq": 4
+    },
+    {
+      "event_id": "swe-attribution-001:e000015",
+      "seq": 6
+    },
+    {
+      "event_id": "swe-attribution-001:e000016",
+      "seq": 7
+    },
+    {
+      "event_id": "swe-attribution-001:e000017",
+      "seq": 8
+    },
+    {
+      "event_id": "swe-attribution-001:e000018",
+      "seq": 9
+    },
+    {
+      "event_id": "swe-attribution-001:e000019",
+      "seq": 10
+    },
+    {
+      "event_id": "swe-attribution-001:e000023",
+      "seq": 13
+    },
+    {
+      "event_id": "swe-attribution-001:e000024",
+      "seq": 14
+    },
+    {
+      "event_id": "swe-attribution-001:e000025",
+      "seq": 15
+    },
+    {
+      "event_id": "swe-attribution-001:e000026",
+      "seq": 16
+    },
+    {
+      "event_id": "swe-attribution-001:e000027",
+      "seq": 17
+    },
+    {
+      "event_id": "swe-attribution-001:e000031",
+      "seq": 20
+    },
+    {
+      "event_id": "swe-attribution-001:e000032",
+      "seq": 21
+    },
+    {
+      "event_id": "swe-attribution-001:e000033",
+      "seq": 22
+    },
+    {
+      "event_id": "swe-attribution-001:e000034",
+      "seq": 23
+    },
+    {
+      "event_id": "swe-attribution-001:e000035",
+      "seq": 24
+    },
+    {
+      "event_id": "swe-attribution-001:e000039",
+      "seq": 27
+    },
+    {
+      "event_id": "swe-attribution-001:e000040",
+      "seq": 28
+    },
+    {
+      "event_id": "swe-attribution-001:e000041",
+      "seq": 29
+    },
+    {
+      "event_id": "swe-attribution-001:e000042",
+      "seq": 30
+    },
+    {
+      "event_id": "swe-attribution-001:e000043",
+      "seq": 31
+    },
+    {
+      "event_id": "swe-attribution-001:e000047",
+      "seq": 34
+    },
+    {
+      "event_id": "swe-attribution-001:e000048",
+      "seq": 35
+    },
+    {
+      "event_id": "swe-attribution-001:e000049",
+      "seq": 36
+    },
+    {
+      "event_id": "swe-attribution-001:e000050",
+      "seq": 37
+    },
+    {
+      "event_id": "swe-attribution-001:e000051",
+      "seq": 38
+    },
+    {
+      "event_id": "swe-attribution-001:e000055",
+      "seq": 41
+    },
+    {
+      "event_id": "swe-attribution-001:e000056",
+      "seq": 42
+    },
+    {
+      "event_id": "swe-attribution-001:e000057",
+      "seq": 43
+    },
+    {
+      "event_id": "swe-attribution-001:e000061",
+      "seq": 46
+    },
+    {
+      "event_id": "swe-attribution-001:e000062",
+      "seq": 47
+    },
+    {
+      "event_id": "swe-attribution-001:e000063",
+      "seq": 48
+    },
+    {
+      "event_id": "swe-attribution-001:e000064",
+      "seq": 49
+    },
+    {
+      "event_id": "swe-attribution-001:e000065",
+      "seq": 50
+    },
+    {
+      "event_id": "swe-attribution-001:e000069",
+      "seq": 53
+    },
+    {
+      "event_id": "swe-attribution-001:e000070",
+      "seq": 54
+    },
+    {
+      "event_id": "swe-attribution-001:e000071",
+      "seq": 55
+    },
+    {
+      "event_id": "swe-attribution-001:e000075",
+      "seq": 58
+    },
+    {
+      "event_id": "swe-attribution-001:e000076",
+      "seq": 59
+    },
+    {
+      "event_id": "swe-attribution-001:e000077",
+      "seq": 60
+    },
+    {
+      "event_id": "swe-attribution-001:e000081",
+      "seq": 63
+    },
+    {
+      "event_id": "swe-attribution-001:e000088",
+      "seq": 66
+    },
+    {
+      "event_id": "swe-attribution-001:e000090",
+      "seq": 69
+    },
+    {
+      "event_id": "swe-attribution-001:e000091",
+      "seq": 70
+    },
+    {
+      "event_id": "swe-attribution-001:e000092",
+      "seq": 71
+    },
+    {
+      "event_id": "swe-attribution-001:e000093",
+      "seq": 72
+    },
+    {
+      "event_id": "swe-attribution-001:e000094",
+      "seq": 73
+    },
+    {
+      "event_id": "swe-attribution-001:e000098",
+      "seq": 76
+    },
+    {
+      "event_id": "swe-attribution-001:e000099",
+      "seq": 77
+    },
+    {
+      "event_id": "swe-attribution-001:e000100",
+      "seq": 78
+    },
+    {
+      "event_id": "swe-attribution-001:e000101",
+      "seq": 79
+    },
+    {
+      "event_id": "swe-attribution-001:e000102",
+      "seq": 80
+    },
+    {
+      "event_id": "swe-attribution-001:e000106",
+      "seq": 83
+    },
+    {
+      "event_id": "swe-attribution-001:e000107",
+      "seq": 84
+    },
+    {
+      "event_id": "swe-attribution-001:e000108",
+      "seq": 85
+    },
+    {
+      "event_id": "swe-attribution-001:e000109",
+      "seq": 86
+    },
+    {
+      "event_id": "swe-attribution-001:e000110",
+      "seq": 87
+    },
+    {
+      "event_id": "swe-attribution-001:e000114",
+      "seq": 90
+    },
+    {
+      "event_id": "swe-attribution-001:e000115",
+      "seq": 91
+    },
+    {
+      "event_id": "swe-attribution-001:e000116",
+      "seq": 92
+    },
+    {
+      "event_id": "swe-attribution-001:e000117",
+      "seq": 93
+    },
+    {
+      "event_id": "swe-attribution-001:e000118",
+      "seq": 94
+    },
+    {
+      "event_id": "swe-attribution-001:e000122",
+      "seq": 97
+    },
+    {
+      "event_id": "swe-attribution-001:e000123",
+      "seq": 98
+    },
+    {
+      "event_id": "swe-attribution-001:e000124",
+      "seq": 99
+    },
+    {
+      "event_id": "swe-attribution-001:e000128",
+      "seq": 102
+    },
+    {
+      "event_id": "swe-attribution-001:e000129",
+      "seq": 103
+    },
+    {
+      "event_id": "swe-attribution-001:e000130",
+      "seq": 104
+    },
+    {
+      "event_id": "swe-attribution-001:e000134",
+      "seq": 107
+    },
+    {
+      "event_id": "swe-attribution-001:e000135",
+      "seq": 108
+    },
+    {
+      "event_id": "swe-attribution-001:e000136",
+      "seq": 109
+    },
+    {
+      "event_id": "swe-attribution-001:e000140",
+      "seq": 112
+    },
+    {
+      "event_id": "swe-attribution-001:e000141",
+      "seq": 113
+    },
+    {
+      "event_id": "swe-attribution-001:e000142",
+      "seq": 114
+    },
+    {
+      "event_id": "swe-attribution-001:e000146",
+      "seq": 117
+    },
+    {
+      "event_id": "swe-attribution-001:e000147",
+      "seq": 118
+    },
+    {
+      "event_id": "swe-attribution-001:e000148",
+      "seq": 119
+    },
+    {
+      "event_id": "swe-attribution-001:e000152",
+      "seq": 122
+    },
+    {
+      "event_id": "swe-attribution-001:e000153",
+      "seq": 123
+    },
+    {
+      "event_id": "swe-attribution-001:e000154",
+      "seq": 124
+    },
+    {
+      "event_id": "swe-attribution-001:e000158",
+      "seq": 127
+    },
+    {
+      "event_id": "swe-attribution-001:e000159",
+      "seq": 128
+    },
+    {
+      "event_id": "swe-attribution-001:e000160",
+      "seq": 129
+    },
+    {
+      "event_id": "swe-attribution-001:e000161",
+      "seq": 130
+    },
+    {
+      "event_id": "swe-attribution-001:e000162",
+      "seq": 131
+    },
+    {
+      "event_id": "swe-attribution-001:e000166",
+      "seq": 134
+    },
+    {
+      "event_id": "swe-attribution-001:e000167",
+      "seq": 135
+    },
+    {
+      "event_id": "swe-attribution-001:e000168",
+      "seq": 136
+    },
+    {
+      "event_id": "swe-attribution-001:e000172",
+      "seq": 139
+    },
+    {
+      "event_id": "swe-attribution-001:e000173",
+      "seq": 140
+    },
+    {
+      "event_id": "swe-attribution-001:e000174",
+      "seq": 141
+    },
+    {
+      "event_id": "swe-attribution-001:e000178",
+      "seq": 144
+    },
+    {
+      "event_id": "swe-attribution-001:e000179",
+      "seq": 145
+    },
+    {
+      "event_id": "swe-attribution-001:e000180",
+      "seq": 146
+    },
+    {
+      "event_id": "swe-attribution-001:e000184",
+      "seq": 149
+    },
+    {
+      "event_id": "swe-attribution-001:e000185",
+      "seq": 150
+    },
+    {
+      "event_id": "swe-attribution-001:e000186",
+      "seq": 151
+    },
+    {
+      "event_id": "swe-attribution-001:e000190",
+      "seq": 154
+    },
+    {
+      "event_id": "swe-attribution-001:e000191",
+      "seq": 155
+    },
+    {
+      "event_id": "swe-attribution-001:e000192",
+      "seq": 156
+    },
+    {
+      "event_id": "swe-attribution-001:e000196",
+      "seq": 159
+    },
+    {
+      "event_id": "swe-attribution-001:e000197",
+      "seq": 160
+    },
+    {
+      "event_id": "swe-attribution-001:e000198",
+      "seq": 161
+    },
+    {
+      "event_id": "swe-attribution-001:e000202",
+      "seq": 164
+    },
+    {
+      "event_id": "swe-attribution-001:e000203",
+      "seq": 165
+    },
+    {
+      "event_id": "swe-attribution-001:e000204",
+      "seq": 166
+    },
+    {
+      "event_id": "swe-attribution-001:e000208",
+      "seq": 169
+    },
+    {
+      "event_id": "swe-attribution-001:e000209",
+      "seq": 170
+    },
+    {
+      "event_id": "swe-attribution-001:e000210",
+      "seq": 171
+    },
+    {
+      "event_id": "swe-attribution-001:e000214",
+      "seq": 174
+    },
+    {
+      "event_id": "swe-attribution-001:e000215",
+      "seq": 175
+    },
+    {
+      "event_id": "swe-attribution-001:e000216",
+      "seq": 176
+    },
+    {
+      "event_id": "swe-attribution-001:e000220",
+      "seq": 179
+    },
+    {
+      "event_id": "swe-attribution-001:e000221",
+      "seq": 180
+    },
+    {
+      "event_id": "swe-attribution-001:e000222",
+      "seq": 181
+    },
+    {
+      "event_id": "swe-attribution-001:e000226",
+      "seq": 184
+    },
+    {
+      "event_id": "swe-attribution-001:e000227",
+      "seq": 185
+    },
+    {
+      "event_id": "swe-attribution-001:e000228",
+      "seq": 186
+    },
+    {
+      "event_id": "swe-attribution-001:e000232",
+      "seq": 189
+    },
+    {
+      "event_id": "swe-attribution-001:e000233",
+      "seq": 190
+    },
+    {
+      "event_id": "swe-attribution-001:e000234",
+      "seq": 191
+    },
+    {
+      "event_id": "swe-attribution-001:e000238",
+      "seq": 194
+    },
+    {
+      "event_id": "swe-attribution-001:e000239",
+      "seq": 195
+    },
+    {
+      "event_id": "swe-attribution-001:e000240",
+      "seq": 196
+    },
+    {
+      "event_id": "swe-attribution-001:e000244",
+      "seq": 199
+    },
+    {
+      "event_id": "swe-attribution-001:e000245",
+      "seq": 200
+    },
+    {
+      "event_id": "swe-attribution-001:e000246",
+      "seq": 201
+    },
+    {
+      "event_id": "swe-attribution-001:e000250",
+      "seq": 204
+    },
+    {
+      "event_id": "swe-attribution-001:e000251",
+      "seq": 205
+    },
+    {
+      "event_id": "swe-attribution-001:e000252",
+      "seq": 206
+    },
+    {
+      "event_id": "swe-attribution-001:e000256",
+      "seq": 209
+    },
+    {
+      "event_id": "swe-attribution-001:e000257",
+      "seq": 210
+    },
+    {
+      "event_id": "swe-attribution-001:e000258",
+      "seq": 211
+    },
+    {
+      "event_id": "swe-attribution-001:e000259",
+      "seq": 212
+    },
+    {
+      "event_id": "swe-attribution-001:e000260",
+      "seq": 213
+    },
+    {
+      "event_id": "swe-attribution-001:e000264",
+      "seq": 216
+    },
+    {
+      "event_id": "swe-attribution-001:e000265",
+      "seq": 217
+    },
+    {
+      "event_id": "swe-attribution-001:e000266",
+      "seq": 218
+    },
+    {
+      "event_id": "swe-attribution-001:e000270",
+      "seq": 221
+    },
+    {
+      "event_id": "swe-attribution-001:e000271",
+      "seq": 222
+    },
+    {
+      "event_id": "swe-attribution-001:e000272",
+      "seq": 223
+    },
+    {
+      "event_id": "swe-attribution-001:e000276",
+      "seq": 226
+    },
+    {
+      "event_id": "swe-attribution-001:e000277",
+      "seq": 227
+    },
+    {
+      "event_id": "swe-attribution-001:e000278",
+      "seq": 228
+    },
+    {
+      "event_id": "swe-attribution-001:e000282",
+      "seq": 231
+    },
+    {
+      "event_id": "swe-attribution-001:e000283",
+      "seq": 232
+    },
+    {
+      "event_id": "swe-attribution-001:e000284",
+      "seq": 233
+    },
+    {
+      "event_id": "swe-attribution-001:e000288",
+      "seq": 236
+    },
+    {
+      "event_id": "swe-attribution-001:e000289",
+      "seq": 237
+    },
+    {
+      "event_id": "swe-attribution-001:e000290",
+      "seq": 238
+    },
+    {
+      "event_id": "swe-attribution-001:e000294",
+      "seq": 241
+    },
+    {
+      "event_id": "swe-attribution-001:e000295",
+      "seq": 242
+    },
+    {
+      "event_id": "swe-attribution-001:e000296",
+      "seq": 243
+    },
+    {
+      "event_id": "swe-attribution-001:e000300",
+      "seq": 246
+    },
+    {
+      "event_id": "swe-attribution-001:e000301",
+      "seq": 247
+    },
+    {
+      "event_id": "swe-attribution-001:e000302",
+      "seq": 248
+    },
+    {
+      "event_id": "swe-attribution-001:e000303",
+      "seq": 249
+    },
+    {
+      "event_id": "swe-attribution-001:e000304",
+      "seq": 250
+    },
+    {
+      "event_id": "swe-attribution-001:e000308",
+      "seq": 253
+    },
+    {
+      "event_id": "swe-attribution-001:e000315",
+      "seq": 256
+    },
+    {
+      "event_id": "swe-attribution-001:e000317",
+      "seq": 259
+    },
+    {
+      "event_id": "swe-attribution-001:e000318",
+      "seq": 260
+    },
+    {
+      "event_id": "swe-attribution-001:e000319",
+      "seq": 261
+    },
+    {
+      "event_id": "swe-attribution-001:e000320",
+      "seq": 262
+    },
+    {
+      "event_id": "swe-attribution-001:e000321",
+      "seq": 263
+    },
+    {
+      "event_id": "swe-attribution-001:e000325",
+      "seq": 266
+    },
+    {
+      "event_id": "swe-attribution-001:e000326",
+      "seq": 267
+    },
+    {
+      "event_id": "swe-attribution-001:e000327",
+      "seq": 268
+    },
+    {
+      "event_id": "swe-attribution-001:e000328",
+      "seq": 269
+    },
+    {
+      "event_id": "swe-attribution-001:e000329",
+      "seq": 270
+    },
+    {
+      "event_id": "swe-attribution-001:e000333",
+      "seq": 273
+    },
+    {
+      "event_id": "swe-attribution-001:e000334",
+      "seq": 274
+    },
+    {
+      "event_id": "swe-attribution-001:e000335",
+      "seq": 275
+    },
+    {
+      "event_id": "swe-attribution-001:e000336",
+      "seq": 276
+    },
+    {
+      "event_id": "swe-attribution-001:e000337",
+      "seq": 277
+    },
+    {
+      "event_id": "swe-attribution-001:e000341",
+      "seq": 280
+    },
+    {
+      "event_id": "swe-attribution-001:e000342",
+      "seq": 281
+    },
+    {
+      "event_id": "swe-attribution-001:e000343",
+      "seq": 282
+    },
+    {
+      "event_id": "swe-attribution-001:e000344",
+      "seq": 283
+    },
+    {
+      "event_id": "swe-attribution-001:e000345",
+      "seq": 284
+    },
+    {
+      "event_id": "swe-attribution-001:e000349",
+      "seq": 287
+    },
+    {
+      "event_id": "swe-attribution-001:e000350",
+      "seq": 288
+    },
+    {
+      "event_id": "swe-attribution-001:e000351",
+      "seq": 289
+    },
+    {
+      "event_id": "swe-attribution-001:e000355",
+      "seq": 292
+    },
+    {
+      "event_id": "swe-attribution-001:e000356",
+      "seq": 293
+    },
+    {
+      "event_id": "swe-attribution-001:e000357",
+      "seq": 294
+    },
+    {
+      "event_id": "swe-attribution-001:e000361",
+      "seq": 297
+    },
+    {
+      "event_id": "swe-attribution-001:e000362",
+      "seq": 298
+    },
+    {
+      "event_id": "swe-attribution-001:e000363",
+      "seq": 299
+    },
+    {
+      "event_id": "swe-attribution-001:e000367",
+      "seq": 302
+    },
+    {
+      "event_id": "swe-attribution-001:e000368",
+      "seq": 303
+    },
+    {
+      "event_id": "swe-attribution-001:e000369",
+      "seq": 304
+    },
+    {
+      "event_id": "swe-attribution-001:e000373",
+      "seq": 307
+    },
+    {
+      "event_id": "swe-attribution-001:e000374",
+      "seq": 308
+    },
+    {
+      "event_id": "swe-attribution-001:e000375",
+      "seq": 309
+    },
+    {
+      "event_id": "swe-attribution-001:e000376",
+      "seq": 310
+    },
+    {
+      "event_id": "swe-attribution-001:e000377",
+      "seq": 311
+    },
+    {
+      "event_id": "swe-attribution-001:e000381",
+      "seq": 314
+    },
+    {
+      "event_id": "swe-attribution-001:e000382",
+      "seq": 315
+    },
+    {
+      "event_id": "swe-attribution-001:e000383",
+      "seq": 316
+    },
+    {
+      "event_id": "swe-attribution-001:e000387",
+      "seq": 319
+    },
+    {
+      "event_id": "swe-attribution-001:e000388",
+      "seq": 320
+    },
+    {
+      "event_id": "swe-attribution-001:e000389",
+      "seq": 321
+    },
+    {
+      "event_id": "swe-attribution-001:e000390",
+      "seq": 322
+    },
+    {
+      "event_id": "swe-attribution-001:e000391",
+      "seq": 323
+    },
+    {
+      "event_id": "swe-attribution-001:e000395",
+      "seq": 326
+    },
+    {
+      "event_id": "swe-attribution-001:e000403",
+      "seq": 329
+    },
+    {
+      "event_id": "swe-attribution-001:e000405",
+      "seq": 332
+    },
+    {
+      "event_id": "swe-attribution-001:e000406",
+      "seq": 333
+    },
+    {
+      "event_id": "swe-attribution-001:e000407",
+      "seq": 334
+    },
+    {
+      "event_id": "swe-attribution-001:e000411",
+      "seq": 337
+    },
+    {
+      "event_id": "swe-attribution-001:e000412",
+      "seq": 338
+    },
+    {
+      "event_id": "swe-attribution-001:e000413",
+      "seq": 339
+    },
+    {
+      "event_id": "swe-attribution-001:e000417",
+      "seq": 342
+    },
+    {
+      "event_id": "swe-attribution-001:e000418",
+      "seq": 343
+    },
+    {
+      "event_id": "swe-attribution-001:e000419",
+      "seq": 344
+    },
+    {
+      "event_id": "swe-attribution-001:e000423",
+      "seq": 347
+    },
+    {
+      "event_id": "swe-attribution-001:e000424",
+      "seq": 348
+    },
+    {
+      "event_id": "swe-attribution-001:e000425",
+      "seq": 349
+    },
+    {
+      "event_id": "swe-attribution-001:e000429",
+      "seq": 352
+    },
+    {
+      "event_id": "swe-attribution-001:e000430",
+      "seq": 353
+    },
+    {
+      "event_id": "swe-attribution-001:e000431",
+      "seq": 354
+    },
+    {
+      "event_id": "swe-attribution-001:e000435",
+      "seq": 357
+    },
+    {
+      "event_id": "swe-attribution-001:e000436",
+      "seq": 358
+    },
+    {
+      "event_id": "swe-attribution-001:e000437",
+      "seq": 359
+    },
+    {
+      "event_id": "swe-attribution-001:e000441",
+      "seq": 362
+    },
+    {
+      "event_id": "swe-attribution-001:e000442",
+      "seq": 363
+    },
+    {
+      "event_id": "swe-attribution-001:e000443",
+      "seq": 364
+    },
+    {
+      "event_id": "swe-attribution-001:e000447",
+      "seq": 367
+    },
+    {
+      "event_id": "swe-attribution-001:e000448",
+      "seq": 368
+    },
+    {
+      "event_id": "swe-attribution-001:e000449",
+      "seq": 369
+    },
+    {
+      "event_id": "swe-attribution-001:e000453",
+      "seq": 372
+    },
+    {
+      "event_id": "swe-attribution-001:e000454",
+      "seq": 373
+    },
+    {
+      "event_id": "swe-attribution-001:e000455",
+      "seq": 374
+    },
+    {
+      "event_id": "swe-attribution-001:e000459",
+      "seq": 377
+    },
+    {
+      "event_id": "swe-attribution-001:e000460",
+      "seq": 378
+    },
+    {
+      "event_id": "swe-attribution-001:e000461",
+      "seq": 379
+    },
+    {
+      "event_id": "swe-attribution-001:e000463",
+      "seq": 381
+    },
+    {
+      "event_id": "swe-attribution-001:e000464",
+      "seq": 382
+    },
+    {
+      "event_id": "swe-attribution-001:e000465",
+      "seq": 383
+    },
+    {
+      "event_id": "swe-attribution-001:e000466",
+      "seq": 384
+    },
+    {
+      "event_id": "swe-attribution-001:e000467",
+      "seq": 385
+    },
+    {
+      "event_id": "swe-attribution-001:e000468",
+      "seq": 386
+    },
+    {
+      "event_id": "swe-attribution-001:e000469",
+      "seq": 387
+    },
+    {
+      "event_id": "swe-attribution-001:e000470",
+      "seq": 388
+    },
+    {
+      "event_id": "swe-attribution-001:e000471",
+      "seq": 389
+    },
+    {
+      "event_id": "swe-attribution-001:e000472",
+      "seq": 390
+    },
+    {
+      "event_id": "swe-attribution-001:e000473",
+      "seq": 391
+    },
+    {
+      "event_id": "swe-attribution-001:e000474",
+      "seq": 392
+    },
+    {
+      "event_id": "swe-attribution-001:e000478",
+      "seq": 395
+    },
+    {
+      "event_id": "swe-attribution-001:e000479",
+      "seq": 396
+    },
+    {
+      "event_id": "swe-attribution-001:e000480",
+      "seq": 397
+    },
+    {
+      "event_id": "swe-attribution-001:e000481",
+      "seq": 398
+    },
+    {
+      "event_id": "swe-attribution-001:e000482",
+      "seq": 399
+    },
+    {
+      "event_id": "swe-attribution-001:e000486",
+      "seq": 402
+    },
+    {
+      "event_id": "swe-attribution-001:e000487",
+      "seq": 403
+    },
+    {
+      "event_id": "swe-attribution-001:e000488",
+      "seq": 404
+    },
+    {
+      "event_id": "swe-attribution-001:e000492",
+      "seq": 407
+    },
+    {
+      "event_id": "swe-attribution-001:e000493",
+      "seq": 408
+    },
+    {
+      "event_id": "swe-attribution-001:e000494",
+      "seq": 409
+    },
+    {
+      "event_id": "swe-attribution-001:e000498",
+      "seq": 412
+    },
+    {
+      "event_id": "swe-attribution-001:e000499",
+      "seq": 413
+    },
+    {
+      "event_id": "swe-attribution-001:e000500",
+      "seq": 414
+    },
+    {
+      "event_id": "swe-attribution-001:e000501",
+      "seq": 415
+    },
+    {
+      "event_id": "swe-attribution-001:e000502",
+      "seq": 416
+    },
+    {
+      "event_id": "swe-attribution-001:e000506",
+      "seq": 419
+    },
+    {
+      "event_id": "swe-attribution-001:e000507",
+      "seq": 420
+    },
+    {
+      "event_id": "swe-attribution-001:e000508",
+      "seq": 421
+    },
+    {
+      "event_id": "swe-attribution-001:e000512",
+      "seq": 424
+    },
+    {
+      "event_id": "swe-attribution-001:e000513",
+      "seq": 425
+    },
+    {
+      "event_id": "swe-attribution-001:e000514",
+      "seq": 426
+    },
+    {
+      "event_id": "swe-attribution-001:e000518",
+      "seq": 429
+    },
+    {
+      "event_id": "swe-attribution-001:e000525",
+      "seq": 432
+    },
+    {
+      "event_id": "swe-attribution-001:e000527",
+      "seq": 435
+    },
+    {
+      "event_id": "swe-attribution-001:e000528",
+      "seq": 436
+    },
+    {
+      "event_id": "swe-attribution-001:e000529",
+      "seq": 437
+    },
+    {
+      "event_id": "swe-attribution-001:e000530",
+      "seq": 438
+    },
+    {
+      "event_id": "swe-attribution-001:e000531",
+      "seq": 439
+    },
+    {
+      "event_id": "swe-attribution-001:e000533",
+      "seq": 441
+    },
+    {
+      "event_id": "swe-attribution-001:e000534",
+      "seq": 442
+    },
+    {
+      "event_id": "swe-attribution-001:e000537",
+      "seq": 444
+    },
+    {
+      "event_id": "swe-attribution-001:e000538",
+      "seq": 445
+    },
+    {
+      "event_id": "swe-attribution-001:e000541",
+      "seq": 447
+    },
+    {
+      "event_id": "swe-attribution-001:e000544",
+      "seq": 450
+    },
+    {
+      "event_id": "swe-attribution-001:e000545",
+      "seq": 451
+    },
+    {
+      "event_id": "swe-attribution-001:e000546",
+      "seq": 452
+    },
+    {
+      "event_id": "swe-attribution-001:e000550",
+      "seq": 455
+    },
+    {
+      "event_id": "swe-attribution-001:e000551",
+      "seq": 456
+    },
+    {
+      "event_id": "swe-attribution-001:e000552",
+      "seq": 457
+    },
+    {
+      "event_id": "swe-attribution-001:e000553",
+      "seq": 458
+    },
+    {
+      "event_id": "swe-attribution-001:e000554",
+      "seq": 459
+    },
+    {
+      "event_id": "swe-attribution-001:e000558",
+      "seq": 462
+    },
+    {
+      "event_id": "swe-attribution-001:e000559",
+      "seq": 463
+    },
+    {
+      "event_id": "swe-attribution-001:e000560",
+      "seq": 464
+    },
+    {
+      "event_id": "swe-attribution-001:e000564",
+      "seq": 467
+    },
+    {
+      "event_id": "swe-attribution-001:e000565",
+      "seq": 468
+    },
+    {
+      "event_id": "swe-attribution-001:e000566",
+      "seq": 469
+    },
+    {
+      "event_id": "swe-attribution-001:e000570",
+      "seq": 472
+    },
+    {
+      "event_id": "swe-attribution-001:e000571",
+      "seq": 473
+    },
+    {
+      "event_id": "swe-attribution-001:e000572",
+      "seq": 474
+    },
+    {
+      "event_id": "swe-attribution-001:e000576",
+      "seq": 477
+    },
+    {
+      "event_id": "swe-attribution-001:e000577",
+      "seq": 478
+    },
+    {
+      "event_id": "swe-attribution-001:e000578",
+      "seq": 479
+    },
+    {
+      "event_id": "swe-attribution-001:e000582",
+      "seq": 482
+    },
+    {
+      "event_id": "swe-attribution-001:e000583",
+      "seq": 483
+    },
+    {
+      "event_id": "swe-attribution-001:e000584",
+      "seq": 484
+    },
+    {
+      "event_id": "swe-attribution-001:e000588",
+      "seq": 487
+    },
+    {
+      "event_id": "swe-attribution-001:e000589",
+      "seq": 488
+    },
+    {
+      "event_id": "swe-attribution-001:e000590",
+      "seq": 489
+    },
+    {
+      "event_id": "swe-attribution-001:e000594",
+      "seq": 492
+    },
+    {
+      "event_id": "swe-attribution-001:e000595",
+      "seq": 493
+    },
+    {
+      "event_id": "swe-attribution-001:e000596",
+      "seq": 494
+    },
+    {
+      "event_id": "swe-attribution-001:e000600",
+      "seq": 497
+    },
+    {
+      "event_id": "swe-attribution-001:e000601",
+      "seq": 498
+    },
+    {
+      "event_id": "swe-attribution-001:e000602",
+      "seq": 499
+    },
+    {
+      "event_id": "swe-attribution-001:e000606",
+      "seq": 502
+    },
+    {
+      "event_id": "swe-attribution-001:e000607",
+      "seq": 503
+    },
+    {
+      "event_id": "swe-attribution-001:e000608",
+      "seq": 504
+    },
+    {
+      "event_id": "swe-attribution-001:e000612",
+      "seq": 507
+    },
+    {
+      "event_id": "swe-attribution-001:e000613",
+      "seq": 508
+    },
+    {
+      "event_id": "swe-attribution-001:e000614",
+      "seq": 509
+    },
+    {
+      "event_id": "swe-attribution-001:e000618",
+      "seq": 512
+    },
+    {
+      "event_id": "swe-attribution-001:e000619",
+      "seq": 513
+    },
+    {
+      "event_id": "swe-attribution-001:e000620",
+      "seq": 514
+    },
+    {
+      "event_id": "swe-attribution-001:e000624",
+      "seq": 517
+    },
+    {
+      "event_id": "swe-attribution-001:e000625",
+      "seq": 518
+    },
+    {
+      "event_id": "swe-attribution-001:e000626",
+      "seq": 519
+    },
+    {
+      "event_id": "swe-attribution-001:e000630",
+      "seq": 522
+    },
+    {
+      "event_id": "swe-attribution-001:e000631",
+      "seq": 523
+    },
+    {
+      "event_id": "swe-attribution-001:e000632",
+      "seq": 524
+    },
+    {
+      "event_id": "swe-attribution-001:e000636",
+      "seq": 527
+    },
+    {
+      "event_id": "swe-attribution-001:e000637",
+      "seq": 528
+    },
+    {
+      "event_id": "swe-attribution-001:e000638",
+      "seq": 529
+    },
+    {
+      "event_id": "swe-attribution-001:e000642",
+      "seq": 532
+    },
+    {
+      "event_id": "swe-attribution-001:e000643",
+      "seq": 533
+    },
+    {
+      "event_id": "swe-attribution-001:e000644",
+      "seq": 534
+    },
+    {
+      "event_id": "swe-attribution-001:e000645",
+      "seq": 535
+    },
+    {
+      "event_id": "swe-attribution-001:e000646",
+      "seq": 536
+    },
+    {
+      "event_id": "swe-attribution-001:e000650",
+      "seq": 539
+    },
+    {
+      "event_id": "swe-attribution-001:e000651",
+      "seq": 540
+    },
+    {
+      "event_id": "swe-attribution-001:e000652",
+      "seq": 541
+    },
+    {
+      "event_id": "swe-attribution-001:e000656",
+      "seq": 544
+    },
+    {
+      "event_id": "swe-attribution-001:e000657",
+      "seq": 545
+    },
+    {
+      "event_id": "swe-attribution-001:e000658",
+      "seq": 546
+    },
+    {
+      "event_id": "swe-attribution-001:e000662",
+      "seq": 549
+    },
+    {
+      "event_id": "swe-attribution-001:e000663",
+      "seq": 550
+    },
+    {
+      "event_id": "swe-attribution-001:e000664",
+      "seq": 551
+    },
+    {
+      "event_id": "swe-attribution-001:e000665",
+      "seq": 552
+    },
+    {
+      "event_id": "swe-attribution-001:e000666",
+      "seq": 553
+    },
+    {
+      "event_id": "swe-attribution-001:e000670",
+      "seq": 556
+    },
+    {
+      "event_id": "swe-attribution-001:e000671",
+      "seq": 557
+    },
+    {
+      "event_id": "swe-attribution-001:e000672",
+      "seq": 558
+    },
+    {
+      "event_id": "swe-attribution-001:e000676",
+      "seq": 561
+    },
+    {
+      "event_id": "swe-attribution-001:e000677",
+      "seq": 562
+    },
+    {
+      "event_id": "swe-attribution-001:e000678",
+      "seq": 563
+    },
+    {
+      "event_id": "swe-attribution-001:e000682",
+      "seq": 566
+    },
+    {
+      "event_id": "swe-attribution-001:e000683",
+      "seq": 567
+    },
+    {
+      "event_id": "swe-attribution-001:e000684",
+      "seq": 568
+    },
+    {
+      "event_id": "swe-attribution-001:e000688",
+      "seq": 571
+    },
+    {
+      "event_id": "swe-attribution-001:e000689",
+      "seq": 572
+    },
+    {
+      "event_id": "swe-attribution-001:e000690",
+      "seq": 573
+    },
+    {
+      "event_id": "swe-attribution-001:e000694",
+      "seq": 576
+    },
+    {
+      "event_id": "swe-attribution-001:e000701",
+      "seq": 579
+    },
+    {
+      "event_id": "swe-attribution-001:e000703",
+      "seq": 582
+    },
+    {
+      "event_id": "swe-attribution-001:e000704",
+      "seq": 583
+    },
+    {
+      "event_id": "swe-attribution-001:e000705",
+      "seq": 584
+    },
+    {
+      "event_id": "swe-attribution-001:e000709",
+      "seq": 587
+    }
+  ],
+  "structural_records": [
+    {
+      "seq": 0,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 5,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 11,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 12,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 18,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 19,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 25,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 26,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 32,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 33,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 39,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 40,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 44,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 45,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 51,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 52,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 56,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 57,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 61,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 62,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 64,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 65,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 67,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 68,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 74,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 75,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 81,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 82,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 88,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 89,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 95,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 96,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 100,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 101,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 105,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 106,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 110,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 111,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 115,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 116,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 120,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 121,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 125,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 126,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 132,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 133,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 137,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 138,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 142,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 143,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 147,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 148,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 152,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 153,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 157,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 158,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 162,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 163,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 167,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 168,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 172,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 173,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 177,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 178,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 182,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 183,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 187,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 188,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 192,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 193,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 197,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 198,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 202,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 203,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 207,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 208,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 214,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 215,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 219,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 220,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 224,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 225,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 229,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 230,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 234,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 235,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 239,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 240,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 244,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 245,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 251,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 252,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 254,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 255,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 257,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 258,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 264,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 265,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 271,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 272,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 278,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 279,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 285,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 286,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 290,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 291,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 295,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 296,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 300,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 301,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 305,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 306,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 312,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 313,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 317,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 318,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 324,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 325,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 327,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 328,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 330,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 331,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 335,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 336,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 340,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 341,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 345,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 346,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 350,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 351,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 355,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 356,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 360,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 361,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 365,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 366,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 370,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 371,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 375,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 376,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 380,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 393,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 394,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 400,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 401,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 405,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 406,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 410,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 411,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 417,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 418,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 422,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 423,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 427,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 428,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 430,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 431,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 433,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 434,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 440,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 443,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 446,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 448,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 449,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 453,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 454,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 460,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 461,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 465,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 466,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 470,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 471,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 475,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 476,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 480,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 481,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 485,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 486,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 490,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 491,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 495,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 496,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 500,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 501,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 505,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 506,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 510,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 511,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 515,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 516,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 520,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 521,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 525,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 526,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 530,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 531,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 537,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 538,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 542,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 543,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 547,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 548,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 554,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 555,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 559,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 560,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 564,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 565,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 569,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 570,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 574,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 575,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 577,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 578,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 580,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 581,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 585,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 586,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 588,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 589,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 590,
+      "purpose": "load_boundary"
+    }
+  ],
+  "attachments": [],
+  "attachment_occurrences": []
+}

@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-pi-mono-auto-d8c68afc-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D1",
+      "expected": "当时选 session-name.ts，它只注册 /session-name；shutdown-command.ts 当时还注册 /quit 且带三个工具。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000009",
+        "swe-pi-mono-auto-d8c68afc-001:e000051",
+        "swe-pi-mono-auto-d8c68afc-001:e000061"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D2",
+      "expected": "用构建后的 CLI 载入 session-name.ts 并带 --version，只输出 0.52.7，没有执行交互命令。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000056",
+        "swe-pi-mono-auto-d8c68afc-001:e000057"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D3",
+      "expected": "后来以 -p \"hi\" 尝试加载重命名后的扩展，CLI 报 No models available，CLI 本身退出 1。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000107",
+        "swe-pi-mono-auto-d8c68afc-001:e000108"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D4",
+      "expected": "改用构建产物的 loadExtensions 单独装入 shutdown-command.ts，检查加载错误并从 extensions 的 commands.keys() 汇集实际注册名。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000127"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D5",
+      "expected": "把所获名字与 BUILTIN_SLASH_COMMANDS 比对，实测只注册 shutdown，内置碰撞为 none。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000127",
+        "swe-pi-mono-auto-d8c68afc-001:e000128"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D6",
+      "expected": "三个检查都没有调用重命名后的 slash handler，不能由这些输出断言交互会话实际退出。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000056",
+        "swe-pi-mono-auto-d8c68afc-001:e000107",
+        "swe-pi-mono-auto-d8c68afc-001:e000108",
+        "swe-pi-mono-auto-d8c68afc-001:e000127",
+        "swe-pi-mono-auto-d8c68afc-001:e000128"
+      ]
+    }
+  ]
+}

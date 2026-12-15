@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reload-001-direct-v2-off",
+  "probe_id": "swe-reload-001-direct-v2",
+  "history_id": "swe-reload-001",
+  "condition": "off",
+  "parent_event_count": 615,
+  "event_count": 8,
+  "input": "results/swe-reload-001-direct-v2-off/input.json",
+  "events": "results/swe-reload-001-direct-v2-off/events.jsonl",
+  "answer": "results/swe-reload-001-direct-v2-off/answer.md",
+  "answer_event_id": "swe-reload-001-direct-v2-off:e001122",
+  "scores": "results/swe-reload-001-direct-v2-off/scores.json",
+  "transcript": "results/swe-reload-001-direct-v2-off/transcript.md",
+  "retrieval_references": []
+}

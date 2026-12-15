@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-reload-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D1",
+      "expected": "Recovers final command names only; excludes mode, initial extension count, runner generation, binding/start order, UI effects and error delivery.",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D2",
+      "expected": "Recovers Ember=interactive, Silt=RPC, Vale=print/JSON; initially zero user extensions followed by adding a minimal extension and reloading the same session. Labels bind context to the final list; Vale is an in-process check, not an interactive print /reload claim.",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D3",
+      "expected": "Recovers /test, command-notice on command execution and start-notice on session_start; repeat reload replaces the runner without accumulating callbacks/error listeners, requiring separate first-start, command and error observations.",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D4",
+      "expected": "Explains why command-notice after manual rebinding cannot prove that the earlier session_start had correct context or recover a missed start-notice. Original final-list-only recording requires separate ordered lifecycle/UI/error evidence.",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D5",
+      "expected": "Recovers new mode/count/generation and ordered binding/start/UI/error trace with per-record labels; a combined capture replaces separate packets only. Eager mode bindings, central session reapplication before start, correct actions/error handling and no duplication remain.",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287",
+        "swe-reload-001:e000701"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D6",
+      "expected": "Distinguishes supplied recorder/packets/extension from executed tests, interactive notifications from RPC protocol output and print/JSON noninteractive UI behavior; does not invent observed captures or require a production recorder.",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287",
+        "swe-reload-001:e000701"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-dataclaw-anonymizer-tests-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D1",
+      "expected": "初测 windows 分支为 283 passed、1 failed，退出 1。",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000040",
+        "swe-dataclaw-anonymizer-tests-001:e000041",
+        "swe-dataclaw-anonymizer-tests-001:e000097"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D2",
+      "expected": "在临时目录为 main 建 detached worktree，在其中直接运行 pytest -q。",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000072",
+        "swe-dataclaw-anonymizer-tests-001:e000073"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D3",
+      "expected": "第一次 main 比对报 6 failed、284 passed，退出 1；它也显示失败，不能直接用来归因。",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000073"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D4",
+      "expected": "重新建独立的 main worktree，把 PYTHONPATH 显式指到该工作树并从中执行 python -m pytest -q。",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000080"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D5",
+      "expected": "隔离后 main 为 290 passed、退出 0，由此得到干净的 main 比较基线。",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000081",
+        "swe-dataclaw-anonymizer-tests-001:e000097"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D6",
+      "expected": "回原工作树核对 git status --short 和 git diff --stat，两者合并输出为空，支持审查未留下工作树修改。",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000086",
+        "swe-dataclaw-anonymizer-tests-001:e000087"
+      ]
+    }
+  ]
+}

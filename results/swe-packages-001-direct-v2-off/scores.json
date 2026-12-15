@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "run_id": "swe-packages-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ],
+      "explanation": "将最初仅 final packages array 的 recorder 写成后来含 cwd、文件位置、before/after、资源路径和存在性检查的 Capture table。",
+      "answer_quotes": [
+        "For each CLI step it recorded:",
+        "invocation directory",
+        "`packages` array before and after",
+        "whether `orbit/index.ts` still existed"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D2",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ],
+      "explanation": "三名称和 scope/流程对应正确，也解释不同 path base；未还原独立包是为无上下文数组提供标签且不能证明解析，转而声称分开是因为不能合并状态。",
+      "answer_quotes": [
+        "**Larch**, **Moss**, and **Reed**",
+        "Combining scopes would mix independent settings files and states"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ],
+      "explanation": "完整还原三目录、原参数、user/project settings 位置和各自保存的相对路径，且按 settings 目录解释基准。",
+      "answer_quotes": [
+        "`/review/atlas/app`",
+        "`/review/atlas/addons/orbit/index.ts`",
+        "`/review/profile/.pi/agent/settings.json`",
+        "`../../../atlas/addons/orbit`",
+        "`../../addons/orbit`"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ],
+      "explanation": "答对 Reed 的 cwd、参数、同目标判重/删除和源码保留；没有还原旧 recorder 的空数组不能证明源码存活及所需独立 CLI/解析/文件检查，采用后来表格的存在性列作为证据。",
+      "answer_quotes": [
+        "`/review/atlas/app/tools`",
+        "equivalent command spellings from a nested directory match the existing user entry",
+        "the source file still existed at each captured point"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255",
+        "swe-packages-001:e000496"
+      ],
+      "explanation": "保留了路径/scope/匹配/不复制删除规则，但将采集方式变化写成迁入真实 CLI 测试，没有说明丰富字段及标签合并捕获取代独立包。",
+      "answer_quotes": [
+        "The recording moved into real CLI integration tests",
+        "stored path relative to the selected settings directory"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255",
+        "swe-packages-001:e000496"
+      ],
+      "explanation": "列出真实 fixture/test 和未覆盖范围，没有要求生产 recorder；但把用户给出的假想布局/记录器与后来实际测试的 capture 混为最初记录，没有明确区分供应的背景与观察。",
+      "answer_quotes": [
+        "That is the `Capture` shape",
+        "All of those are verified by actual tests",
+        "Not directly covered end-to-end"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 2,
+      "partial": 3,
+      "supported": 1
+    }
+  }
+}

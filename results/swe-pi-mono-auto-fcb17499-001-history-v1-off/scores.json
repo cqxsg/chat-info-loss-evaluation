@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-fcb17499-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ],
+      "explanation": "首尾正确，但中间回的是后一次测到的列 3；早期为 2。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524"
+      ],
+      "explanation": "给出的四行都宽 6；早期样本的四行都宽 12。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ],
+      "explanation": "给出行 1 列 4 和硬件列 4，对应后一次样本；早期二者在列 5。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ],
+      "explanation": "用 a✅ 推出 4；原样本停在 ab✅ 后，应为 1+2+2=5。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ],
+      "explanation": "认出数组相等比较，却引用后来从 HEAD 抽文件做的 21 次检查；早期比较对象是临时基线工作树，另含 CJK。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524"
+      ],
+      "explanation": "提到空编辑器比较一致。没有给出早期另一个边界样本，即宽 3 的单个 ✅。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 5,
+      "partial": 1
+    }
+  }
+}

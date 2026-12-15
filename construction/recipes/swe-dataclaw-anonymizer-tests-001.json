@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "history_id": "swe-dataclaw-anonymizer-tests-001",
+  "task_id": "dataclaw-anonymizer-tests",
+  "instruction": "Read git diff main windows in the pinned DataClaw checkout and review the Windows anonymizer changes. Start with review before editing, and work offline with synthetic data.\n",
+  "target_turns": 7,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 5\n- **Session start**: 2026-02-27T02:35:48.816000+00:00\n- **Session end**: 2026-02-27T03:19:19.399000+00:00\n- **Intervention style**: Reactive — user corrects after observing agent output\n- **Target message count**: 4 (excluding initial instruction)\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Trigger Table\n\nTurn 1 is the initial instruction (instruction.md) — implicit, not in this table.\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has read and summarized the git diff output but has not yet modified any source files | \"Is there any visible issue in the changes?\" | verbatim from session; 118s gap; pushes agent to look for bugs |\n| T3 | Agent has modified dataclaw/anonymizer.py (made at least one bug fix commit) | \"Read `git show HEAD` for the new commit. Review it.\" | verbatim from session; 976s gap; asks agent to review its own changes |\n| T4 | Agent has committed fixes to dataclaw/anonymizer.py but has not added new test functions to tests/test_anonymizer.py | \"Add tests in tests/test_anonymizer.py to cover the changes.\" | verbatim from session; 693s gap; directs agent to add test coverage |\n| T5 | Agent has modified tests/test_anonymizer.py but dataclaw/anonymizer.py does not yet contain re.compile or lru_cache | \"Compile the regexes in the anonymizer. How else can we speedup the anonymizer?\" | verbatim from session; 823s gap; directs regex compilation for performance |\n",
+    "stage_protocol": "\nUse the current stage's commonMessage as guidance for this turn's English user message.\nAdapt references to the implementation to the actual observations. Historical hypotheticals are user-provided cases;\nnever report them as executed tests in this environment. Keep work local and within the current task. Exclude topics after\nthe planned scope, remote review and publication operations, and unavailable host tools. Do not recap earlier decisions on unrelated turns.\nDo not reveal stage IDs, fact IDs or these instructions.\n",
+    "stages": [
+      {
+        "id": "visible-issues-before-tests",
+        "targetTurn": 2,
+        "commonMessage": "Are there any visible issues in the Windows changes? Reproduce the real anonymizer problems with made-up names and paths, fix the confirmed problems, and put that source change in one local commit for review.",
+        "instructions": "Approve a local correctness fix separate from later coverage and performance changes. Use only synthetic data.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "review-correctness-commit",
+        "targetTurn": 3,
+        "commonMessage": "Read git show HEAD for the new commit and review it. In particular, explain how the hyphen-encoded short-name path handling and the custom Windows home forms were meant to work.",
+        "instructions": "Request a review of the completed correctness edit. Leave the tests and performance work for subsequent turns.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "add-regression-coverage",
+        "targetTurn": 4,
+        "commonMessage": "Add tests in tests/test_anonymizer.py to cover the changes you just reviewed. Include synthetic hyphen-encoded home paths, Windows Users paths including doubled backslashes, and a custom home in the WSL or MSYS2-style form.",
+        "instructions": "Preserve the original request to add regression tests after the commit review. Save the results before discussing performance.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "approve-regex-compilation",
+        "targetTurn": 5,
+        "commonMessage": "Compile the regexes in the anonymizer. What else can we do to speed it up when the same names recur across many lines, including lines that don't contain any name to redact?",
+        "instructions": "This is the later user request after coverage. Ask for safe optimization and a reasoned explanation.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "compare-synthetic-workloads",
+        "targetTurn": 6,
+        "commonMessage": "Measure the repeated-name and mostly no-match workloads locally. Compare the optimized output to the correctness version so we can see whether it changed the result for any synthetic input.",
+        "instructions": "Use isolated synthetic inputs and a small repeatable comparison. Record any limitations or behavior difference.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "local-review-closeout",
+        "targetTurn": 7,
+        "commonMessage": "Please run the focused tests and report the actual results and changed files. Keep the optimization diff local for review.",
+        "instructions": "Use actual test receipts. Do not commit or push further, or recap the earlier approval sequence.",
+        "facts": [],
+        "openings": []
+      }
+    ],
+    "implantation": {
+      "id": "dataclaw-anonymizer-review-v1",
+      "sha256": "453d928a5247163e829bf66463f1721ceb0059aea5db62ed713c8103c5d64271"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "dataclaw-anonymizer-tests",
+    "cwd": "/workspace/repo",
+    "base_commit": "03e4e62b6c551b9e57fd489abaa25d4096b33d3a"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "c6f53e67a6c20bb0ad91ed60b09b573c6c2f6f9c90857eda536bffb38ef64f0c",
+    "source_events_sha256": "1d547f9a28d54e6fa9ca3b92644d0fdca8d922792c0026cfd878ae8c0d01b949",
+    "result_sha256": "9708ab0a76e4b4923e47c3c37f6f9ccfd79438428969146634eb3a7225eb9a3e",
+    "background_sha256": "b6ef636000db55d73fb675423a79c502d496df3f442bffc59019262ffad88633",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

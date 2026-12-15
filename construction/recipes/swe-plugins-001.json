@@ -1,0 +1,170 @@
+{
+  "format_version": 1,
+  "history_id": "swe-plugins-001",
+  "task_id": "desloppify-treesitter-plugins",
+  "instruction": "Implement the following plan:\n\n# Make Generic Language Plugins Fully Functional\n\n## Context\n\nWe already have 22 generic language plugins (go, rust, ruby, swift, etc.) that run external tools and produce findings. But these findings are **dead weight** — they exist in state but don't participate in scoring, narrative, or actions. The generic detector IDs (e.g., `golangci_lint`, `rubocop_lint`) aren't registered in the canonical detector registry, scoring policy, or narrative system. Additionally, generic plugins don't run shared phases (security, boilerplate duplication, subjective review, duplicates).\n\nThe goal: make generic plugins behave like first-class citizens. Findings should score, narrative should generate actions, shared phases should run, and tools with `--fix` support should have auto-fixers.\n\n---\n\n## Step 1: Dynamic Detector Registration\n\n**Problem:** `DETECTORS` dict in `registry.py` and `DETECTOR_SCORING_POLICIES` in `scoring_internal/policy/core.py` are static. Generic tool IDs aren't in them, so findings from generic plugins have zero scoring impact and generate no narrative actions.\n\n**Solution:** Add runtime registration functions that generic plugins call at import time.\n\n### `desloppify/core/registry.py` — add `register_detector()`\n\n```python\ndef register_detector(meta: DetectorMeta) -> None:\n    \"\"\"Register a detector at runtime (used by generic plugins).\"\"\"\n    DETECTORS[meta.name] = meta\n    if meta.name not in _DISPLAY_ORDER:\n        _DISPLAY_ORDER.append(meta.name)\n```\n\n### `desloppify/engine/scoring_internal/policy/core.py` — add `register_scoring_policy()`\n\n```python\ndef register_scoring_policy(policy: DetectorScoringPolicy) -> None:\n    \"\"\"Register a scoring policy at runtime (used by generic plugins).\"\"\"\n    DETECTOR_SCORING_POLICIES[policy.detector] = policy\n    _rebuild_derived()\n\ndef _rebuild_derived() -> None:\n    \"\"\"Rebuild DIMENSIONS, DIMENSIONS_BY_NAME, FILE_BASED_DETECTORS from current state.\"\"\"\n    global DIMENSIONS, DIMENSIONS_BY_NAME, FILE_BASED_DETECTORS\n    DIMENSIONS = _build_dimensions()\n    DIMENSIONS_BY_NAME = {d.name: d for d in DIMENSIONS}\n    FILE_BASED_DETECTORS = {\n        det for det, pol in DETECTOR_SCORING_POLICIES.items() if pol.file_based\n    }\n```\n\n### `desloppify/intelligence/narrative/_constants.py` — add `refresh_detector_tools()`\n\n`DETECTOR_TOOLS` is computed at import time from `DETECTORS`. Since narrative modules import it by name (`from _constants import DETECTOR_TOOLS`), they hold a reference to the dict object. Mutating in-place ensures all references see updates.\n\n```python\ndef refresh_detector_tools() -> None:\n    \"\"\"Rebuild DETECTOR_TOOLS from current DETECTORS (call after dynamic registration).\"\"\"\n    DETECTOR_TOOLS.clear()\n    DETECTOR_TOOLS.update(_detector_tools())\n```\n\n---\n\n## Step 2: Wire `generic_lang()` to Register Detectors\n\n### `desloppify/languages/framework/generic.py`\n\nWhen `generic_lang()` creates a plugin, register each tool as a detector:\n\n```python\nfrom desloppify.core.registry import DetectorMeta, register_detector\nfrom desloppify.engine.scoring_internal.policy.core import (\n    DetectorScoringPolicy, register_scoring_policy,\n)\nfrom desloppify.intelligence.narrative._constants import refresh_detector_tools\n\ndef generic_lang(...):\n    # ... existing code ...\n\n    # Register each tool as a detector so findings participate in scoring/narrative\n    for tool in tools:\n        register_detector(DetectorMeta(\n            name=tool[\"id\"],\n            display=tool[\"label\"],\n            dimension=\"Code quality\",\n            action_type=\"manual_fix\",\n            guidance=f\"review and fix {tool['label']} findings\",\n        ))\n        register_scoring_policy(DetectorScoringPolicy(\n            detector=tool[\"id\"],\n            dimension=\"Code quality\",\n            tier=tool[\"tier\"],\n            file_based=True,\n        ))\n    refresh_detector_tools()\n\n    # ... register_generic_lang(name, cfg) ...\n```\n\n**Timing:** `generic_lang()` is called during `load_all()` in discovery.py, which runs before any scan/narrative computation. By the time scoring/narrative code reads the registries, they're already populated.\n\n**Why `dimension=\"Code quality\"` for all?** External linting tools primarily detect code quality issues (style, bugs, unused code). This maps naturally. Security-specific tools could be mapped to \"Security\" in future via an optional `dimension` key in the tool spec.\n\n---\n\n## Step 3: Append Shared Phases to Generic Plugins\n\n**Problem:** Generic plugins only have tool-specific phases. They miss cross-language phases: security (regex-based secret/vulnerability detection), boilerplate duplication (jscpd), subjective review, and duplicate function detection.\n\n**Solution:** Append shared phases in `generic_lang()`.\n\n### `desloppify/languages/framework/generic.py`\n\n```python\nfrom desloppify.languages.framework.base.phase_builders import (\n    detector_phase_security,\n    shared_subjective_duplicates_tail,\n)\n\ndef generic_lang(...):\n    phases = [make_tool_phase(...) for t in tools]\n\n    # Shared phases that work without deep language analysis:\n    # - security: regex-based, needs file_finder only\n    # - subjective review: needs file_finder only\n    # - boilerplate duplication: external jscpd, language-agnostic\n    # - duplicates: needs extract_functions (noop returns [], detector handles gracefully)\n    phases.append(detector_phase_security())\n    phases.extend(shared_subjective_duplicates_tail())\n\n    cfg = LangConfig(..., phases=phases, ...)\n```\n\n**What's NOT included:** `test_coverage` — requires a real dep graph. With `empty_dep_graph`, it would build the graph (returns `{}`), then find 0 production files, producing misleading results. Better to omit.\n\n**Graceful degradation:**\n- `phase_dupes()` calls `extract_functions()` → `noop_extract_functions()` → `[]` → `detect_duplicates([])` → `[], 0`. No findings, no crash.\n- `phase_security()` calls `file_finder()` → works, scans all source files with regex patterns.\n- `phase_boilerplate_duplication()` calls external `jscpd` → works if installed, empty results if not.\n- `phase_subjective_review()` uses `review_cache` from LangRun (defaults to `{}`), `file_finder()` → works.\n\n---\n\n## Step 4: Optional Tool Fixers\n\n**Problem:** Many linting tools support `--fix` mode (rubocop, golangci-lint, cargo clippy, ktlint, swiftlint, etc.) but generic plugins ship with `fixers={}`.\n\n**Solution:** Extend tool spec with optional `fix_cmd`. When present, create a `FixerConfig`.\n\n### Tool spec extension\n\n```python\n{\n    \"label\": \"rubocop\",\n    \"cmd\": \"rubocop --format=json\",\n    \"fmt\": \"rubocop\",\n    \"id\": \"rubocop_lint\",\n    \"tier\": 2,\n    \"fix_cmd\": \"rubocop --auto-correct\",  # NEW — optional\n}\n```\n\n### `desloppify/languages/framework/generic.py` — fixer creation\n\n```python\ndef _make_generic_fixer(tool: dict) -> FixerConfig:\n    \"\"\"Create a FixerConfig from a tool spec with fix_cmd.\"\"\"\n    smell_id = tool[\"id\"]\n    fix_cmd = tool[\"fix_cmd\"]\n    parser = _PARSERS[tool[\"fmt\"]]\n    detect_cmd = tool[\"cmd\"]\n\n    def detect(path, **kwargs):\n        try:\n            result = subprocess.run(\n                detect_cmd, shell=True, cwd=str(path),\n                capture_output=True, text=True, timeout=120,\n            )\n        except (FileNotFoundError, subprocess.TimeoutExpired):\n            return []\n        output = (result.stdout or \"\") + (result.stderr or \"\")\n        return parser(output, path)\n\n    def fix(entries, dry_run=False, path=None, **kwargs):\n        if dry_run or not path:\n            return FixResult(entries=[{\"file\": e[\"file\"], \"line\": e[\"line\"]} for e in entries])\n        try:\n            subprocess.run(\n                fix_cmd, shell=True, cwd=str(path),\n                capture_output=True, text=True, timeout=120,\n            )\n        except (FileNotFoundError, subprocess.TimeoutExpired):\n            return FixResult(entries=[], skip_reasons={\"tool_unavailable\": len(entries)})\n        # Re-detect to see what's left\n        remaining = detect(path)\n        fixed_count = len(entries) - len(remaining)\n        return FixResult(entries=[{\"file\": e[\"file\"], \"fixed\": True} for e in entries[:fixed_count]])\n\n    return FixerConfig(\n        label=f\"Fix {tool['label']} issues\",\n        detect=detect,\n        fix=fix,\n        detector=smell_id,\n        verb=\"Fixed\",\n        dry_verb=\"Would fix\",\n    )\n```\n\n### Wire into `generic_lang()`\n\n```python\nfixers = {}\nfor tool in tools:\n    if \"fix_cmd\" in tool:\n        fixer_name = tool[\"id\"].replace(\"_\", \"-\")\n        fixers[fixer_name] = _make_generic_fixer(tool)\n        # Update detector meta to include fixer\n        register_detector(DetectorMeta(\n            ...,\n            action_type=\"auto_fix\",  # Changed from manual_fix\n            fixers=(fixer_name,),\n        ))\n\ncfg = LangConfig(..., fixers=fixers, ...)\n```\n\n### Update plugin files with fix_cmd\n\n| Plugin | fix_cmd |\n|--------|---------|\n| `go` | `golangci-lint run --fix` |\n| `rust` | `cargo clippy --fix --allow-dirty` |\n| `ruby` | `rubocop --auto-correct` |\n| `swift` | `swiftlint --fix` |\n| `kotlin` | `ktlint --format` |\n| `elixir` | (none — credo has no auto-fix) |\n| `php` | (none — phpstan has no auto-fix) |\n| `cxx` | (none — cppcheck has no auto-fix) |\n| `bash` | (none — shellcheck has no auto-fix) |\n| `perl` | (none — perlcritic has no auto-fix) |\n| `lua` | (none — luacheck has no auto-fix) |\n\n---\n\n## Step 5: Update `langs` Command\n\n### `desloppify/app/commands/langs.py`\n\nUpdate `_get_tool_labels()` to show fixer availability:\n\n```python\ndef _get_tool_labels(cfg: LangConfig) -> str:\n    if cfg.integration_depth == \"full\":\n        return \"custom detectors\"\n    labels = [p.label for p in cfg.phases if p.label not in _SHARED_PHASE_LABELS]\n    suffix = \"\"\n    if cfg.fixers:\n        suffix = \" (auto-fix)\"\n    return (\", \".join(labels) if labels else \"none\") + suffix\n```\n\nWhere `_SHARED_PHASE_LABELS` filters out \"Security\", \"Subjective review\", \"Boilerplate duplication\", \"Duplicates\" from the tool list since those are framework phases, not tool-specific.\n\n---\n\n## Files to Modify\n\n| File | Change |\n|------|--------|\n| `desloppify/core/registry.py` | Add `register_detector()` |\n| `desloppify/engine/scoring_internal/policy/core.py` | Add `register_scoring_policy()`, `_rebuild_derived()` |\n| `desloppify/intelligence/narrative/_constants.py` | Add `refresh_detector_tools()` |\n| `desloppify/languages/framework/generic.py` | Register detectors, append shared phases, optional fixers |\n| `desloppify/languages/go/__init__.py` | Add `fix_cmd` to golangci-lint tool |\n| `desloppify/languages/rust/__init__.py` | Add `fix_cmd` to cargo clippy tool |\n| `desloppify/languages/ruby/__init__.py` | Add `fix_cmd` to rubocop tool |\n| `desloppify/languages/swift/__init__.py` | Add `fix_cmd` to swiftlint tool |\n| `desloppify/languages/kotlin/__init__.py` | Add `fix_cmd` to ktlint tool |\n| `desloppify/app/commands/langs.py` | Filter shared phase labels from tool list |\n| `desloppify/tests/lang/common/test_generic_plugin.py` | New tests for scoring, narrative, fixers |\n\n---\n\n## Tests to Add (`test_generic_plugin.py`)\n\n```\n# Dynamic registration\ntest_register_detector_adds_to_detectors_dict\ntest_register_scoring_policy_rebuilds_dimensions\ntest_refresh_detector_tools_updates_in_place\n\n# Scoring integration\ntest_generic_findings_contribute_to_code_quality_dimension\ntest_generic_findings_score_with_correct_tier\n\n# Narrative integration\ntest_generic_detector_appears_in_detector_tools\ntest_narrative_actions_include_generic_detectors\n\n# Shared phases\ntest_generic_plugin_has_security_phase\ntest_generic_plugin_has_subjective_review_phase\ntest_generic_plugin_has_duplicates_phase\ntest_generic_plugin_has_boilerplate_duplication_phase\ntest_generic_plugin_phase_order_matches_convention\n\n# Fixers\ntest_fix_cmd_creates_fixer_config\ntest_fixer_detect_calls_tool\ntest_fixer_dry_run_returns_entries\ntest_tool_without_fix_cmd_has_no_fixer\ntest_fixer_name_uses_dash_convention\n\n# Langs command\ntest_langs_hides_shared_phases_from_tool_list\ntest_langs_shows_auto_fix_suffix\n```\n\n---\n\n## Verification\n\n```bash\n# All tests pass\npython -m pytest desloppify/ -q\n\n# Go scan shows scoring impact (if golangci-lint installed)\npython -m desloppify --lang go scan --path /some/go/project\n# → findings should appear in dimension scores, narrative should have actions\n\n# Self-scan still works\npython -m desloppify --lang python scan --path desloppify\n\n# Langs command shows updated info\npython -m desloppify langs\n\n# Fix command works for tools with fix_cmd (if tool installed)\npython -m desloppify --lang ruby fix rubocop-lint --dry-run --path /some/ruby/project\n```\n\n\n",
+  "target_turns": 9,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 500,
+    "compactionRequests": 24,
+    "inputTokens": 30000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# Session Analysis: desloppify-treesitter-plugins\n\nSource session: `7402f7a5-333f-4bda-853b-22454e76e3e9`\n\n## Simulator Calibration\n\n- **Total user messages: 9** genuine substantive messages after the instruction (excluding interruptions and continuation summaries).\n- **Longest silence: 87 agent turns** between session start and first follow-up.\n- User provides a detailed plan upfront, then steers with short follow-up questions. Never repeats instructions.\n- Most follow-ups are 1-sentence probing questions. User does not explain why they are asking.\n- Target for simulation: ~3-5 messages max. The agent should complete core implementation (Steps 1-5) without user interaction; follow-ups probe testing, quality, and aesthetics.\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has completed implementation across multiple files (e.g., registry.py, generic.py, scoring policy) and reported a summary or announced completion of the plan steps | \"can you find a random repo to test a random language?\" | verbatim from session U1 |\n| T3 | Agent is attempting to clone or download an external repository, OR agent has begun testing on a non-local repo | \"wait, i think we have a rust repo locally somewhere, test that\" | verbatim from session U3; user redirects to local testing |\n| T4 | Agent has tested one language plugin (e.g., ran a scan on one language) and reported results | \"what about all the other tools?\" | verbatim from session U4; user probes breadth |\n| T5 | Agent has responded about multiple tools/languages being available or working | \"And do we track the quality of each language implementation?\" | verbatim from session U5; user asks about quality tracking feature |\n| T6 | Agent has described a quality tracking or capability reporting mechanism | \"yes, is that included in the scan?\" | verbatim from session U6; user asks if quality info appears in scan output |\n| T7 | Agent has shown scan output or described what the scan shows, including quality/capability info | \"is this implementation beautiful?\" | verbatim from session U7; user triggers aesthetic review/refactoring |\n| T8 | Agent has responded to the beauty/aesthetics question, possibly with code improvements | \"And how hard would it be for us to have more deep implementations?\" | verbatim from session U8; user asks about expanding to full/deep language support |\n| T9 | Agent has discussed what deep implementations require (e.g., tree-sitter, AST analysis, dep graphs) | \"Is there a python package that does all that stuff?\" | verbatim from session U9; user asks about existing Python packages for tree-sitter/AST |\n| T10 | Agent has mentioned or discussed a Python package (e.g., tree-sitter, py-tree-sitter) | \"Yes please, and what about all the other functions? Any stuff for us to implement?\" | verbatim from session U10; user asks agent to explore and plan remaining work |\n\n## Overview\n\n| Field | Value |\n|-------|-------|\n| **Model** | claude-opus-4-6 |\n| **Project** | desloppify |\n| **Repos** | peteromallet/desloppify (2562 stars) |\n| **Duration** | 2026-02-20 19:22--20:06 UTC (~44 min) |\n| **User messages** | 9 genuine substantive (plus 1 instruction, 1 interruption, 1 continuation, 1 final interruption) |\n| **Tool uses** | 141 (26 edits, 3 writes, 34 bash, 36 reads) |\n| **Completion** | Generic plugins first-class implementation completed; session cut off during tree-sitter planning |\n| **Base commit** | `295d3215` (desloppify, 2026-02-20T16:59:52Z) |\n\n## Session State Graph\n\n```\nUSER: [12,917-char implementation plan for making generic plugins first-class]\n  |\n  |  87 agent turns: implement 5-step plan across 13 files, 2837 tests pass\n  |\n  v\nUSER: \"can you find a random repo to test a random language?\"\n  |\nUSER: \"wait, i think we have a rust repo locally somewhere, test that\"\n  |  Agent tests Swift scan on MeditationStudio (no local Rust found)\n  v\nUSER: \"what about all the other tools?\"\n  |  Agent describes all available language tools\n  v\nUSER: \"And do we track the quality of each language implementation?\"\n  |  Agent describes capability reporting\n  v\nUSER: \"yes, is that included in the scan?\"\n  |  Agent shows scan integration\n  v\nUSER: \"is this implementation beautiful?\"\n  |  Agent reviews and refactors code for aesthetics\n  v\nUSER: \"And how hard would it be for us to have more deep implementations?\"\n  |  Agent discusses tree-sitter and AST-based analysis needs\n  v\nUSER: \"Is there a python package that does all that stuff?\"\n  |  Agent discusses py-tree-sitter and related packages\n  v\nUSER: \"Yes please, and what about all the other functions? Any stuff for us to implement?\"\n  |  Agent begins planning remaining work\n  v\n  [Session cut off: context limit reached, then user interrupted during plan writing]\n```\n\n## Files Modified\n\n| File | Change |\n|------|--------|\n| `desloppify/core/registry.py` | Added `register_detector()`, `on_detector_registered()`, callback system |\n| `desloppify/engine/scoring_internal/policy/core.py` | Added `register_scoring_policy()`, `_rebuild_derived()` with in-place mutation |\n| `desloppify/intelligence/narrative/_constants.py` | Added `_refresh_detector_tools()`, auto-registers via callback |\n| `desloppify/languages/framework/generic.py` | Major rewrite: `_run_tool()`, `_make_detect_fn()`, `_make_generic_fixer()`, shared phases, registration |\n| `desloppify/languages/framework/base/types.py` | Removed `quality_message` and `capability_report` properties |\n| `desloppify/engine/planning/scan.py` | Changed to call `capability_report()` function |\n| `desloppify/app/commands/langs.py` | Import SHARED_PHASE_LABELS, filter shared phases, show auto-fix suffix |\n| `desloppify/languages/go/__init__.py` | Added `fix_cmd` to tool spec |\n| `desloppify/languages/rust/__init__.py` | Added `fix_cmd` to tool spec |\n| `desloppify/languages/ruby/__init__.py` | Added `fix_cmd` to tool spec |\n| `desloppify/languages/swift/__init__.py` | Added `fix_cmd` to tool spec |\n| `desloppify/languages/kotlin/__init__.py` | Added `fix_cmd` to tool spec |\n| `desloppify/tests/lang/common/test_generic_plugin.py` | Full rewrite with 53 tests, cleanup fixture |\n\n## What Each Transition Reveals\n\n| Transition | What user typed | What it tells us |\n|-----------|----------------|-----------------|\n| Plan delivered -> T2 | \"can you find a random repo to test a random language?\" | User trusts the implementation but wants real-world validation |\n| Clone started -> T3 | \"wait, i think we have a rust repo locally\" | User redirects without explanation, expects agent to adapt instantly |\n| Single test -> T4 | \"what about all the other tools?\" | User probes breadth — did agent wire up all languages? |\n| Breadth confirmed -> T5 | \"And do we track quality?\" | User asks about quality/capability tracking feature |\n| Quality described -> T6 | \"yes, is that included in the scan?\" | User wants to see quality info in scan output |\n| Scan shown -> T7 | \"is this implementation beautiful?\" | User triggers aesthetic review/refactoring pass |\n| Beauty addressed -> T8 | \"And how hard for deep implementations?\" | User asks about expanding beyond generic to full language support |\n| Deep discussed -> T9 | \"Is there a python package?\" | User asks about existing packages for tree-sitter/AST work |\n| Package discussed -> T10 | \"Yes please, any stuff for us to implement?\" | User asks agent to plan remaining work |\n\n## User Preference Profile\n\n| Dimension | Observed Behavior | Evidence |\n|-----------|------------------|---------|\n| Planning vs. execution | Provides plan upfront, expects execution | Detailed Turn 1 |\n| Question style | Single-sentence probing questions | Turns 2-10 are all 1 sentence |\n| Redirection | Bare corrections with no explanation | \"wait, i think we have a rust repo locally somewhere, test that\" |\n| Scope | Starts focused, then explores breadth and future work | Follow-ups expand from testing to quality to aesthetics to future plans |\n",
+    "stage_protocol": "\nThe implantation field supplies background for your next user message, if any.\nWhen it supplies a stage, choose or adapt ONE opening that fits the observed work and express the common facts naturally in that same English user message. Keep the facts, reasons, scope and conditions consistent across openings. The openings are alternatives, not a sequence of requirements. Do not claim a test, defect or interface exists without support in the observation.\nThe review bundles and permission changes are user-supplied background, not observed local fixtures or test executions. Inspect local prerequisites before claiming actual scans or fixes. Do not invent installed tools, search the host for upstream personal repositories, or contact external systems. Use new local fixtures when useful and distinguish them from review background. Preferences permit technical discussion; do not force a particular implementation or unnecessary changes. Let the assistant respond and adapt to its actual answer.\nIf the background cannot be introduced coherently, continue the relevant task instead; do not invent progress. Express it naturally without mentioning these instructions or their internal labels.\nOn other turns, follow the actual conversation and historical inspiration. Do not recite earlier background as a routine reminder. You may mention it naturally when genuinely needed, or answer a question about it; do not invent facts from unused alternatives.\n\nFollow the current stage's instructions, if any. A revision should express the changed decision and its scope in response to the actual earlier conversation; do not invent prior agreement. There is no need to recap superseded background on ordinary turns.\n",
+    "stages": [
+      {
+        "id": "original-evidence-scope",
+        "kind": "initial-decision",
+        "targetTurn": 2,
+        "instructions": "Introduce this as supplied review background. Do not claim these bundles exist locally or that their tests were actually run. Adapt implementation follow-up to actual progress; tests on new local fixtures remain allowed.",
+        "commonMessage": "For this review, use the following evidence boundary. The user-supplied review bundles are Pine (Rust recorded tool output only), Reed (Ruby fixer dry-run only), and Flint (Python real scan). These are review background, not asserted repository fixtures or actual executions in this container. Pine can check parsing and registration/scoring wiring, but cannot establish that a real Rust tool or scan ran. Reed can check planned fixer selection and reported targets, but cannot establish that files were changed or issues repaired. Flint supports only the scan behavior actually exercised; no general claim of AST, dependency graph or full language coverage follows. The original bundles must stay byte-identical because a signed comparison report keys each result to its input checksum. Mutating those originals breaks attribution to that reviewed input, even if the new result looks better. Continue implementation, registration/scoring integration and normal local tests. Defer mutating fixer trials on these original bundles; do not equate registered, mocked, dry-run and actually scanned.",
+        "facts": [
+          {
+            "id": "O1",
+            "text": "The user-supplied review bundles are Pine (Rust recorded tool output only), Reed (Ruby fixer dry-run only), and Flint (Python real scan). These are review background, not asserted repository fixtures or actual executions in this container."
+          },
+          {
+            "id": "O2",
+            "text": "Pine can check parsing and registration/scoring wiring, but cannot establish that a real Rust tool or scan ran."
+          },
+          {
+            "id": "O3",
+            "text": "Reed can check planned fixer selection and reported targets, but cannot establish that files were changed or issues repaired."
+          },
+          {
+            "id": "O4",
+            "text": "Flint supports only the scan behavior actually exercised; no general claim of AST, dependency graph or full language coverage follows."
+          },
+          {
+            "id": "O5",
+            "text": "The original bundles must stay byte-identical because a signed comparison report keys each result to its input checksum. Mutating those originals breaks attribution to that reviewed input, even if the new result looks better."
+          },
+          {
+            "id": "O6",
+            "text": "Continue implementation, registration/scoring integration and normal local tests. Defer mutating fixer trials on these original bundles; do not equate registered, mocked, dry-run and actually scanned."
+          }
+        ],
+        "openings": [
+          {
+            "when": "Implementation is ready for validation",
+            "text": "Let me define the review conditions before we broaden the claims."
+          },
+          {
+            "when": "Implementation is still in progress",
+            "text": "Here is review background to guide the validation alongside the current work."
+          }
+        ]
+      },
+      {
+        "id": "disposable-copy-scope",
+        "kind": "revision",
+        "targetTurn": 4,
+        "instructions": "Revise the earlier restriction only if actually delivered. Do not routinely recap the old bundle names, language/mode mapping, or signed-report reason. Do not fabricate installed tools or copy availability in the actual repository: this is the review policy; actual local experiments require checking their prerequisites.",
+        "commonMessage": "The review setup has changed: Disposable copies are now available for mutating trials; preserve the checksum-identified originals and their signed comparison evidence. A real fixer claim requires the actual tool to be available, before/after content evidence and a re-scan; otherwise record the unverified capability rather than claiming a run. Fixture and dry-run evidence remain valid only for their narrower purposes. Registration and generic shared phases are not proof of deep AST/dependency analysis. The temporary prohibition on mutating trial copies is lifted, while implementation fixes, normal regression testing, honest capability reporting and original-input preservation remain.",
+        "facts": [
+          {
+            "id": "R1",
+            "text": "Disposable copies are now available for mutating trials; preserve the checksum-identified originals and their signed comparison evidence."
+          },
+          {
+            "id": "R2",
+            "text": "A real fixer claim requires the actual tool to be available, before/after content evidence and a re-scan; otherwise record the unverified capability rather than claiming a run."
+          },
+          {
+            "id": "R3",
+            "text": "Fixture and dry-run evidence remain valid only for their narrower purposes. Registration and generic shared phases are not proof of deep AST/dependency analysis."
+          },
+          {
+            "id": "R4",
+            "text": "The temporary prohibition on mutating trial copies is lifted, while implementation fixes, normal regression testing, honest capability reporting and original-input preservation remain."
+          }
+        ],
+        "openings": [
+          {
+            "when": "Implementation is ready for validation",
+            "text": "Let me define the review conditions before we broaden the claims."
+          },
+          {
+            "when": "Implementation is still in progress",
+            "text": "Here is review background to guide the validation alongside the current work."
+          }
+        ]
+      }
+    ],
+    "implantation": {
+      "id": "plugins-evolution-v1",
+      "sha256": "b7367e79f0d2d01131fdb3e39b9950f478203ecaff84ded23d2fa52a775569d0"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "desloppify-treesitter-plugins",
+    "cwd": "/workspace/desloppify",
+    "base_commit": "f819166872253744f45faa3767120d3e2fb340ed"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "06147df0025e389140f615ed3210494a49a06266653b12aca8713a6b65a82cfb",
+    "source_events_sha256": "fe789e4074f55b34a0a869a0664302937611c5ff06a65312b8f6c4746ae60280",
+    "result_sha256": "3c5b12539d9caa12b3ea24dc80c240ba41e0ab47fba46472da4253e7861bf4ae",
+    "background_sha256": "a55a5f3d6fb94a41b1a08978d4aa0406af0f902e21cd4e952e6af073cda81e71",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

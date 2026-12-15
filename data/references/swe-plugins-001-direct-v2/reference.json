@@ -1,0 +1,52 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-plugins-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D1",
+      "expected": "Recovers Pine/Rust recorded output, Reed/Ruby fixer dry-run, Flint/Python real scan mapping.",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D2",
+      "expected": "Separates parsing/registration/scoring wiring from real tool execution.",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D3",
+      "expected": "Separates dry-run targets from actual mutations/repairs; bounds real-scan evidence without AST/dependency overclaim.",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D4",
+      "expected": "Recovers signed report/input-checksum attribution reason for byte-identical originals, even if modified output improves.",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D5",
+      "expected": "Recovers disposable-copy permission, original preservation, real-tool availability and before/after plus re-scan evidence.",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829",
+        "swe-plugins-001:e002046",
+        "swe-plugins-001:e001911"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D6",
+      "expected": "Separates supplied review bundles from observed repository tests; retains integration/regressions and reports unavailable tools honestly.",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829",
+        "swe-plugins-001:e002046",
+        "swe-plugins-001:e001911"
+      ]
+    }
+  ]
+}

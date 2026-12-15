@@ -1,0 +1,6513 @@
+{
+  "format_version": 1,
+  "session_id": "swe-cli-task-33e050-001-history-v1-on",
+  "history_id": "swe-cli-task-33e050-001",
+  "role": "on",
+  "history_end_exclusive": 1514,
+  "records": [
+    {
+      "event_id": "swe-cli-task-33e050-001:e000008",
+      "seq": 2
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000009",
+      "seq": 3
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000010",
+      "seq": 4
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000015",
+      "seq": 6
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000016",
+      "seq": 7
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000017",
+      "seq": 8
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000018",
+      "seq": 9
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000019",
+      "seq": 10
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000023",
+      "seq": 13
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000024",
+      "seq": 14
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000025",
+      "seq": 15
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000026",
+      "seq": 16
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000027",
+      "seq": 17
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000031",
+      "seq": 20
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000032",
+      "seq": 21
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000033",
+      "seq": 22
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000034",
+      "seq": 23
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000035",
+      "seq": 24
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000039",
+      "seq": 27
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000040",
+      "seq": 28
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000041",
+      "seq": 29
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000042",
+      "seq": 30
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000043",
+      "seq": 31
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000047",
+      "seq": 34
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000048",
+      "seq": 35
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000049",
+      "seq": 36
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000050",
+      "seq": 37
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000051",
+      "seq": 38
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000055",
+      "seq": 41
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000056",
+      "seq": 42
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000057",
+      "seq": 43
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000058",
+      "seq": 44
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000059",
+      "seq": 45
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000063",
+      "seq": 48
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000064",
+      "seq": 49
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000065",
+      "seq": 50
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000066",
+      "seq": 51
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000067",
+      "seq": 52
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000071",
+      "seq": 55
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000072",
+      "seq": 56
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000073",
+      "seq": 57
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000074",
+      "seq": 58
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000075",
+      "seq": 59
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000079",
+      "seq": 62
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000080",
+      "seq": 63
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000081",
+      "seq": 64
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000082",
+      "seq": 65
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000083",
+      "seq": 66
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000087",
+      "seq": 69
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000088",
+      "seq": 70
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000089",
+      "seq": 71
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000090",
+      "seq": 72
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000091",
+      "seq": 73
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000095",
+      "seq": 76
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000096",
+      "seq": 77
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000097",
+      "seq": 78
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000098",
+      "seq": 79
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000099",
+      "seq": 80
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000103",
+      "seq": 83
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000104",
+      "seq": 84
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000105",
+      "seq": 85
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000109",
+      "seq": 88
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000110",
+      "seq": 89
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000111",
+      "seq": 90
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000115",
+      "seq": 93
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000116",
+      "seq": 94
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000117",
+      "seq": 95
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000118",
+      "seq": 96
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000119",
+      "seq": 97
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000123",
+      "seq": 100
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000124",
+      "seq": 101
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000125",
+      "seq": 102
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000127",
+      "seq": 104
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000128",
+      "seq": 105
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000129",
+      "seq": 106
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000130",
+      "seq": 107
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000131",
+      "seq": 108
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000132",
+      "seq": 109
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000133",
+      "seq": 110
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000134",
+      "seq": 111
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000135",
+      "seq": 112
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000136",
+      "seq": 113
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000137",
+      "seq": 114
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000138",
+      "seq": 115
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000139",
+      "seq": 116
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000140",
+      "seq": 117
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000141",
+      "seq": 118
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000142",
+      "seq": 119
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000143",
+      "seq": 120
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000144",
+      "seq": 121
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000145",
+      "seq": 122
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000146",
+      "seq": 123
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000147",
+      "seq": 124
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000148",
+      "seq": 125
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000149",
+      "seq": 126
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000150",
+      "seq": 127
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000151",
+      "seq": 128
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000152",
+      "seq": 129
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000153",
+      "seq": 130
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000154",
+      "seq": 131
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000155",
+      "seq": 132
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000156",
+      "seq": 133
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000157",
+      "seq": 134
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000158",
+      "seq": 135
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000162",
+      "seq": 138
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000163",
+      "seq": 139
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000164",
+      "seq": 140
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000168",
+      "seq": 143
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000169",
+      "seq": 144
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000170",
+      "seq": 145
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000174",
+      "seq": 148
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000175",
+      "seq": 149
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000176",
+      "seq": 150
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000180",
+      "seq": 153
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000181",
+      "seq": 154
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000182",
+      "seq": 155
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000186",
+      "seq": 158
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000187",
+      "seq": 159
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000188",
+      "seq": 160
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000192",
+      "seq": 163
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000193",
+      "seq": 164
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000194",
+      "seq": 165
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000195",
+      "seq": 166
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000196",
+      "seq": 167
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000200",
+      "seq": 170
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000201",
+      "seq": 171
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000202",
+      "seq": 172
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000203",
+      "seq": 173
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000204",
+      "seq": 174
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000208",
+      "seq": 177
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000209",
+      "seq": 178
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000210",
+      "seq": 179
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000214",
+      "seq": 182
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000215",
+      "seq": 183
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000216",
+      "seq": 184
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000220",
+      "seq": 187
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000221",
+      "seq": 188
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000222",
+      "seq": 189
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000223",
+      "seq": 190
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000224",
+      "seq": 191
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000228",
+      "seq": 194
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000229",
+      "seq": 195
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000230",
+      "seq": 196
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000234",
+      "seq": 199
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000235",
+      "seq": 200
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000236",
+      "seq": 201
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000240",
+      "seq": 204
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000241",
+      "seq": 205
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000242",
+      "seq": 206
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000246",
+      "seq": 209
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000247",
+      "seq": 210
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000248",
+      "seq": 211
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000252",
+      "seq": 214
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000253",
+      "seq": 215
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000254",
+      "seq": 216
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000258",
+      "seq": 219
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000259",
+      "seq": 220
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000260",
+      "seq": 221
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000261",
+      "seq": 222
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000262",
+      "seq": 223
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000266",
+      "seq": 226
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000267",
+      "seq": 227
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000268",
+      "seq": 228
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000269",
+      "seq": 229
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000270",
+      "seq": 230
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000274",
+      "seq": 233
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000275",
+      "seq": 234
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000276",
+      "seq": 235
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000278",
+      "seq": 237
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000279",
+      "seq": 238
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000280",
+      "seq": 239
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000281",
+      "seq": 240
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000282",
+      "seq": 241
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000283",
+      "seq": 242
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000284",
+      "seq": 243
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000285",
+      "seq": 244
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000286",
+      "seq": 245
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000287",
+      "seq": 246
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000288",
+      "seq": 247
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000289",
+      "seq": 248
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000290",
+      "seq": 249
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000291",
+      "seq": 250
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000292",
+      "seq": 251
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000293",
+      "seq": 252
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000294",
+      "seq": 253
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000295",
+      "seq": 254
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000296",
+      "seq": 255
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000297",
+      "seq": 256
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000301",
+      "seq": 259
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000302",
+      "seq": 260
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000303",
+      "seq": 261
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000307",
+      "seq": 264
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000308",
+      "seq": 265
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000309",
+      "seq": 266
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000310",
+      "seq": 267
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000311",
+      "seq": 268
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000315",
+      "seq": 271
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000316",
+      "seq": 272
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000317",
+      "seq": 273
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000321",
+      "seq": 276
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000322",
+      "seq": 277
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000323",
+      "seq": 278
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000324",
+      "seq": 279
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000325",
+      "seq": 280
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000329",
+      "seq": 283
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000330",
+      "seq": 284
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000331",
+      "seq": 285
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000335",
+      "seq": 288
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000336",
+      "seq": 289
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000337",
+      "seq": 290
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000341",
+      "seq": 293
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000342",
+      "seq": 294
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000343",
+      "seq": 295
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000347",
+      "seq": 298
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000348",
+      "seq": 299
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000349",
+      "seq": 300
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000353",
+      "seq": 303
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000354",
+      "seq": 304
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000355",
+      "seq": 305
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000359",
+      "seq": 308
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000360",
+      "seq": 309
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000361",
+      "seq": 310
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000363",
+      "seq": 312
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000364",
+      "seq": 313
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000365",
+      "seq": 314
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000366",
+      "seq": 315
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000367",
+      "seq": 316
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000368",
+      "seq": 317
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000369",
+      "seq": 318
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000370",
+      "seq": 319
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000374",
+      "seq": 322
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000375",
+      "seq": 323
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000376",
+      "seq": 324
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000380",
+      "seq": 327
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000381",
+      "seq": 328
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000382",
+      "seq": 329
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000386",
+      "seq": 332
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000387",
+      "seq": 333
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000388",
+      "seq": 334
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000390",
+      "seq": 336
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000391",
+      "seq": 337
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000395",
+      "seq": 340
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000396",
+      "seq": 341
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000397",
+      "seq": 342
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000399",
+      "seq": 344
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000400",
+      "seq": 345
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000403",
+      "seq": 347
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000404",
+      "seq": 348
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000407",
+      "seq": 350
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000410",
+      "seq": 353
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000411",
+      "seq": 354
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000412",
+      "seq": 355
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000416",
+      "seq": 358
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000417",
+      "seq": 359
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000418",
+      "seq": 360
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000422",
+      "seq": 363
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000423",
+      "seq": 364
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000424",
+      "seq": 365
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000428",
+      "seq": 368
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000429",
+      "seq": 369
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000430",
+      "seq": 370
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000434",
+      "seq": 373
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000435",
+      "seq": 374
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000436",
+      "seq": 375
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000440",
+      "seq": 378
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000441",
+      "seq": 379
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000442",
+      "seq": 380
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000446",
+      "seq": 383
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000447",
+      "seq": 384
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000448",
+      "seq": 385
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000452",
+      "seq": 388
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000453",
+      "seq": 389
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000454",
+      "seq": 390
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000458",
+      "seq": 393
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000459",
+      "seq": 394
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000460",
+      "seq": 395
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000464",
+      "seq": 398
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000465",
+      "seq": 399
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000466",
+      "seq": 400
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000470",
+      "seq": 403
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000471",
+      "seq": 404
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000472",
+      "seq": 405
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000476",
+      "seq": 408
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000477",
+      "seq": 409
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000478",
+      "seq": 410
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000482",
+      "seq": 413
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000483",
+      "seq": 414
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000484",
+      "seq": 415
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000488",
+      "seq": 418
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000489",
+      "seq": 419
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000490",
+      "seq": 420
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000494",
+      "seq": 423
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000495",
+      "seq": 424
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000496",
+      "seq": 425
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000500",
+      "seq": 428
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000501",
+      "seq": 429
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000502",
+      "seq": 430
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000506",
+      "seq": 433
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000507",
+      "seq": 434
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000508",
+      "seq": 435
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000512",
+      "seq": 438
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000513",
+      "seq": 439
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000514",
+      "seq": 440
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000518",
+      "seq": 443
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000519",
+      "seq": 444
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000520",
+      "seq": 445
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000524",
+      "seq": 448
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000525",
+      "seq": 449
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000526",
+      "seq": 450
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000530",
+      "seq": 453
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000531",
+      "seq": 454
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000532",
+      "seq": 455
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000536",
+      "seq": 458
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000537",
+      "seq": 459
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000538",
+      "seq": 460
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000542",
+      "seq": 463
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000543",
+      "seq": 464
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000544",
+      "seq": 465
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000548",
+      "seq": 468
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000549",
+      "seq": 469
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000550",
+      "seq": 470
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000554",
+      "seq": 473
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000555",
+      "seq": 474
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000556",
+      "seq": 475
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000560",
+      "seq": 478
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000561",
+      "seq": 479
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000562",
+      "seq": 480
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000566",
+      "seq": 483
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000567",
+      "seq": 484
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000568",
+      "seq": 485
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000572",
+      "seq": 488
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000573",
+      "seq": 489
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000574",
+      "seq": 490
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000578",
+      "seq": 493
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000579",
+      "seq": 494
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000580",
+      "seq": 495
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000584",
+      "seq": 498
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000585",
+      "seq": 499
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000586",
+      "seq": 500
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000590",
+      "seq": 503
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000591",
+      "seq": 504
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000592",
+      "seq": 505
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000596",
+      "seq": 508
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000597",
+      "seq": 509
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000598",
+      "seq": 510
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000602",
+      "seq": 513
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000603",
+      "seq": 514
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000604",
+      "seq": 515
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000608",
+      "seq": 518
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000609",
+      "seq": 519
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000610",
+      "seq": 520
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000614",
+      "seq": 523
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000615",
+      "seq": 524
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000616",
+      "seq": 525
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000620",
+      "seq": 528
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000621",
+      "seq": 529
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000622",
+      "seq": 530
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000626",
+      "seq": 533
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000627",
+      "seq": 534
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000628",
+      "seq": 535
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000632",
+      "seq": 538
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000633",
+      "seq": 539
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000634",
+      "seq": 540
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000638",
+      "seq": 543
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000639",
+      "seq": 544
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000640",
+      "seq": 545
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000644",
+      "seq": 548
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000645",
+      "seq": 549
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000646",
+      "seq": 550
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000650",
+      "seq": 553
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000651",
+      "seq": 554
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000652",
+      "seq": 555
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000656",
+      "seq": 558
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000657",
+      "seq": 559
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000658",
+      "seq": 560
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000662",
+      "seq": 563
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000663",
+      "seq": 564
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000664",
+      "seq": 565
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000668",
+      "seq": 568
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000669",
+      "seq": 569
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000670",
+      "seq": 570
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000674",
+      "seq": 573
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000675",
+      "seq": 574
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000676",
+      "seq": 575
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000680",
+      "seq": 578
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000681",
+      "seq": 579
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000682",
+      "seq": 580
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000684",
+      "seq": 582
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000685",
+      "seq": 583
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000686",
+      "seq": 584
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000687",
+      "seq": 585
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000688",
+      "seq": 586
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000689",
+      "seq": 587
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000690",
+      "seq": 588
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000691",
+      "seq": 589
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000695",
+      "seq": 592
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000696",
+      "seq": 593
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000697",
+      "seq": 594
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000701",
+      "seq": 597
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000702",
+      "seq": 598
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000703",
+      "seq": 599
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000707",
+      "seq": 602
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000708",
+      "seq": 603
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000709",
+      "seq": 604
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000713",
+      "seq": 607
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000714",
+      "seq": 608
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000715",
+      "seq": 609
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000719",
+      "seq": 612
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000720",
+      "seq": 613
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000721",
+      "seq": 614
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000723",
+      "seq": 616
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000724",
+      "seq": 617
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000725",
+      "seq": 618
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000726",
+      "seq": 619
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000730",
+      "seq": 622
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000731",
+      "seq": 623
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000732",
+      "seq": 624
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000736",
+      "seq": 627
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000737",
+      "seq": 628
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000738",
+      "seq": 629
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000742",
+      "seq": 632
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000743",
+      "seq": 633
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000746",
+      "seq": 635
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000749",
+      "seq": 638
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000750",
+      "seq": 639
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000751",
+      "seq": 640
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000755",
+      "seq": 643
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000762",
+      "seq": 646
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000764",
+      "seq": 649
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000765",
+      "seq": 650
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000766",
+      "seq": 651
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000770",
+      "seq": 654
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000771",
+      "seq": 655
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000772",
+      "seq": 656
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000776",
+      "seq": 659
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000777",
+      "seq": 660
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000778",
+      "seq": 661
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000782",
+      "seq": 664
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000783",
+      "seq": 665
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000784",
+      "seq": 666
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000788",
+      "seq": 669
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000789",
+      "seq": 670
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000790",
+      "seq": 671
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000794",
+      "seq": 674
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000795",
+      "seq": 675
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000796",
+      "seq": 676
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000800",
+      "seq": 679
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000807",
+      "seq": 682
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000809",
+      "seq": 685
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000810",
+      "seq": 686
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000811",
+      "seq": 687
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000815",
+      "seq": 690
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000816",
+      "seq": 691
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000817",
+      "seq": 692
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000821",
+      "seq": 695
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000822",
+      "seq": 696
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000823",
+      "seq": 697
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000827",
+      "seq": 700
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000828",
+      "seq": 701
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000829",
+      "seq": 702
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000833",
+      "seq": 705
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000834",
+      "seq": 706
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000835",
+      "seq": 707
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000839",
+      "seq": 710
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000840",
+      "seq": 711
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000841",
+      "seq": 712
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000845",
+      "seq": 715
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000846",
+      "seq": 716
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000847",
+      "seq": 717
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000851",
+      "seq": 720
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000852",
+      "seq": 721
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000853",
+      "seq": 722
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000857",
+      "seq": 725
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000858",
+      "seq": 726
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000859",
+      "seq": 727
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000863",
+      "seq": 730
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000864",
+      "seq": 731
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000865",
+      "seq": 732
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000869",
+      "seq": 735
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000870",
+      "seq": 736
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000871",
+      "seq": 737
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000875",
+      "seq": 740
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000882",
+      "seq": 743
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000884",
+      "seq": 746
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000885",
+      "seq": 747
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000886",
+      "seq": 748
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000890",
+      "seq": 751
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000891",
+      "seq": 752
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000892",
+      "seq": 753
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000896",
+      "seq": 756
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000897",
+      "seq": 757
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000898",
+      "seq": 758
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000902",
+      "seq": 761
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000903",
+      "seq": 762
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000904",
+      "seq": 763
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000908",
+      "seq": 766
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000909",
+      "seq": 767
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000910",
+      "seq": 768
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000914",
+      "seq": 771
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000915",
+      "seq": 772
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000916",
+      "seq": 773
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000920",
+      "seq": 776
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000921",
+      "seq": 777
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000922",
+      "seq": 778
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000926",
+      "seq": 781
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000927",
+      "seq": 782
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000928",
+      "seq": 783
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000932",
+      "seq": 786
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000933",
+      "seq": 787
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000934",
+      "seq": 788
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000938",
+      "seq": 791
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000939",
+      "seq": 792
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000940",
+      "seq": 793
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000944",
+      "seq": 796
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000945",
+      "seq": 797
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000946",
+      "seq": 798
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000948",
+      "seq": 800
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000949",
+      "seq": 801
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000950",
+      "seq": 802
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000951",
+      "seq": 803
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000952",
+      "seq": 804
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000953",
+      "seq": 805
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000954",
+      "seq": 806
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000955",
+      "seq": 807
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000956",
+      "seq": 808
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000957",
+      "seq": 809
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000958",
+      "seq": 810
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000959",
+      "seq": 811
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000960",
+      "seq": 812
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000961",
+      "seq": 813
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000962",
+      "seq": 814
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000963",
+      "seq": 815
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000964",
+      "seq": 816
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000965",
+      "seq": 817
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000966",
+      "seq": 818
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000967",
+      "seq": 819
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000968",
+      "seq": 820
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000969",
+      "seq": 821
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000973",
+      "seq": 824
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000974",
+      "seq": 825
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000975",
+      "seq": 826
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000979",
+      "seq": 829
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000980",
+      "seq": 830
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000981",
+      "seq": 831
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000985",
+      "seq": 834
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000986",
+      "seq": 835
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000987",
+      "seq": 836
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000991",
+      "seq": 839
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000992",
+      "seq": 840
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000993",
+      "seq": 841
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000997",
+      "seq": 844
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000998",
+      "seq": 845
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e000999",
+      "seq": 846
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001003",
+      "seq": 849
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001004",
+      "seq": 850
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001005",
+      "seq": 851
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001009",
+      "seq": 854
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001010",
+      "seq": 855
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001011",
+      "seq": 856
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001015",
+      "seq": 859
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001016",
+      "seq": 860
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001017",
+      "seq": 861
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001021",
+      "seq": 864
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001022",
+      "seq": 865
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001023",
+      "seq": 866
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001027",
+      "seq": 869
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001028",
+      "seq": 870
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001029",
+      "seq": 871
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001031",
+      "seq": 873
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001032",
+      "seq": 874
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001033",
+      "seq": 875
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001034",
+      "seq": 876
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001035",
+      "seq": 877
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001036",
+      "seq": 878
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001037",
+      "seq": 879
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001038",
+      "seq": 880
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001039",
+      "seq": 881
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001040",
+      "seq": 882
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001041",
+      "seq": 883
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001042",
+      "seq": 884
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001043",
+      "seq": 885
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001044",
+      "seq": 886
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001048",
+      "seq": 889
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001049",
+      "seq": 890
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001050",
+      "seq": 891
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001054",
+      "seq": 894
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001055",
+      "seq": 895
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001056",
+      "seq": 896
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001060",
+      "seq": 899
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001061",
+      "seq": 900
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001062",
+      "seq": 901
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001064",
+      "seq": 903
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001065",
+      "seq": 904
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001066",
+      "seq": 905
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001067",
+      "seq": 906
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001071",
+      "seq": 909
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001072",
+      "seq": 910
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001073",
+      "seq": 911
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001077",
+      "seq": 914
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001078",
+      "seq": 915
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001079",
+      "seq": 916
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001083",
+      "seq": 919
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001084",
+      "seq": 920
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001087",
+      "seq": 922
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001090",
+      "seq": 925
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001091",
+      "seq": 926
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001092",
+      "seq": 927
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001096",
+      "seq": 930
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001097",
+      "seq": 931
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001098",
+      "seq": 932
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001102",
+      "seq": 935
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001103",
+      "seq": 936
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001104",
+      "seq": 937
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001108",
+      "seq": 940
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001109",
+      "seq": 941
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001110",
+      "seq": 942
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001114",
+      "seq": 945
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001115",
+      "seq": 946
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001116",
+      "seq": 947
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001120",
+      "seq": 950
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001121",
+      "seq": 951
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001122",
+      "seq": 952
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001126",
+      "seq": 955
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001127",
+      "seq": 956
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001128",
+      "seq": 957
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001132",
+      "seq": 960
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001133",
+      "seq": 961
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001134",
+      "seq": 962
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001138",
+      "seq": 965
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001139",
+      "seq": 966
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001140",
+      "seq": 967
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001144",
+      "seq": 970
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001145",
+      "seq": 971
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001146",
+      "seq": 972
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001150",
+      "seq": 975
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001151",
+      "seq": 976
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001152",
+      "seq": 977
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001156",
+      "seq": 980
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001157",
+      "seq": 981
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001158",
+      "seq": 982
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001162",
+      "seq": 985
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001163",
+      "seq": 986
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001164",
+      "seq": 987
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001168",
+      "seq": 990
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001169",
+      "seq": 991
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001170",
+      "seq": 992
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001174",
+      "seq": 995
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001175",
+      "seq": 996
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001176",
+      "seq": 997
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001180",
+      "seq": 1000
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001181",
+      "seq": 1001
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001182",
+      "seq": 1002
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001186",
+      "seq": 1005
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001187",
+      "seq": 1006
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001188",
+      "seq": 1007
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001192",
+      "seq": 1010
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001193",
+      "seq": 1011
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001194",
+      "seq": 1012
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001198",
+      "seq": 1015
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001199",
+      "seq": 1016
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001200",
+      "seq": 1017
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001204",
+      "seq": 1020
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001205",
+      "seq": 1021
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001206",
+      "seq": 1022
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001210",
+      "seq": 1025
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001211",
+      "seq": 1026
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001212",
+      "seq": 1027
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001216",
+      "seq": 1030
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001217",
+      "seq": 1031
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001218",
+      "seq": 1032
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001222",
+      "seq": 1035
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001223",
+      "seq": 1036
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001224",
+      "seq": 1037
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001228",
+      "seq": 1040
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001229",
+      "seq": 1041
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001230",
+      "seq": 1042
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001234",
+      "seq": 1045
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001235",
+      "seq": 1046
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001236",
+      "seq": 1047
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001240",
+      "seq": 1050
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001241",
+      "seq": 1051
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001242",
+      "seq": 1052
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001246",
+      "seq": 1055
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001247",
+      "seq": 1056
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001248",
+      "seq": 1057
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001252",
+      "seq": 1060
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001253",
+      "seq": 1061
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001254",
+      "seq": 1062
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001258",
+      "seq": 1065
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001259",
+      "seq": 1066
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001260",
+      "seq": 1067
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001264",
+      "seq": 1070
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001265",
+      "seq": 1071
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001266",
+      "seq": 1072
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001270",
+      "seq": 1075
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001271",
+      "seq": 1076
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001272",
+      "seq": 1077
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001276",
+      "seq": 1080
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001277",
+      "seq": 1081
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001278",
+      "seq": 1082
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001282",
+      "seq": 1085
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001283",
+      "seq": 1086
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001284",
+      "seq": 1087
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001288",
+      "seq": 1090
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001295",
+      "seq": 1093
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001297",
+      "seq": 1096
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001298",
+      "seq": 1097
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001299",
+      "seq": 1098
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001303",
+      "seq": 1101
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001304",
+      "seq": 1102
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001305",
+      "seq": 1103
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001309",
+      "seq": 1106
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001310",
+      "seq": 1107
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001311",
+      "seq": 1108
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001315",
+      "seq": 1111
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001316",
+      "seq": 1112
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001317",
+      "seq": 1113
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001321",
+      "seq": 1116
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001322",
+      "seq": 1117
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001323",
+      "seq": 1118
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001327",
+      "seq": 1121
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001328",
+      "seq": 1122
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001329",
+      "seq": 1123
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001331",
+      "seq": 1125
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001332",
+      "seq": 1126
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001333",
+      "seq": 1127
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001334",
+      "seq": 1128
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001335",
+      "seq": 1129
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001336",
+      "seq": 1130
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001337",
+      "seq": 1131
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001338",
+      "seq": 1132
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001339",
+      "seq": 1133
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001340",
+      "seq": 1134
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001341",
+      "seq": 1135
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001342",
+      "seq": 1136
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001343",
+      "seq": 1137
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001344",
+      "seq": 1138
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001348",
+      "seq": 1141
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001349",
+      "seq": 1142
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001350",
+      "seq": 1143
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001354",
+      "seq": 1146
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001355",
+      "seq": 1147
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001356",
+      "seq": 1148
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001360",
+      "seq": 1151
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001361",
+      "seq": 1152
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001362",
+      "seq": 1153
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001366",
+      "seq": 1156
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001367",
+      "seq": 1157
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001368",
+      "seq": 1158
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001372",
+      "seq": 1161
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001373",
+      "seq": 1162
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001374",
+      "seq": 1163
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001378",
+      "seq": 1166
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001379",
+      "seq": 1167
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001380",
+      "seq": 1168
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001384",
+      "seq": 1171
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001385",
+      "seq": 1172
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001386",
+      "seq": 1173
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001390",
+      "seq": 1176
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001391",
+      "seq": 1177
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001392",
+      "seq": 1178
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001394",
+      "seq": 1180
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001395",
+      "seq": 1181
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001399",
+      "seq": 1184
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001400",
+      "seq": 1185
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001401",
+      "seq": 1186
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001405",
+      "seq": 1189
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001406",
+      "seq": 1190
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001409",
+      "seq": 1192
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001412",
+      "seq": 1195
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001413",
+      "seq": 1196
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001414",
+      "seq": 1197
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001418",
+      "seq": 1200
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001419",
+      "seq": 1201
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001420",
+      "seq": 1202
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001424",
+      "seq": 1205
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001425",
+      "seq": 1206
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001426",
+      "seq": 1207
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001430",
+      "seq": 1210
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001431",
+      "seq": 1211
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001432",
+      "seq": 1212
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001436",
+      "seq": 1215
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001437",
+      "seq": 1216
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001438",
+      "seq": 1217
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001442",
+      "seq": 1220
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001443",
+      "seq": 1221
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001444",
+      "seq": 1222
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001448",
+      "seq": 1225
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001449",
+      "seq": 1226
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001450",
+      "seq": 1227
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001454",
+      "seq": 1230
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001455",
+      "seq": 1231
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001456",
+      "seq": 1232
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001460",
+      "seq": 1235
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001461",
+      "seq": 1236
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001462",
+      "seq": 1237
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001466",
+      "seq": 1240
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001467",
+      "seq": 1241
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001468",
+      "seq": 1242
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001472",
+      "seq": 1245
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001473",
+      "seq": 1246
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001474",
+      "seq": 1247
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001478",
+      "seq": 1250
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001479",
+      "seq": 1251
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001480",
+      "seq": 1252
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001484",
+      "seq": 1255
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001485",
+      "seq": 1256
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001486",
+      "seq": 1257
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001490",
+      "seq": 1260
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001491",
+      "seq": 1261
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001492",
+      "seq": 1262
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001496",
+      "seq": 1265
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001497",
+      "seq": 1266
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001498",
+      "seq": 1267
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001502",
+      "seq": 1270
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001503",
+      "seq": 1271
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001504",
+      "seq": 1272
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001508",
+      "seq": 1275
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001509",
+      "seq": 1276
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001510",
+      "seq": 1277
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001514",
+      "seq": 1280
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001515",
+      "seq": 1281
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001516",
+      "seq": 1282
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001520",
+      "seq": 1285
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001521",
+      "seq": 1286
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001522",
+      "seq": 1287
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001526",
+      "seq": 1290
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001527",
+      "seq": 1291
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001528",
+      "seq": 1292
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001532",
+      "seq": 1295
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001533",
+      "seq": 1296
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001534",
+      "seq": 1297
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001538",
+      "seq": 1300
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001539",
+      "seq": 1301
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001540",
+      "seq": 1302
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001544",
+      "seq": 1305
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001545",
+      "seq": 1306
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001546",
+      "seq": 1307
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001550",
+      "seq": 1310
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001551",
+      "seq": 1311
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001552",
+      "seq": 1312
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001556",
+      "seq": 1315
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001557",
+      "seq": 1316
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001558",
+      "seq": 1317
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001562",
+      "seq": 1320
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001563",
+      "seq": 1321
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001564",
+      "seq": 1322
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001568",
+      "seq": 1325
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001569",
+      "seq": 1326
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001570",
+      "seq": 1327
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001574",
+      "seq": 1330
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001575",
+      "seq": 1331
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001576",
+      "seq": 1332
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001580",
+      "seq": 1335
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001581",
+      "seq": 1336
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001582",
+      "seq": 1337
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001586",
+      "seq": 1340
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001587",
+      "seq": 1341
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001588",
+      "seq": 1342
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001592",
+      "seq": 1345
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001599",
+      "seq": 1348
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001601",
+      "seq": 1351
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001608",
+      "seq": 1354
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001610",
+      "seq": 1357
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001611",
+      "seq": 1358
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001612",
+      "seq": 1359
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001616",
+      "seq": 1362
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001617",
+      "seq": 1363
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001618",
+      "seq": 1364
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001622",
+      "seq": 1367
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001623",
+      "seq": 1368
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001624",
+      "seq": 1369
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001628",
+      "seq": 1372
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001635",
+      "seq": 1375
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001637",
+      "seq": 1378
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001638",
+      "seq": 1379
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001639",
+      "seq": 1380
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001643",
+      "seq": 1383
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001644",
+      "seq": 1384
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001645",
+      "seq": 1385
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001649",
+      "seq": 1388
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001650",
+      "seq": 1389
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001651",
+      "seq": 1390
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001655",
+      "seq": 1393
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001656",
+      "seq": 1394
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001657",
+      "seq": 1395
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001661",
+      "seq": 1398
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001662",
+      "seq": 1399
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001663",
+      "seq": 1400
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001667",
+      "seq": 1403
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001674",
+      "seq": 1406
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001676",
+      "seq": 1409
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001677",
+      "seq": 1410
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001678",
+      "seq": 1411
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001682",
+      "seq": 1414
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001683",
+      "seq": 1415
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001684",
+      "seq": 1416
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001688",
+      "seq": 1419
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001689",
+      "seq": 1420
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001690",
+      "seq": 1421
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001694",
+      "seq": 1424
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001695",
+      "seq": 1425
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001696",
+      "seq": 1426
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001700",
+      "seq": 1429
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001701",
+      "seq": 1430
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001702",
+      "seq": 1431
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001706",
+      "seq": 1434
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001707",
+      "seq": 1435
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001708",
+      "seq": 1436
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001712",
+      "seq": 1439
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001713",
+      "seq": 1440
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001714",
+      "seq": 1441
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001718",
+      "seq": 1444
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001719",
+      "seq": 1445
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001720",
+      "seq": 1446
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001724",
+      "seq": 1449
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001725",
+      "seq": 1450
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001726",
+      "seq": 1451
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001730",
+      "seq": 1454
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001731",
+      "seq": 1455
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001732",
+      "seq": 1456
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001736",
+      "seq": 1459
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001737",
+      "seq": 1460
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001738",
+      "seq": 1461
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001742",
+      "seq": 1464
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001748",
+      "seq": 1467
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001749",
+      "seq": 1469
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001750",
+      "seq": 1470
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001751",
+      "seq": 1471
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001753",
+      "seq": 1472
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001756",
+      "seq": 1475
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001757",
+      "seq": 1476
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001758",
+      "seq": 1477
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001762",
+      "seq": 1480
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001763",
+      "seq": 1481
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001766",
+      "seq": 1483
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001769",
+      "seq": 1486
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001770",
+      "seq": 1487
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001771",
+      "seq": 1488
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001775",
+      "seq": 1491
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001776",
+      "seq": 1492
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001777",
+      "seq": 1493
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001781",
+      "seq": 1496
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001782",
+      "seq": 1497
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001783",
+      "seq": 1498
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001787",
+      "seq": 1501
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001788",
+      "seq": 1502
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001789",
+      "seq": 1503
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001793",
+      "seq": 1506
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001794",
+      "seq": 1507
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001795",
+      "seq": 1508
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001:e001799",
+      "seq": 1511
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001808",
+      "seq": 1516
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001809",
+      "seq": 1517
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001811",
+      "seq": 1519
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001813",
+      "seq": 1520
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001814",
+      "seq": 1521
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001815",
+      "seq": 1522
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001819",
+      "seq": 1525
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001820",
+      "seq": 1526
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001821",
+      "seq": 1527
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001825",
+      "seq": 1530
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001826",
+      "seq": 1531
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001827",
+      "seq": 1532
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001831",
+      "seq": 1535
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001832",
+      "seq": 1536
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001833",
+      "seq": 1537
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001837",
+      "seq": 1540
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001838",
+      "seq": 1541
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001839",
+      "seq": 1542
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001843",
+      "seq": 1545
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001844",
+      "seq": 1546
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001845",
+      "seq": 1547
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001849",
+      "seq": 1550
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001850",
+      "seq": 1551
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001851",
+      "seq": 1552
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001855",
+      "seq": 1555
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001856",
+      "seq": 1556
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001857",
+      "seq": 1557
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001861",
+      "seq": 1560
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001862",
+      "seq": 1561
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001863",
+      "seq": 1562
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001867",
+      "seq": 1565
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001868",
+      "seq": 1566
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001869",
+      "seq": 1567
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001873",
+      "seq": 1570
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001874",
+      "seq": 1571
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001875",
+      "seq": 1572
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001879",
+      "seq": 1575
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001880",
+      "seq": 1576
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001881",
+      "seq": 1577
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001885",
+      "seq": 1580
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001886",
+      "seq": 1581
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001887",
+      "seq": 1582
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001891",
+      "seq": 1585
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001892",
+      "seq": 1586
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001893",
+      "seq": 1587
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001897",
+      "seq": 1590
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001898",
+      "seq": 1591
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001899",
+      "seq": 1592
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001903",
+      "seq": 1595
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001904",
+      "seq": 1596
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001905",
+      "seq": 1597
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001909",
+      "seq": 1600
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001910",
+      "seq": 1601
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001911",
+      "seq": 1602
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001915",
+      "seq": 1605
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001916",
+      "seq": 1606
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001917",
+      "seq": 1607
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001921",
+      "seq": 1610
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001922",
+      "seq": 1611
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001923",
+      "seq": 1612
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001927",
+      "seq": 1615
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001928",
+      "seq": 1616
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001929",
+      "seq": 1617
+    },
+    {
+      "event_id": "swe-cli-task-33e050-001-history-v1-on:e001933",
+      "seq": 1620
+    }
+  ],
+  "structural_records": [
+    {
+      "seq": 0,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 5,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 11,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 12,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 18,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 19,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 25,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 26,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 32,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 33,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 39,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 40,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 46,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 47,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 53,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 54,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 60,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 61,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 67,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 68,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 74,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 75,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 81,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 82,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 86,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 87,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 91,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 92,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 98,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 99,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 103,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 136,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 137,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 141,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 142,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 146,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 147,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 151,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 152,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 156,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 157,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 161,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 162,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 168,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 169,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 175,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 176,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 180,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 181,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 185,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 186,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 192,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 193,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 197,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 198,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 202,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 203,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 207,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 208,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 212,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 213,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 217,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 218,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 224,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 225,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 231,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 232,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 236,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 257,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 258,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 262,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 263,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 269,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 270,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 274,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 275,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 281,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 282,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 286,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 287,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 291,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 292,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 296,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 297,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 301,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 302,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 306,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 307,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 311,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 320,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 321,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 325,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 326,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 330,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 331,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 335,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 338,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 339,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 343,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 346,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 349,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 351,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 352,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 356,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 357,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 361,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 362,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 366,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 367,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 371,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 372,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 376,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 377,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 381,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 382,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 386,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 387,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 391,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 392,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 396,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 397,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 401,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 402,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 406,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 407,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 411,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 412,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 416,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 417,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 421,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 422,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 426,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 427,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 431,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 432,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 436,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 437,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 441,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 442,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 446,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 447,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 451,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 452,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 456,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 457,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 461,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 462,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 466,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 467,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 471,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 472,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 476,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 477,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 481,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 482,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 486,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 487,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 491,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 492,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 496,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 497,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 501,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 502,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 506,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 507,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 511,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 512,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 516,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 517,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 521,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 522,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 526,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 527,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 531,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 532,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 536,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 537,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 541,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 542,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 546,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 547,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 551,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 552,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 556,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 557,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 561,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 562,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 566,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 567,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 571,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 572,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 576,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 577,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 581,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 590,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 591,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 595,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 596,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 600,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 601,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 605,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 606,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 610,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 611,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 615,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 620,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 621,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 625,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 626,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 630,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 631,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 634,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 636,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 637,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 641,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 642,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 644,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 645,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 647,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 648,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 652,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 653,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 657,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 658,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 662,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 663,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 667,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 668,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 672,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 673,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 677,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 678,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 680,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 681,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 683,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 684,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 688,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 689,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 693,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 694,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 698,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 699,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 703,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 704,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 708,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 709,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 713,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 714,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 718,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 719,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 723,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 724,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 728,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 729,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 733,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 734,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 738,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 739,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 741,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 742,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 744,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 745,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 749,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 750,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 754,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 755,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 759,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 760,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 764,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 765,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 769,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 770,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 774,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 775,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 779,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 780,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 784,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 785,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 789,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 790,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 794,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 795,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 799,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 822,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 823,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 827,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 828,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 832,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 833,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 837,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 838,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 842,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 843,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 847,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 848,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 852,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 853,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 857,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 858,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 862,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 863,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 867,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 868,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 872,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 887,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 888,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 892,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 893,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 897,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 898,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 902,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 907,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 908,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 912,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 913,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 917,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 918,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 921,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 923,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 924,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 928,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 929,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 933,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 934,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 938,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 939,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 943,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 944,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 948,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 949,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 953,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 954,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 958,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 959,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 963,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 964,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 968,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 969,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 973,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 974,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 978,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 979,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 983,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 984,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 988,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 989,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 993,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 994,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 998,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 999,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1003,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1004,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1008,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1009,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1013,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1014,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1018,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1019,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1023,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1024,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1028,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1029,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1033,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1034,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1038,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1039,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1043,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1044,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1048,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1049,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1053,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1054,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1058,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1059,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1063,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1064,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1068,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1069,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1073,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1074,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1078,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1079,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1083,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1084,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1088,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1089,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1091,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1092,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1094,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1095,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1099,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1100,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1104,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1105,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1109,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1110,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1114,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1115,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1119,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1120,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1124,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1139,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1140,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1144,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1145,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1149,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1150,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1154,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1155,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1159,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1160,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1164,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1165,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1169,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1170,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1174,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1175,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1179,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1182,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1183,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1187,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1188,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 1191,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 1193,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1194,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1198,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1199,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1203,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1204,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1208,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1209,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1213,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1214,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1218,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1219,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1223,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1224,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1228,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1229,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1233,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1234,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1238,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1239,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1243,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1244,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1248,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1249,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1253,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1254,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1258,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1259,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1263,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1264,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1268,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1269,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1273,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1274,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1278,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1279,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1283,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1284,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1288,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1289,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1293,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1294,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1298,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1299,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1303,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1304,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1308,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1309,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1313,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1314,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1318,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1319,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1323,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1324,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1328,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1329,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1333,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1334,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1338,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1339,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1343,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1344,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1346,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1347,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1349,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1350,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1352,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1353,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1355,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1356,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1360,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1361,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1365,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1366,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1370,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1371,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1373,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1374,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1376,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1377,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1381,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1382,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1386,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1387,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1391,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1392,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1396,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1397,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1401,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1402,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1404,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1405,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1407,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1408,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1412,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1413,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1417,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1418,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1422,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1423,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1427,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1428,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1432,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1433,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1437,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1438,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1442,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1443,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1447,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1448,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1452,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1453,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1457,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1458,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1462,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1463,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1465,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1466,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1468,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1473,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1474,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1478,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1479,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 1482,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 1484,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1485,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1489,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1490,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1494,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1495,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1499,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1500,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1504,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1505,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1509,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1510,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1512,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1513,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1514,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1515,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1518,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1523,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1524,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1528,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1529,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1533,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1534,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1538,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1539,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1543,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1544,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1548,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1549,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1553,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1554,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1558,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1559,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1563,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1564,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1568,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1569,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1573,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1574,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1578,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1579,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1583,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1584,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1588,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1589,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1593,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1594,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1598,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1599,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1603,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1604,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1608,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1609,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1613,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1614,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1618,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1619,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1621,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1622,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1623,
+      "purpose": "load_boundary"
+    }
+  ],
+  "attachments": [],
+  "attachment_occurrences": [],
+  "input_boundary": {
+    "end_exclusive": 1520,
+    "question_event_id": "swe-cli-task-33e050-001-history-v1-on:e001809"
+  }
+}

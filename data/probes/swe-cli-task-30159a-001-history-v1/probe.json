@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-cli-task-30159a-001-history-v1",
+  "history_id": "swe-cli-task-30159a-001",
+  "history_end_exclusive": 158,
+  "question": "When I raised the account named mise, what did I ask you to deliver before touching the code? In the alternatives you actually presented then, where could the short component-pattern heuristic be wrong in either direction, how and when would you ask mise itself, and what were the tradeoffs of recording the install method or letting the user choose the update command?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-cli-task-30159a-001-history-v1/context.json"
+}

@@ -1,0 +1,3349 @@
+{
+  "format_version": 1,
+  "session_id": "swe-light-protocol-implement-7adad1-001-history-v1-off",
+  "history_id": "swe-light-protocol-implement-7adad1-001",
+  "role": "off",
+  "history_end_exclusive": 808,
+  "records": [
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000008",
+      "seq": 2
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000009",
+      "seq": 3
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000010",
+      "seq": 4
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000015",
+      "seq": 6
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000016",
+      "seq": 7
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000017",
+      "seq": 8
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000018",
+      "seq": 9
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000019",
+      "seq": 10
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000020",
+      "seq": 11
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000021",
+      "seq": 12
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000025",
+      "seq": 15
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000026",
+      "seq": 16
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000027",
+      "seq": 17
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000028",
+      "seq": 18
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000029",
+      "seq": 19
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000033",
+      "seq": 22
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000034",
+      "seq": 23
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000035",
+      "seq": 24
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000036",
+      "seq": 25
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000037",
+      "seq": 26
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000041",
+      "seq": 29
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000042",
+      "seq": 30
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000043",
+      "seq": 31
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000044",
+      "seq": 32
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000045",
+      "seq": 33
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000046",
+      "seq": 34
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000047",
+      "seq": 35
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000051",
+      "seq": 38
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000052",
+      "seq": 39
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000053",
+      "seq": 40
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000054",
+      "seq": 41
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000055",
+      "seq": 42
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000059",
+      "seq": 45
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000060",
+      "seq": 46
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000061",
+      "seq": 47
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000062",
+      "seq": 48
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000063",
+      "seq": 49
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000067",
+      "seq": 52
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000068",
+      "seq": 53
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000069",
+      "seq": 54
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000070",
+      "seq": 55
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000071",
+      "seq": 56
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000075",
+      "seq": 59
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000076",
+      "seq": 60
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000077",
+      "seq": 61
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000078",
+      "seq": 62
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000079",
+      "seq": 63
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000083",
+      "seq": 66
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000084",
+      "seq": 67
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000085",
+      "seq": 68
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000086",
+      "seq": 69
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000087",
+      "seq": 70
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000091",
+      "seq": 73
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000092",
+      "seq": 74
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000093",
+      "seq": 75
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000094",
+      "seq": 76
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000095",
+      "seq": 77
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000099",
+      "seq": 80
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000100",
+      "seq": 81
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000101",
+      "seq": 82
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000102",
+      "seq": 83
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000103",
+      "seq": 84
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000107",
+      "seq": 87
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000108",
+      "seq": 88
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000109",
+      "seq": 89
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000110",
+      "seq": 90
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000111",
+      "seq": 91
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000112",
+      "seq": 92
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000113",
+      "seq": 93
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000117",
+      "seq": 96
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000118",
+      "seq": 97
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000119",
+      "seq": 98
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000123",
+      "seq": 101
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000124",
+      "seq": 102
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000125",
+      "seq": 103
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000129",
+      "seq": 106
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000130",
+      "seq": 107
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000131",
+      "seq": 108
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000135",
+      "seq": 111
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000136",
+      "seq": 112
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000137",
+      "seq": 113
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000141",
+      "seq": 116
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000142",
+      "seq": 117
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000143",
+      "seq": 118
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000147",
+      "seq": 121
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000148",
+      "seq": 122
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000149",
+      "seq": 123
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000153",
+      "seq": 126
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000154",
+      "seq": 127
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000155",
+      "seq": 128
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000159",
+      "seq": 131
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000160",
+      "seq": 132
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000161",
+      "seq": 133
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000165",
+      "seq": 136
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000166",
+      "seq": 137
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000167",
+      "seq": 138
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000171",
+      "seq": 141
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000172",
+      "seq": 142
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000173",
+      "seq": 143
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000174",
+      "seq": 144
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000175",
+      "seq": 145
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000179",
+      "seq": 148
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000180",
+      "seq": 149
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000181",
+      "seq": 150
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000185",
+      "seq": 153
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000186",
+      "seq": 154
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000187",
+      "seq": 155
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000191",
+      "seq": 158
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000192",
+      "seq": 159
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000193",
+      "seq": 160
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000197",
+      "seq": 163
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000198",
+      "seq": 164
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000199",
+      "seq": 165
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000203",
+      "seq": 168
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000204",
+      "seq": 169
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000205",
+      "seq": 170
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000209",
+      "seq": 173
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000210",
+      "seq": 174
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000211",
+      "seq": 175
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000215",
+      "seq": 178
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000216",
+      "seq": 179
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000217",
+      "seq": 180
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000218",
+      "seq": 181
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000219",
+      "seq": 182
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000223",
+      "seq": 185
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000224",
+      "seq": 186
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000225",
+      "seq": 187
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000226",
+      "seq": 188
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000227",
+      "seq": 189
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000231",
+      "seq": 192
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000232",
+      "seq": 193
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000233",
+      "seq": 194
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000234",
+      "seq": 195
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000235",
+      "seq": 196
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000239",
+      "seq": 199
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000240",
+      "seq": 200
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000241",
+      "seq": 201
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000245",
+      "seq": 204
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000246",
+      "seq": 205
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000247",
+      "seq": 206
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000251",
+      "seq": 209
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000252",
+      "seq": 210
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000253",
+      "seq": 211
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000257",
+      "seq": 214
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000258",
+      "seq": 215
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000259",
+      "seq": 216
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000263",
+      "seq": 219
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000264",
+      "seq": 220
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000265",
+      "seq": 221
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000269",
+      "seq": 224
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000270",
+      "seq": 225
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000271",
+      "seq": 226
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000275",
+      "seq": 229
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000276",
+      "seq": 230
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000277",
+      "seq": 231
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000281",
+      "seq": 234
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000282",
+      "seq": 235
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000283",
+      "seq": 236
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000287",
+      "seq": 239
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000288",
+      "seq": 240
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000289",
+      "seq": 241
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000293",
+      "seq": 244
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000294",
+      "seq": 245
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000295",
+      "seq": 246
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000299",
+      "seq": 249
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000300",
+      "seq": 250
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000301",
+      "seq": 251
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000302",
+      "seq": 252
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000303",
+      "seq": 253
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000307",
+      "seq": 256
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000308",
+      "seq": 257
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000309",
+      "seq": 258
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000313",
+      "seq": 261
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000314",
+      "seq": 262
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000315",
+      "seq": 263
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000319",
+      "seq": 266
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000320",
+      "seq": 267
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000321",
+      "seq": 268
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000325",
+      "seq": 271
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000326",
+      "seq": 272
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000327",
+      "seq": 273
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000331",
+      "seq": 276
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000332",
+      "seq": 277
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000333",
+      "seq": 278
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000337",
+      "seq": 281
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000338",
+      "seq": 282
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000339",
+      "seq": 283
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000343",
+      "seq": 286
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000344",
+      "seq": 287
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000345",
+      "seq": 288
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000349",
+      "seq": 291
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000350",
+      "seq": 292
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000351",
+      "seq": 293
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000352",
+      "seq": 294
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000353",
+      "seq": 295
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000357",
+      "seq": 298
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000358",
+      "seq": 299
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000359",
+      "seq": 300
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000363",
+      "seq": 303
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000364",
+      "seq": 304
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000365",
+      "seq": 305
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000369",
+      "seq": 308
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000370",
+      "seq": 309
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000371",
+      "seq": 310
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000375",
+      "seq": 313
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000376",
+      "seq": 314
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000377",
+      "seq": 315
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000381",
+      "seq": 318
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000382",
+      "seq": 319
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000383",
+      "seq": 320
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000385",
+      "seq": 322
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000386",
+      "seq": 323
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000387",
+      "seq": 324
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000388",
+      "seq": 325
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000389",
+      "seq": 326
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000390",
+      "seq": 327
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000391",
+      "seq": 328
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000392",
+      "seq": 329
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000393",
+      "seq": 330
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000394",
+      "seq": 331
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000395",
+      "seq": 332
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000396",
+      "seq": 333
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000397",
+      "seq": 334
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000398",
+      "seq": 335
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000399",
+      "seq": 336
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000400",
+      "seq": 337
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000404",
+      "seq": 340
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000411",
+      "seq": 343
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000413",
+      "seq": 346
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000414",
+      "seq": 347
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000415",
+      "seq": 348
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000419",
+      "seq": 351
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000420",
+      "seq": 352
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000421",
+      "seq": 353
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000422",
+      "seq": 354
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000423",
+      "seq": 355
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000427",
+      "seq": 358
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000428",
+      "seq": 359
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000429",
+      "seq": 360
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000433",
+      "seq": 363
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000440",
+      "seq": 366
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000442",
+      "seq": 369
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000443",
+      "seq": 370
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000444",
+      "seq": 371
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000445",
+      "seq": 372
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000446",
+      "seq": 373
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000450",
+      "seq": 376
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000451",
+      "seq": 377
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000452",
+      "seq": 378
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000456",
+      "seq": 381
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000463",
+      "seq": 384
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000465",
+      "seq": 387
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000466",
+      "seq": 388
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000467",
+      "seq": 389
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000468",
+      "seq": 390
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000469",
+      "seq": 391
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000473",
+      "seq": 394
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000474",
+      "seq": 395
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000475",
+      "seq": 396
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000476",
+      "seq": 397
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000477",
+      "seq": 398
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000481",
+      "seq": 401
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000482",
+      "seq": 402
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000485",
+      "seq": 404
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000488",
+      "seq": 407
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000489",
+      "seq": 408
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000490",
+      "seq": 409
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000491",
+      "seq": 410
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000492",
+      "seq": 411
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000496",
+      "seq": 414
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000497",
+      "seq": 415
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000498",
+      "seq": 416
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000502",
+      "seq": 419
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000503",
+      "seq": 420
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000504",
+      "seq": 421
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000508",
+      "seq": 424
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000515",
+      "seq": 427
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000517",
+      "seq": 430
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000518",
+      "seq": 431
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000519",
+      "seq": 432
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000520",
+      "seq": 433
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000521",
+      "seq": 434
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000525",
+      "seq": 437
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000526",
+      "seq": 438
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000527",
+      "seq": 439
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000528",
+      "seq": 440
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000529",
+      "seq": 441
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000533",
+      "seq": 444
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000534",
+      "seq": 445
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000535",
+      "seq": 446
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000536",
+      "seq": 447
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000537",
+      "seq": 448
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000541",
+      "seq": 451
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000542",
+      "seq": 452
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000543",
+      "seq": 453
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000544",
+      "seq": 454
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000545",
+      "seq": 455
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000549",
+      "seq": 458
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000550",
+      "seq": 459
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000551",
+      "seq": 460
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000555",
+      "seq": 463
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000556",
+      "seq": 464
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000557",
+      "seq": 465
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000561",
+      "seq": 468
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000562",
+      "seq": 469
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000563",
+      "seq": 470
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000567",
+      "seq": 473
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000568",
+      "seq": 474
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000569",
+      "seq": 475
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000573",
+      "seq": 478
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000574",
+      "seq": 479
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000575",
+      "seq": 480
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000579",
+      "seq": 483
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000580",
+      "seq": 484
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000581",
+      "seq": 485
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000585",
+      "seq": 488
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000586",
+      "seq": 489
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000587",
+      "seq": 490
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000591",
+      "seq": 493
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000592",
+      "seq": 494
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000593",
+      "seq": 495
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000594",
+      "seq": 496
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000595",
+      "seq": 497
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000599",
+      "seq": 500
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000606",
+      "seq": 503
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000608",
+      "seq": 506
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000609",
+      "seq": 507
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000610",
+      "seq": 508
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000611",
+      "seq": 509
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000612",
+      "seq": 510
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000613",
+      "seq": 511
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000614",
+      "seq": 512
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000618",
+      "seq": 515
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000625",
+      "seq": 518
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000627",
+      "seq": 521
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000628",
+      "seq": 522
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000629",
+      "seq": 523
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000630",
+      "seq": 524
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000631",
+      "seq": 525
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000632",
+      "seq": 526
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000633",
+      "seq": 527
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000637",
+      "seq": 530
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000638",
+      "seq": 531
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000639",
+      "seq": 532
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000640",
+      "seq": 533
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000641",
+      "seq": 534
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000645",
+      "seq": 537
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000646",
+      "seq": 538
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000647",
+      "seq": 539
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000648",
+      "seq": 540
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000649",
+      "seq": 541
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000650",
+      "seq": 542
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000651",
+      "seq": 543
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000655",
+      "seq": 546
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000656",
+      "seq": 547
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000657",
+      "seq": 548
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000661",
+      "seq": 551
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000662",
+      "seq": 552
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000663",
+      "seq": 553
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000667",
+      "seq": 556
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000668",
+      "seq": 557
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000669",
+      "seq": 558
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000673",
+      "seq": 561
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000674",
+      "seq": 562
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000675",
+      "seq": 563
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000679",
+      "seq": 566
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000686",
+      "seq": 569
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000688",
+      "seq": 572
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000689",
+      "seq": 573
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000690",
+      "seq": 574
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000694",
+      "seq": 577
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000695",
+      "seq": 578
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000696",
+      "seq": 579
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000700",
+      "seq": 582
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000701",
+      "seq": 583
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000702",
+      "seq": 584
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000703",
+      "seq": 585
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000704",
+      "seq": 586
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000705",
+      "seq": 587
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000706",
+      "seq": 588
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000710",
+      "seq": 591
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000711",
+      "seq": 592
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000712",
+      "seq": 593
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000716",
+      "seq": 596
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000724",
+      "seq": 599
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000726",
+      "seq": 602
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000727",
+      "seq": 603
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000728",
+      "seq": 604
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000729",
+      "seq": 605
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000730",
+      "seq": 606
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000734",
+      "seq": 609
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000735",
+      "seq": 610
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000736",
+      "seq": 611
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000740",
+      "seq": 614
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000741",
+      "seq": 615
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000742",
+      "seq": 616
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000746",
+      "seq": 619
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000747",
+      "seq": 620
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000748",
+      "seq": 621
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000752",
+      "seq": 624
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000753",
+      "seq": 625
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000754",
+      "seq": 626
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000755",
+      "seq": 627
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000756",
+      "seq": 628
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000760",
+      "seq": 631
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000761",
+      "seq": 632
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000762",
+      "seq": 633
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000766",
+      "seq": 636
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000767",
+      "seq": 637
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000768",
+      "seq": 638
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000772",
+      "seq": 641
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000773",
+      "seq": 642
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000774",
+      "seq": 643
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000776",
+      "seq": 645
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000777",
+      "seq": 646
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000778",
+      "seq": 647
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000779",
+      "seq": 648
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000780",
+      "seq": 649
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000781",
+      "seq": 650
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000782",
+      "seq": 651
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000783",
+      "seq": 652
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000784",
+      "seq": 653
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000785",
+      "seq": 654
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000789",
+      "seq": 657
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000797",
+      "seq": 660
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000799",
+      "seq": 663
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000800",
+      "seq": 664
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000801",
+      "seq": 665
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000802",
+      "seq": 666
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000803",
+      "seq": 667
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000804",
+      "seq": 668
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000805",
+      "seq": 669
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000809",
+      "seq": 672
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000810",
+      "seq": 673
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000811",
+      "seq": 674
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000812",
+      "seq": 675
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000813",
+      "seq": 676
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000814",
+      "seq": 677
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000815",
+      "seq": 678
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000819",
+      "seq": 681
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000820",
+      "seq": 682
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000823",
+      "seq": 684
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000826",
+      "seq": 687
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000827",
+      "seq": 688
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000828",
+      "seq": 689
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000829",
+      "seq": 690
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000830",
+      "seq": 691
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000831",
+      "seq": 692
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000832",
+      "seq": 693
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000836",
+      "seq": 696
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000837",
+      "seq": 697
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000838",
+      "seq": 698
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000839",
+      "seq": 699
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000840",
+      "seq": 700
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000841",
+      "seq": 701
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000842",
+      "seq": 702
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000846",
+      "seq": 705
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000847",
+      "seq": 706
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000848",
+      "seq": 707
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000852",
+      "seq": 710
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000853",
+      "seq": 711
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000854",
+      "seq": 712
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000858",
+      "seq": 715
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000859",
+      "seq": 716
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000860",
+      "seq": 717
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000861",
+      "seq": 718
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000862",
+      "seq": 719
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000866",
+      "seq": 722
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000867",
+      "seq": 723
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000868",
+      "seq": 724
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000869",
+      "seq": 725
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000870",
+      "seq": 726
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000871",
+      "seq": 727
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000872",
+      "seq": 728
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000876",
+      "seq": 731
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000877",
+      "seq": 732
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000878",
+      "seq": 733
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000882",
+      "seq": 736
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000883",
+      "seq": 737
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000884",
+      "seq": 738
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000888",
+      "seq": 741
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000889",
+      "seq": 742
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000890",
+      "seq": 743
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000894",
+      "seq": 746
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000895",
+      "seq": 747
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000896",
+      "seq": 748
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000897",
+      "seq": 749
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000898",
+      "seq": 750
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000902",
+      "seq": 753
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000903",
+      "seq": 754
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000904",
+      "seq": 755
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000908",
+      "seq": 758
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000909",
+      "seq": 759
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000910",
+      "seq": 760
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000914",
+      "seq": 763
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000915",
+      "seq": 764
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000916",
+      "seq": 765
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000917",
+      "seq": 766
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000918",
+      "seq": 767
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000922",
+      "seq": 770
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000923",
+      "seq": 771
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000924",
+      "seq": 772
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000928",
+      "seq": 775
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000929",
+      "seq": 776
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000930",
+      "seq": 777
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000934",
+      "seq": 780
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000935",
+      "seq": 781
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000936",
+      "seq": 782
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000940",
+      "seq": 785
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000941",
+      "seq": 786
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000942",
+      "seq": 787
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000946",
+      "seq": 790
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000947",
+      "seq": 791
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000948",
+      "seq": 792
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000952",
+      "seq": 795
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000953",
+      "seq": 796
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000954",
+      "seq": 797
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000958",
+      "seq": 800
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000959",
+      "seq": 801
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000960",
+      "seq": 802
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001:e000964",
+      "seq": 805
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000973",
+      "seq": 808
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000976",
+      "seq": 811
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000977",
+      "seq": 812
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000978",
+      "seq": 813
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000979",
+      "seq": 814
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000980",
+      "seq": 815
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000981",
+      "seq": 816
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000982",
+      "seq": 817
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000986",
+      "seq": 820
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000987",
+      "seq": 821
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000988",
+      "seq": 822
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000989",
+      "seq": 823
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000990",
+      "seq": 824
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000991",
+      "seq": 825
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000992",
+      "seq": 826
+    },
+    {
+      "event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000996",
+      "seq": 829
+    }
+  ],
+  "structural_records": [
+    {
+      "seq": 0,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 5,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 13,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 14,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 20,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 21,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 27,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 28,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 36,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 37,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 43,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 44,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 50,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 51,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 57,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 58,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 64,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 65,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 71,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 72,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 78,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 79,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 85,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 86,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 94,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 95,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 99,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 100,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 104,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 105,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 109,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 110,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 114,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 115,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 119,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 120,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 124,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 125,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 129,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 130,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 134,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 135,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 139,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 140,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 146,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 147,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 151,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 152,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 156,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 157,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 161,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 162,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 166,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 167,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 171,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 172,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 176,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 177,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 183,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 184,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 190,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 191,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 197,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 198,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 202,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 203,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 207,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 208,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 212,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 213,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 217,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 218,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 222,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 223,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 227,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 228,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 232,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 233,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 237,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 238,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 242,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 243,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 247,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 248,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 254,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 255,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 259,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 260,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 264,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 265,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 269,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 270,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 274,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 275,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 279,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 280,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 284,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 285,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 289,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 290,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 296,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 297,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 301,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 302,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 306,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 307,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 311,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 312,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 316,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 317,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 321,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 338,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 339,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 341,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 342,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 344,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 345,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 349,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 350,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 356,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 357,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 361,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 362,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 364,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 365,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 367,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 368,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 374,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 375,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 379,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 380,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 382,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 383,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 385,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 386,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 392,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 393,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 399,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 400,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 403,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 405,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 406,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 412,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 413,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 417,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 418,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 422,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 423,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 425,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 426,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 428,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 429,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 435,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 436,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 442,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 443,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 449,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 450,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 456,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 457,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 461,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 462,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 466,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 467,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 471,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 472,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 476,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 477,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 481,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 482,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 486,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 487,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 491,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 492,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 498,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 499,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 501,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 502,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 504,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 505,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 513,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 514,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 516,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 517,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 519,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 520,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 528,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 529,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 535,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 536,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 544,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 545,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 549,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 550,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 554,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 555,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 559,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 560,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 564,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 565,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 567,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 568,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 570,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 571,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 575,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 576,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 580,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 581,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 589,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 590,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 594,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 595,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 597,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 598,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 600,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 601,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 607,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 608,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 612,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 613,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 617,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 618,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 622,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 623,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 629,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 630,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 634,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 635,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 639,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 640,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 644,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 655,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 656,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 658,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 659,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 661,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 662,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 670,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 671,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 679,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 680,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 683,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 685,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 686,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 694,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 695,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 703,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 704,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 708,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 709,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 713,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 714,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 720,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 721,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 729,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 730,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 734,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 735,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 739,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 740,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 744,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 745,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 751,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 752,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 756,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 757,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 761,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 762,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 768,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 769,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 773,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 774,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 778,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 779,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 783,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 784,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 788,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 789,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 793,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 794,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 798,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 799,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 803,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 804,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 806,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 807,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 809,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 810,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 818,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 819,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 827,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 828,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 830,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 831,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 832,
+      "purpose": "load_boundary"
+    }
+  ],
+  "attachments": [],
+  "attachment_occurrences": [],
+  "input_boundary": {
+    "end_exclusive": 809,
+    "question_event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000973"
+  }
+}

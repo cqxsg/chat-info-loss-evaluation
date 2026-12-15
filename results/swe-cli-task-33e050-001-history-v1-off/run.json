@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-33e050-001-history-v1-off",
+  "probe_id": "swe-cli-task-33e050-001-history-v1",
+  "history_id": "swe-cli-task-33e050-001",
+  "condition": "off",
+  "parent_event_count": 952,
+  "event_count": 185,
+  "input": "results/swe-cli-task-33e050-001-history-v1-off/input.json",
+  "events": "results/swe-cli-task-33e050-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-cli-task-33e050-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-cli-task-33e050-001-history-v1-off:e002173",
+  "scores": "results/swe-cli-task-33e050-001-history-v1-off/scores.json",
+  "transcript": "results/swe-cli-task-33e050-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

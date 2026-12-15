@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-cli-task-30159a-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 585912,
+      "sha256": "8dca4d5130774979d0b0a53d0cd5af4e6459503e9172e5d2a230d0cfb087d1df"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 19562,
+      "sha256": "35b90f5cb1f0348067f79a5073c94dd4f276f60866cffaaea5a5173e524e79fc"
+    }
+  ]
+}

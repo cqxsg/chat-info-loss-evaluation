@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-pi-mono-auto-fcb17499-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D1",
+      "expected": "带一格边距，abc 在宽 20 时，行首、向右一格、行尾的 marker 列分别是 1、2、4；硬件 x 相同，三次都在行 1。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D2",
+      "expected": "换行宽字符样本在宽 12 的终端产生四行，每行可见宽度均为 12（边框也算），没有超宽。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D3",
+      "expected": "换行例中 marker 为行 1 列 5，硬件读数为 x=5、y=1。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D4",
+      "expected": "光标停在 ab✅ 后；一格左边距、两个 ASCII 单元及双宽 ✅ 合计 5 个显示列。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D5",
+      "expected": "从临时基线工作树与当前编辑器取零边距 render 数组直接逐项相等比较；ASCII、换行 ASCII、宽字素和 CJK 四种普通输入均相等。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D6",
+      "expected": "两个边界样本为宽 3 的单个 ✅ 和空编辑器，两份数组均与基线相等。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524"
+      ]
+    }
+  ]
+}

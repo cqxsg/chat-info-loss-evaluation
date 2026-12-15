@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-lock-code-manager-fix-7c955a-001-history-v1",
+  "history_id": "swe-lock-code-manager-fix-7c955a-001",
+  "history_end_exclusive": 316,
+  "question": "When we first reviewed the startup listener, which counterexamples did you give to using Home Assistant’s core state as a proxy, and what ordering did I then ask about? In the explicit-unload branch of my example, what did the flag mean after cleanup, why was that good enough, and what changes did you suggest for repeatable cleanup?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-lock-code-manager-fix-7c955a-001-history-v1/context.json"
+}

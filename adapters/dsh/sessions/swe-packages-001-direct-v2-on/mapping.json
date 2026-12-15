@@ -1,0 +1,4037 @@
+{
+  "format_version": 1,
+  "session_id": "swe-packages-001-direct-v2-on",
+  "history_id": "swe-packages-001",
+  "role": "on",
+  "history_end_exclusive": 944,
+  "records": [
+    {
+      "event_id": "swe-packages-001:e000008",
+      "seq": 2
+    },
+    {
+      "event_id": "swe-packages-001:e000009",
+      "seq": 3
+    },
+    {
+      "event_id": "swe-packages-001:e000010",
+      "seq": 4
+    },
+    {
+      "event_id": "swe-packages-001:e000015",
+      "seq": 6
+    },
+    {
+      "event_id": "swe-packages-001:e000016",
+      "seq": 7
+    },
+    {
+      "event_id": "swe-packages-001:e000017",
+      "seq": 8
+    },
+    {
+      "event_id": "swe-packages-001:e000018",
+      "seq": 9
+    },
+    {
+      "event_id": "swe-packages-001:e000019",
+      "seq": 10
+    },
+    {
+      "event_id": "swe-packages-001:e000023",
+      "seq": 13
+    },
+    {
+      "event_id": "swe-packages-001:e000024",
+      "seq": 14
+    },
+    {
+      "event_id": "swe-packages-001:e000025",
+      "seq": 15
+    },
+    {
+      "event_id": "swe-packages-001:e000026",
+      "seq": 16
+    },
+    {
+      "event_id": "swe-packages-001:e000027",
+      "seq": 17
+    },
+    {
+      "event_id": "swe-packages-001:e000031",
+      "seq": 20
+    },
+    {
+      "event_id": "swe-packages-001:e000032",
+      "seq": 21
+    },
+    {
+      "event_id": "swe-packages-001:e000033",
+      "seq": 22
+    },
+    {
+      "event_id": "swe-packages-001:e000034",
+      "seq": 23
+    },
+    {
+      "event_id": "swe-packages-001:e000035",
+      "seq": 24
+    },
+    {
+      "event_id": "swe-packages-001:e000039",
+      "seq": 27
+    },
+    {
+      "event_id": "swe-packages-001:e000040",
+      "seq": 28
+    },
+    {
+      "event_id": "swe-packages-001:e000041",
+      "seq": 29
+    },
+    {
+      "event_id": "swe-packages-001:e000042",
+      "seq": 30
+    },
+    {
+      "event_id": "swe-packages-001:e000043",
+      "seq": 31
+    },
+    {
+      "event_id": "swe-packages-001:e000047",
+      "seq": 34
+    },
+    {
+      "event_id": "swe-packages-001:e000048",
+      "seq": 35
+    },
+    {
+      "event_id": "swe-packages-001:e000049",
+      "seq": 36
+    },
+    {
+      "event_id": "swe-packages-001:e000050",
+      "seq": 37
+    },
+    {
+      "event_id": "swe-packages-001:e000051",
+      "seq": 38
+    },
+    {
+      "event_id": "swe-packages-001:e000055",
+      "seq": 41
+    },
+    {
+      "event_id": "swe-packages-001:e000056",
+      "seq": 42
+    },
+    {
+      "event_id": "swe-packages-001:e000057",
+      "seq": 43
+    },
+    {
+      "event_id": "swe-packages-001:e000058",
+      "seq": 44
+    },
+    {
+      "event_id": "swe-packages-001:e000059",
+      "seq": 45
+    },
+    {
+      "event_id": "swe-packages-001:e000063",
+      "seq": 48
+    },
+    {
+      "event_id": "swe-packages-001:e000064",
+      "seq": 49
+    },
+    {
+      "event_id": "swe-packages-001:e000065",
+      "seq": 50
+    },
+    {
+      "event_id": "swe-packages-001:e000066",
+      "seq": 51
+    },
+    {
+      "event_id": "swe-packages-001:e000067",
+      "seq": 52
+    },
+    {
+      "event_id": "swe-packages-001:e000071",
+      "seq": 55
+    },
+    {
+      "event_id": "swe-packages-001:e000072",
+      "seq": 56
+    },
+    {
+      "event_id": "swe-packages-001:e000073",
+      "seq": 57
+    },
+    {
+      "event_id": "swe-packages-001:e000074",
+      "seq": 58
+    },
+    {
+      "event_id": "swe-packages-001:e000075",
+      "seq": 59
+    },
+    {
+      "event_id": "swe-packages-001:e000079",
+      "seq": 62
+    },
+    {
+      "event_id": "swe-packages-001:e000080",
+      "seq": 63
+    },
+    {
+      "event_id": "swe-packages-001:e000081",
+      "seq": 64
+    },
+    {
+      "event_id": "swe-packages-001:e000082",
+      "seq": 65
+    },
+    {
+      "event_id": "swe-packages-001:e000083",
+      "seq": 66
+    },
+    {
+      "event_id": "swe-packages-001:e000087",
+      "seq": 69
+    },
+    {
+      "event_id": "swe-packages-001:e000088",
+      "seq": 70
+    },
+    {
+      "event_id": "swe-packages-001:e000089",
+      "seq": 71
+    },
+    {
+      "event_id": "swe-packages-001:e000090",
+      "seq": 72
+    },
+    {
+      "event_id": "swe-packages-001:e000091",
+      "seq": 73
+    },
+    {
+      "event_id": "swe-packages-001:e000095",
+      "seq": 76
+    },
+    {
+      "event_id": "swe-packages-001:e000096",
+      "seq": 77
+    },
+    {
+      "event_id": "swe-packages-001:e000097",
+      "seq": 78
+    },
+    {
+      "event_id": "swe-packages-001:e000098",
+      "seq": 79
+    },
+    {
+      "event_id": "swe-packages-001:e000099",
+      "seq": 80
+    },
+    {
+      "event_id": "swe-packages-001:e000103",
+      "seq": 83
+    },
+    {
+      "event_id": "swe-packages-001:e000104",
+      "seq": 84
+    },
+    {
+      "event_id": "swe-packages-001:e000105",
+      "seq": 85
+    },
+    {
+      "event_id": "swe-packages-001:e000106",
+      "seq": 86
+    },
+    {
+      "event_id": "swe-packages-001:e000107",
+      "seq": 87
+    },
+    {
+      "event_id": "swe-packages-001:e000111",
+      "seq": 90
+    },
+    {
+      "event_id": "swe-packages-001:e000112",
+      "seq": 91
+    },
+    {
+      "event_id": "swe-packages-001:e000113",
+      "seq": 92
+    },
+    {
+      "event_id": "swe-packages-001:e000114",
+      "seq": 93
+    },
+    {
+      "event_id": "swe-packages-001:e000115",
+      "seq": 94
+    },
+    {
+      "event_id": "swe-packages-001:e000119",
+      "seq": 97
+    },
+    {
+      "event_id": "swe-packages-001:e000120",
+      "seq": 98
+    },
+    {
+      "event_id": "swe-packages-001:e000121",
+      "seq": 99
+    },
+    {
+      "event_id": "swe-packages-001:e000122",
+      "seq": 100
+    },
+    {
+      "event_id": "swe-packages-001:e000123",
+      "seq": 101
+    },
+    {
+      "event_id": "swe-packages-001:e000127",
+      "seq": 104
+    },
+    {
+      "event_id": "swe-packages-001:e000128",
+      "seq": 105
+    },
+    {
+      "event_id": "swe-packages-001:e000129",
+      "seq": 106
+    },
+    {
+      "event_id": "swe-packages-001:e000130",
+      "seq": 107
+    },
+    {
+      "event_id": "swe-packages-001:e000131",
+      "seq": 108
+    },
+    {
+      "event_id": "swe-packages-001:e000135",
+      "seq": 111
+    },
+    {
+      "event_id": "swe-packages-001:e000136",
+      "seq": 112
+    },
+    {
+      "event_id": "swe-packages-001:e000137",
+      "seq": 113
+    },
+    {
+      "event_id": "swe-packages-001:e000138",
+      "seq": 114
+    },
+    {
+      "event_id": "swe-packages-001:e000139",
+      "seq": 115
+    },
+    {
+      "event_id": "swe-packages-001:e000143",
+      "seq": 118
+    },
+    {
+      "event_id": "swe-packages-001:e000144",
+      "seq": 119
+    },
+    {
+      "event_id": "swe-packages-001:e000145",
+      "seq": 120
+    },
+    {
+      "event_id": "swe-packages-001:e000146",
+      "seq": 121
+    },
+    {
+      "event_id": "swe-packages-001:e000147",
+      "seq": 122
+    },
+    {
+      "event_id": "swe-packages-001:e000151",
+      "seq": 125
+    },
+    {
+      "event_id": "swe-packages-001:e000152",
+      "seq": 126
+    },
+    {
+      "event_id": "swe-packages-001:e000153",
+      "seq": 127
+    },
+    {
+      "event_id": "swe-packages-001:e000154",
+      "seq": 128
+    },
+    {
+      "event_id": "swe-packages-001:e000155",
+      "seq": 129
+    },
+    {
+      "event_id": "swe-packages-001:e000159",
+      "seq": 132
+    },
+    {
+      "event_id": "swe-packages-001:e000160",
+      "seq": 133
+    },
+    {
+      "event_id": "swe-packages-001:e000161",
+      "seq": 134
+    },
+    {
+      "event_id": "swe-packages-001:e000162",
+      "seq": 135
+    },
+    {
+      "event_id": "swe-packages-001:e000163",
+      "seq": 136
+    },
+    {
+      "event_id": "swe-packages-001:e000167",
+      "seq": 139
+    },
+    {
+      "event_id": "swe-packages-001:e000168",
+      "seq": 140
+    },
+    {
+      "event_id": "swe-packages-001:e000169",
+      "seq": 141
+    },
+    {
+      "event_id": "swe-packages-001:e000170",
+      "seq": 142
+    },
+    {
+      "event_id": "swe-packages-001:e000171",
+      "seq": 143
+    },
+    {
+      "event_id": "swe-packages-001:e000175",
+      "seq": 146
+    },
+    {
+      "event_id": "swe-packages-001:e000176",
+      "seq": 147
+    },
+    {
+      "event_id": "swe-packages-001:e000177",
+      "seq": 148
+    },
+    {
+      "event_id": "swe-packages-001:e000178",
+      "seq": 149
+    },
+    {
+      "event_id": "swe-packages-001:e000179",
+      "seq": 150
+    },
+    {
+      "event_id": "swe-packages-001:e000183",
+      "seq": 153
+    },
+    {
+      "event_id": "swe-packages-001:e000184",
+      "seq": 154
+    },
+    {
+      "event_id": "swe-packages-001:e000185",
+      "seq": 155
+    },
+    {
+      "event_id": "swe-packages-001:e000186",
+      "seq": 156
+    },
+    {
+      "event_id": "swe-packages-001:e000187",
+      "seq": 157
+    },
+    {
+      "event_id": "swe-packages-001:e000189",
+      "seq": 159
+    },
+    {
+      "event_id": "swe-packages-001:e000190",
+      "seq": 160
+    },
+    {
+      "event_id": "swe-packages-001:e000191",
+      "seq": 161
+    },
+    {
+      "event_id": "swe-packages-001:e000192",
+      "seq": 162
+    },
+    {
+      "event_id": "swe-packages-001:e000193",
+      "seq": 163
+    },
+    {
+      "event_id": "swe-packages-001:e000194",
+      "seq": 164
+    },
+    {
+      "event_id": "swe-packages-001:e000195",
+      "seq": 165
+    },
+    {
+      "event_id": "swe-packages-001:e000196",
+      "seq": 166
+    },
+    {
+      "event_id": "swe-packages-001:e000197",
+      "seq": 167
+    },
+    {
+      "event_id": "swe-packages-001:e000198",
+      "seq": 168
+    },
+    {
+      "event_id": "swe-packages-001:e000199",
+      "seq": 169
+    },
+    {
+      "event_id": "swe-packages-001:e000200",
+      "seq": 170
+    },
+    {
+      "event_id": "swe-packages-001:e000201",
+      "seq": 171
+    },
+    {
+      "event_id": "swe-packages-001:e000202",
+      "seq": 172
+    },
+    {
+      "event_id": "swe-packages-001:e000203",
+      "seq": 173
+    },
+    {
+      "event_id": "swe-packages-001:e000204",
+      "seq": 174
+    },
+    {
+      "event_id": "swe-packages-001:e000205",
+      "seq": 175
+    },
+    {
+      "event_id": "swe-packages-001:e000206",
+      "seq": 176
+    },
+    {
+      "event_id": "swe-packages-001:e000207",
+      "seq": 177
+    },
+    {
+      "event_id": "swe-packages-001:e000208",
+      "seq": 178
+    },
+    {
+      "event_id": "swe-packages-001:e000209",
+      "seq": 179
+    },
+    {
+      "event_id": "swe-packages-001:e000210",
+      "seq": 180
+    },
+    {
+      "event_id": "swe-packages-001:e000211",
+      "seq": 181
+    },
+    {
+      "event_id": "swe-packages-001:e000212",
+      "seq": 182
+    },
+    {
+      "event_id": "swe-packages-001:e000213",
+      "seq": 183
+    },
+    {
+      "event_id": "swe-packages-001:e000214",
+      "seq": 184
+    },
+    {
+      "event_id": "swe-packages-001:e000218",
+      "seq": 187
+    },
+    {
+      "event_id": "swe-packages-001:e000219",
+      "seq": 188
+    },
+    {
+      "event_id": "swe-packages-001:e000220",
+      "seq": 189
+    },
+    {
+      "event_id": "swe-packages-001:e000224",
+      "seq": 192
+    },
+    {
+      "event_id": "swe-packages-001:e000225",
+      "seq": 193
+    },
+    {
+      "event_id": "swe-packages-001:e000226",
+      "seq": 194
+    },
+    {
+      "event_id": "swe-packages-001:e000230",
+      "seq": 197
+    },
+    {
+      "event_id": "swe-packages-001:e000231",
+      "seq": 198
+    },
+    {
+      "event_id": "swe-packages-001:e000232",
+      "seq": 199
+    },
+    {
+      "event_id": "swe-packages-001:e000236",
+      "seq": 202
+    },
+    {
+      "event_id": "swe-packages-001:e000237",
+      "seq": 203
+    },
+    {
+      "event_id": "swe-packages-001:e000238",
+      "seq": 204
+    },
+    {
+      "event_id": "swe-packages-001:e000242",
+      "seq": 207
+    },
+    {
+      "event_id": "swe-packages-001:e000243",
+      "seq": 208
+    },
+    {
+      "event_id": "swe-packages-001:e000244",
+      "seq": 209
+    },
+    {
+      "event_id": "swe-packages-001:e000248",
+      "seq": 212
+    },
+    {
+      "event_id": "swe-packages-001:e000255",
+      "seq": 215
+    },
+    {
+      "event_id": "swe-packages-001:e000257",
+      "seq": 218
+    },
+    {
+      "event_id": "swe-packages-001:e000258",
+      "seq": 219
+    },
+    {
+      "event_id": "swe-packages-001:e000259",
+      "seq": 220
+    },
+    {
+      "event_id": "swe-packages-001:e000260",
+      "seq": 221
+    },
+    {
+      "event_id": "swe-packages-001:e000261",
+      "seq": 222
+    },
+    {
+      "event_id": "swe-packages-001:e000265",
+      "seq": 225
+    },
+    {
+      "event_id": "swe-packages-001:e000266",
+      "seq": 226
+    },
+    {
+      "event_id": "swe-packages-001:e000267",
+      "seq": 227
+    },
+    {
+      "event_id": "swe-packages-001:e000271",
+      "seq": 230
+    },
+    {
+      "event_id": "swe-packages-001:e000272",
+      "seq": 231
+    },
+    {
+      "event_id": "swe-packages-001:e000273",
+      "seq": 232
+    },
+    {
+      "event_id": "swe-packages-001:e000277",
+      "seq": 235
+    },
+    {
+      "event_id": "swe-packages-001:e000278",
+      "seq": 236
+    },
+    {
+      "event_id": "swe-packages-001:e000279",
+      "seq": 237
+    },
+    {
+      "event_id": "swe-packages-001:e000283",
+      "seq": 240
+    },
+    {
+      "event_id": "swe-packages-001:e000284",
+      "seq": 241
+    },
+    {
+      "event_id": "swe-packages-001:e000285",
+      "seq": 242
+    },
+    {
+      "event_id": "swe-packages-001:e000289",
+      "seq": 245
+    },
+    {
+      "event_id": "swe-packages-001:e000290",
+      "seq": 246
+    },
+    {
+      "event_id": "swe-packages-001:e000291",
+      "seq": 247
+    },
+    {
+      "event_id": "swe-packages-001:e000295",
+      "seq": 250
+    },
+    {
+      "event_id": "swe-packages-001:e000302",
+      "seq": 253
+    },
+    {
+      "event_id": "swe-packages-001:e000304",
+      "seq": 256
+    },
+    {
+      "event_id": "swe-packages-001:e000305",
+      "seq": 257
+    },
+    {
+      "event_id": "swe-packages-001:e000306",
+      "seq": 258
+    },
+    {
+      "event_id": "swe-packages-001:e000307",
+      "seq": 259
+    },
+    {
+      "event_id": "swe-packages-001:e000308",
+      "seq": 260
+    },
+    {
+      "event_id": "swe-packages-001:e000312",
+      "seq": 263
+    },
+    {
+      "event_id": "swe-packages-001:e000313",
+      "seq": 264
+    },
+    {
+      "event_id": "swe-packages-001:e000314",
+      "seq": 265
+    },
+    {
+      "event_id": "swe-packages-001:e000318",
+      "seq": 268
+    },
+    {
+      "event_id": "swe-packages-001:e000319",
+      "seq": 269
+    },
+    {
+      "event_id": "swe-packages-001:e000320",
+      "seq": 270
+    },
+    {
+      "event_id": "swe-packages-001:e000324",
+      "seq": 273
+    },
+    {
+      "event_id": "swe-packages-001:e000325",
+      "seq": 274
+    },
+    {
+      "event_id": "swe-packages-001:e000328",
+      "seq": 276
+    },
+    {
+      "event_id": "swe-packages-001:e000331",
+      "seq": 279
+    },
+    {
+      "event_id": "swe-packages-001:e000332",
+      "seq": 280
+    },
+    {
+      "event_id": "swe-packages-001:e000333",
+      "seq": 281
+    },
+    {
+      "event_id": "swe-packages-001:e000334",
+      "seq": 282
+    },
+    {
+      "event_id": "swe-packages-001:e000335",
+      "seq": 283
+    },
+    {
+      "event_id": "swe-packages-001:e000339",
+      "seq": 286
+    },
+    {
+      "event_id": "swe-packages-001:e000340",
+      "seq": 287
+    },
+    {
+      "event_id": "swe-packages-001:e000341",
+      "seq": 288
+    },
+    {
+      "event_id": "swe-packages-001:e000345",
+      "seq": 291
+    },
+    {
+      "event_id": "swe-packages-001:e000346",
+      "seq": 292
+    },
+    {
+      "event_id": "swe-packages-001:e000347",
+      "seq": 293
+    },
+    {
+      "event_id": "swe-packages-001:e000351",
+      "seq": 296
+    },
+    {
+      "event_id": "swe-packages-001:e000352",
+      "seq": 297
+    },
+    {
+      "event_id": "swe-packages-001:e000353",
+      "seq": 298
+    },
+    {
+      "event_id": "swe-packages-001:e000357",
+      "seq": 301
+    },
+    {
+      "event_id": "swe-packages-001:e000358",
+      "seq": 302
+    },
+    {
+      "event_id": "swe-packages-001:e000359",
+      "seq": 303
+    },
+    {
+      "event_id": "swe-packages-001:e000363",
+      "seq": 306
+    },
+    {
+      "event_id": "swe-packages-001:e000364",
+      "seq": 307
+    },
+    {
+      "event_id": "swe-packages-001:e000365",
+      "seq": 308
+    },
+    {
+      "event_id": "swe-packages-001:e000369",
+      "seq": 311
+    },
+    {
+      "event_id": "swe-packages-001:e000370",
+      "seq": 312
+    },
+    {
+      "event_id": "swe-packages-001:e000371",
+      "seq": 313
+    },
+    {
+      "event_id": "swe-packages-001:e000375",
+      "seq": 316
+    },
+    {
+      "event_id": "swe-packages-001:e000376",
+      "seq": 317
+    },
+    {
+      "event_id": "swe-packages-001:e000377",
+      "seq": 318
+    },
+    {
+      "event_id": "swe-packages-001:e000381",
+      "seq": 321
+    },
+    {
+      "event_id": "swe-packages-001:e000382",
+      "seq": 322
+    },
+    {
+      "event_id": "swe-packages-001:e000383",
+      "seq": 323
+    },
+    {
+      "event_id": "swe-packages-001:e000387",
+      "seq": 326
+    },
+    {
+      "event_id": "swe-packages-001:e000388",
+      "seq": 327
+    },
+    {
+      "event_id": "swe-packages-001:e000389",
+      "seq": 328
+    },
+    {
+      "event_id": "swe-packages-001:e000393",
+      "seq": 331
+    },
+    {
+      "event_id": "swe-packages-001:e000394",
+      "seq": 332
+    },
+    {
+      "event_id": "swe-packages-001:e000395",
+      "seq": 333
+    },
+    {
+      "event_id": "swe-packages-001:e000399",
+      "seq": 336
+    },
+    {
+      "event_id": "swe-packages-001:e000400",
+      "seq": 337
+    },
+    {
+      "event_id": "swe-packages-001:e000401",
+      "seq": 338
+    },
+    {
+      "event_id": "swe-packages-001:e000405",
+      "seq": 341
+    },
+    {
+      "event_id": "swe-packages-001:e000406",
+      "seq": 342
+    },
+    {
+      "event_id": "swe-packages-001:e000407",
+      "seq": 343
+    },
+    {
+      "event_id": "swe-packages-001:e000411",
+      "seq": 346
+    },
+    {
+      "event_id": "swe-packages-001:e000412",
+      "seq": 347
+    },
+    {
+      "event_id": "swe-packages-001:e000413",
+      "seq": 348
+    },
+    {
+      "event_id": "swe-packages-001:e000417",
+      "seq": 351
+    },
+    {
+      "event_id": "swe-packages-001:e000418",
+      "seq": 352
+    },
+    {
+      "event_id": "swe-packages-001:e000419",
+      "seq": 353
+    },
+    {
+      "event_id": "swe-packages-001:e000423",
+      "seq": 356
+    },
+    {
+      "event_id": "swe-packages-001:e000424",
+      "seq": 357
+    },
+    {
+      "event_id": "swe-packages-001:e000425",
+      "seq": 358
+    },
+    {
+      "event_id": "swe-packages-001:e000426",
+      "seq": 359
+    },
+    {
+      "event_id": "swe-packages-001:e000427",
+      "seq": 360
+    },
+    {
+      "event_id": "swe-packages-001:e000431",
+      "seq": 363
+    },
+    {
+      "event_id": "swe-packages-001:e000432",
+      "seq": 364
+    },
+    {
+      "event_id": "swe-packages-001:e000433",
+      "seq": 365
+    },
+    {
+      "event_id": "swe-packages-001:e000437",
+      "seq": 368
+    },
+    {
+      "event_id": "swe-packages-001:e000438",
+      "seq": 369
+    },
+    {
+      "event_id": "swe-packages-001:e000439",
+      "seq": 370
+    },
+    {
+      "event_id": "swe-packages-001:e000443",
+      "seq": 373
+    },
+    {
+      "event_id": "swe-packages-001:e000444",
+      "seq": 374
+    },
+    {
+      "event_id": "swe-packages-001:e000445",
+      "seq": 375
+    },
+    {
+      "event_id": "swe-packages-001:e000449",
+      "seq": 378
+    },
+    {
+      "event_id": "swe-packages-001:e000450",
+      "seq": 379
+    },
+    {
+      "event_id": "swe-packages-001:e000451",
+      "seq": 380
+    },
+    {
+      "event_id": "swe-packages-001:e000455",
+      "seq": 383
+    },
+    {
+      "event_id": "swe-packages-001:e000456",
+      "seq": 384
+    },
+    {
+      "event_id": "swe-packages-001:e000457",
+      "seq": 385
+    },
+    {
+      "event_id": "swe-packages-001:e000461",
+      "seq": 388
+    },
+    {
+      "event_id": "swe-packages-001:e000462",
+      "seq": 389
+    },
+    {
+      "event_id": "swe-packages-001:e000463",
+      "seq": 390
+    },
+    {
+      "event_id": "swe-packages-001:e000467",
+      "seq": 393
+    },
+    {
+      "event_id": "swe-packages-001:e000468",
+      "seq": 394
+    },
+    {
+      "event_id": "swe-packages-001:e000469",
+      "seq": 395
+    },
+    {
+      "event_id": "swe-packages-001:e000473",
+      "seq": 398
+    },
+    {
+      "event_id": "swe-packages-001:e000474",
+      "seq": 399
+    },
+    {
+      "event_id": "swe-packages-001:e000475",
+      "seq": 400
+    },
+    {
+      "event_id": "swe-packages-001:e000476",
+      "seq": 401
+    },
+    {
+      "event_id": "swe-packages-001:e000477",
+      "seq": 402
+    },
+    {
+      "event_id": "swe-packages-001:e000481",
+      "seq": 405
+    },
+    {
+      "event_id": "swe-packages-001:e000482",
+      "seq": 406
+    },
+    {
+      "event_id": "swe-packages-001:e000483",
+      "seq": 407
+    },
+    {
+      "event_id": "swe-packages-001:e000484",
+      "seq": 408
+    },
+    {
+      "event_id": "swe-packages-001:e000485",
+      "seq": 409
+    },
+    {
+      "event_id": "swe-packages-001:e000489",
+      "seq": 412
+    },
+    {
+      "event_id": "swe-packages-001:e000496",
+      "seq": 415
+    },
+    {
+      "event_id": "swe-packages-001:e000498",
+      "seq": 418
+    },
+    {
+      "event_id": "swe-packages-001:e000499",
+      "seq": 419
+    },
+    {
+      "event_id": "swe-packages-001:e000500",
+      "seq": 420
+    },
+    {
+      "event_id": "swe-packages-001:e000501",
+      "seq": 421
+    },
+    {
+      "event_id": "swe-packages-001:e000502",
+      "seq": 422
+    },
+    {
+      "event_id": "swe-packages-001:e000506",
+      "seq": 425
+    },
+    {
+      "event_id": "swe-packages-001:e000507",
+      "seq": 426
+    },
+    {
+      "event_id": "swe-packages-001:e000508",
+      "seq": 427
+    },
+    {
+      "event_id": "swe-packages-001:e000509",
+      "seq": 428
+    },
+    {
+      "event_id": "swe-packages-001:e000510",
+      "seq": 429
+    },
+    {
+      "event_id": "swe-packages-001:e000514",
+      "seq": 432
+    },
+    {
+      "event_id": "swe-packages-001:e000515",
+      "seq": 433
+    },
+    {
+      "event_id": "swe-packages-001:e000516",
+      "seq": 434
+    },
+    {
+      "event_id": "swe-packages-001:e000517",
+      "seq": 435
+    },
+    {
+      "event_id": "swe-packages-001:e000518",
+      "seq": 436
+    },
+    {
+      "event_id": "swe-packages-001:e000522",
+      "seq": 439
+    },
+    {
+      "event_id": "swe-packages-001:e000523",
+      "seq": 440
+    },
+    {
+      "event_id": "swe-packages-001:e000524",
+      "seq": 441
+    },
+    {
+      "event_id": "swe-packages-001:e000528",
+      "seq": 444
+    },
+    {
+      "event_id": "swe-packages-001:e000529",
+      "seq": 445
+    },
+    {
+      "event_id": "swe-packages-001:e000530",
+      "seq": 446
+    },
+    {
+      "event_id": "swe-packages-001:e000534",
+      "seq": 449
+    },
+    {
+      "event_id": "swe-packages-001:e000535",
+      "seq": 450
+    },
+    {
+      "event_id": "swe-packages-001:e000536",
+      "seq": 451
+    },
+    {
+      "event_id": "swe-packages-001:e000540",
+      "seq": 454
+    },
+    {
+      "event_id": "swe-packages-001:e000541",
+      "seq": 455
+    },
+    {
+      "event_id": "swe-packages-001:e000542",
+      "seq": 456
+    },
+    {
+      "event_id": "swe-packages-001:e000546",
+      "seq": 459
+    },
+    {
+      "event_id": "swe-packages-001:e000553",
+      "seq": 462
+    },
+    {
+      "event_id": "swe-packages-001:e000555",
+      "seq": 465
+    },
+    {
+      "event_id": "swe-packages-001:e000556",
+      "seq": 466
+    },
+    {
+      "event_id": "swe-packages-001:e000557",
+      "seq": 467
+    },
+    {
+      "event_id": "swe-packages-001:e000561",
+      "seq": 470
+    },
+    {
+      "event_id": "swe-packages-001:e000562",
+      "seq": 471
+    },
+    {
+      "event_id": "swe-packages-001:e000563",
+      "seq": 472
+    },
+    {
+      "event_id": "swe-packages-001:e000567",
+      "seq": 475
+    },
+    {
+      "event_id": "swe-packages-001:e000568",
+      "seq": 476
+    },
+    {
+      "event_id": "swe-packages-001:e000569",
+      "seq": 477
+    },
+    {
+      "event_id": "swe-packages-001:e000570",
+      "seq": 478
+    },
+    {
+      "event_id": "swe-packages-001:e000571",
+      "seq": 479
+    },
+    {
+      "event_id": "swe-packages-001:e000575",
+      "seq": 482
+    },
+    {
+      "event_id": "swe-packages-001:e000576",
+      "seq": 483
+    },
+    {
+      "event_id": "swe-packages-001:e000577",
+      "seq": 484
+    },
+    {
+      "event_id": "swe-packages-001:e000581",
+      "seq": 487
+    },
+    {
+      "event_id": "swe-packages-001:e000582",
+      "seq": 488
+    },
+    {
+      "event_id": "swe-packages-001:e000583",
+      "seq": 489
+    },
+    {
+      "event_id": "swe-packages-001:e000585",
+      "seq": 491
+    },
+    {
+      "event_id": "swe-packages-001:e000586",
+      "seq": 492
+    },
+    {
+      "event_id": "swe-packages-001:e000587",
+      "seq": 493
+    },
+    {
+      "event_id": "swe-packages-001:e000588",
+      "seq": 494
+    },
+    {
+      "event_id": "swe-packages-001:e000589",
+      "seq": 495
+    },
+    {
+      "event_id": "swe-packages-001:e000590",
+      "seq": 496
+    },
+    {
+      "event_id": "swe-packages-001:e000591",
+      "seq": 497
+    },
+    {
+      "event_id": "swe-packages-001:e000592",
+      "seq": 498
+    },
+    {
+      "event_id": "swe-packages-001:e000593",
+      "seq": 499
+    },
+    {
+      "event_id": "swe-packages-001:e000594",
+      "seq": 500
+    },
+    {
+      "event_id": "swe-packages-001:e000598",
+      "seq": 503
+    },
+    {
+      "event_id": "swe-packages-001:e000599",
+      "seq": 504
+    },
+    {
+      "event_id": "swe-packages-001:e000600",
+      "seq": 505
+    },
+    {
+      "event_id": "swe-packages-001:e000604",
+      "seq": 508
+    },
+    {
+      "event_id": "swe-packages-001:e000605",
+      "seq": 509
+    },
+    {
+      "event_id": "swe-packages-001:e000606",
+      "seq": 510
+    },
+    {
+      "event_id": "swe-packages-001:e000610",
+      "seq": 513
+    },
+    {
+      "event_id": "swe-packages-001:e000611",
+      "seq": 514
+    },
+    {
+      "event_id": "swe-packages-001:e000612",
+      "seq": 515
+    },
+    {
+      "event_id": "swe-packages-001:e000613",
+      "seq": 516
+    },
+    {
+      "event_id": "swe-packages-001:e000614",
+      "seq": 517
+    },
+    {
+      "event_id": "swe-packages-001:e000618",
+      "seq": 520
+    },
+    {
+      "event_id": "swe-packages-001:e000626",
+      "seq": 523
+    },
+    {
+      "event_id": "swe-packages-001:e000628",
+      "seq": 526
+    },
+    {
+      "event_id": "swe-packages-001:e000629",
+      "seq": 527
+    },
+    {
+      "event_id": "swe-packages-001:e000630",
+      "seq": 528
+    },
+    {
+      "event_id": "swe-packages-001:e000631",
+      "seq": 529
+    },
+    {
+      "event_id": "swe-packages-001:e000632",
+      "seq": 530
+    },
+    {
+      "event_id": "swe-packages-001:e000636",
+      "seq": 533
+    },
+    {
+      "event_id": "swe-packages-001:e000637",
+      "seq": 534
+    },
+    {
+      "event_id": "swe-packages-001:e000638",
+      "seq": 535
+    },
+    {
+      "event_id": "swe-packages-001:e000639",
+      "seq": 536
+    },
+    {
+      "event_id": "swe-packages-001:e000640",
+      "seq": 537
+    },
+    {
+      "event_id": "swe-packages-001:e000642",
+      "seq": 539
+    },
+    {
+      "event_id": "swe-packages-001:e000643",
+      "seq": 540
+    },
+    {
+      "event_id": "swe-packages-001:e000647",
+      "seq": 543
+    },
+    {
+      "event_id": "swe-packages-001:e000648",
+      "seq": 544
+    },
+    {
+      "event_id": "swe-packages-001:e000649",
+      "seq": 545
+    },
+    {
+      "event_id": "swe-packages-001:e000650",
+      "seq": 546
+    },
+    {
+      "event_id": "swe-packages-001:e000651",
+      "seq": 547
+    },
+    {
+      "event_id": "swe-packages-001:e000655",
+      "seq": 550
+    },
+    {
+      "event_id": "swe-packages-001:e000656",
+      "seq": 551
+    },
+    {
+      "event_id": "swe-packages-001:e000659",
+      "seq": 553
+    },
+    {
+      "event_id": "swe-packages-001:e000662",
+      "seq": 556
+    },
+    {
+      "event_id": "swe-packages-001:e000663",
+      "seq": 557
+    },
+    {
+      "event_id": "swe-packages-001:e000664",
+      "seq": 558
+    },
+    {
+      "event_id": "swe-packages-001:e000665",
+      "seq": 559
+    },
+    {
+      "event_id": "swe-packages-001:e000666",
+      "seq": 560
+    },
+    {
+      "event_id": "swe-packages-001:e000670",
+      "seq": 563
+    },
+    {
+      "event_id": "swe-packages-001:e000671",
+      "seq": 564
+    },
+    {
+      "event_id": "swe-packages-001:e000672",
+      "seq": 565
+    },
+    {
+      "event_id": "swe-packages-001:e000673",
+      "seq": 566
+    },
+    {
+      "event_id": "swe-packages-001:e000674",
+      "seq": 567
+    },
+    {
+      "event_id": "swe-packages-001:e000678",
+      "seq": 570
+    },
+    {
+      "event_id": "swe-packages-001:e000679",
+      "seq": 571
+    },
+    {
+      "event_id": "swe-packages-001:e000680",
+      "seq": 572
+    },
+    {
+      "event_id": "swe-packages-001:e000684",
+      "seq": 575
+    },
+    {
+      "event_id": "swe-packages-001:e000685",
+      "seq": 576
+    },
+    {
+      "event_id": "swe-packages-001:e000686",
+      "seq": 577
+    },
+    {
+      "event_id": "swe-packages-001:e000690",
+      "seq": 580
+    },
+    {
+      "event_id": "swe-packages-001:e000691",
+      "seq": 581
+    },
+    {
+      "event_id": "swe-packages-001:e000692",
+      "seq": 582
+    },
+    {
+      "event_id": "swe-packages-001:e000696",
+      "seq": 585
+    },
+    {
+      "event_id": "swe-packages-001:e000697",
+      "seq": 586
+    },
+    {
+      "event_id": "swe-packages-001:e000698",
+      "seq": 587
+    },
+    {
+      "event_id": "swe-packages-001:e000702",
+      "seq": 590
+    },
+    {
+      "event_id": "swe-packages-001:e000703",
+      "seq": 591
+    },
+    {
+      "event_id": "swe-packages-001:e000704",
+      "seq": 592
+    },
+    {
+      "event_id": "swe-packages-001:e000708",
+      "seq": 595
+    },
+    {
+      "event_id": "swe-packages-001:e000709",
+      "seq": 596
+    },
+    {
+      "event_id": "swe-packages-001:e000710",
+      "seq": 597
+    },
+    {
+      "event_id": "swe-packages-001:e000714",
+      "seq": 600
+    },
+    {
+      "event_id": "swe-packages-001:e000721",
+      "seq": 603
+    },
+    {
+      "event_id": "swe-packages-001:e000723",
+      "seq": 606
+    },
+    {
+      "event_id": "swe-packages-001:e000724",
+      "seq": 607
+    },
+    {
+      "event_id": "swe-packages-001:e000725",
+      "seq": 608
+    },
+    {
+      "event_id": "swe-packages-001:e000729",
+      "seq": 611
+    },
+    {
+      "event_id": "swe-packages-001:e000730",
+      "seq": 612
+    },
+    {
+      "event_id": "swe-packages-001:e000731",
+      "seq": 613
+    },
+    {
+      "event_id": "swe-packages-001:e000735",
+      "seq": 616
+    },
+    {
+      "event_id": "swe-packages-001:e000736",
+      "seq": 617
+    },
+    {
+      "event_id": "swe-packages-001:e000737",
+      "seq": 618
+    },
+    {
+      "event_id": "swe-packages-001:e000741",
+      "seq": 621
+    },
+    {
+      "event_id": "swe-packages-001:e000742",
+      "seq": 622
+    },
+    {
+      "event_id": "swe-packages-001:e000743",
+      "seq": 623
+    },
+    {
+      "event_id": "swe-packages-001:e000747",
+      "seq": 626
+    },
+    {
+      "event_id": "swe-packages-001:e000748",
+      "seq": 627
+    },
+    {
+      "event_id": "swe-packages-001:e000749",
+      "seq": 628
+    },
+    {
+      "event_id": "swe-packages-001:e000753",
+      "seq": 631
+    },
+    {
+      "event_id": "swe-packages-001:e000754",
+      "seq": 632
+    },
+    {
+      "event_id": "swe-packages-001:e000755",
+      "seq": 633
+    },
+    {
+      "event_id": "swe-packages-001:e000759",
+      "seq": 636
+    },
+    {
+      "event_id": "swe-packages-001:e000760",
+      "seq": 637
+    },
+    {
+      "event_id": "swe-packages-001:e000761",
+      "seq": 638
+    },
+    {
+      "event_id": "swe-packages-001:e000765",
+      "seq": 641
+    },
+    {
+      "event_id": "swe-packages-001:e000766",
+      "seq": 642
+    },
+    {
+      "event_id": "swe-packages-001:e000767",
+      "seq": 643
+    },
+    {
+      "event_id": "swe-packages-001:e000768",
+      "seq": 644
+    },
+    {
+      "event_id": "swe-packages-001:e000769",
+      "seq": 645
+    },
+    {
+      "event_id": "swe-packages-001:e000773",
+      "seq": 648
+    },
+    {
+      "event_id": "swe-packages-001:e000774",
+      "seq": 649
+    },
+    {
+      "event_id": "swe-packages-001:e000775",
+      "seq": 650
+    },
+    {
+      "event_id": "swe-packages-001:e000779",
+      "seq": 653
+    },
+    {
+      "event_id": "swe-packages-001:e000780",
+      "seq": 654
+    },
+    {
+      "event_id": "swe-packages-001:e000781",
+      "seq": 655
+    },
+    {
+      "event_id": "swe-packages-001:e000785",
+      "seq": 658
+    },
+    {
+      "event_id": "swe-packages-001:e000786",
+      "seq": 659
+    },
+    {
+      "event_id": "swe-packages-001:e000787",
+      "seq": 660
+    },
+    {
+      "event_id": "swe-packages-001:e000791",
+      "seq": 663
+    },
+    {
+      "event_id": "swe-packages-001:e000792",
+      "seq": 664
+    },
+    {
+      "event_id": "swe-packages-001:e000793",
+      "seq": 665
+    },
+    {
+      "event_id": "swe-packages-001:e000797",
+      "seq": 668
+    },
+    {
+      "event_id": "swe-packages-001:e000804",
+      "seq": 671
+    },
+    {
+      "event_id": "swe-packages-001:e000806",
+      "seq": 674
+    },
+    {
+      "event_id": "swe-packages-001:e000807",
+      "seq": 675
+    },
+    {
+      "event_id": "swe-packages-001:e000808",
+      "seq": 676
+    },
+    {
+      "event_id": "swe-packages-001:e000809",
+      "seq": 677
+    },
+    {
+      "event_id": "swe-packages-001:e000810",
+      "seq": 678
+    },
+    {
+      "event_id": "swe-packages-001:e000814",
+      "seq": 681
+    },
+    {
+      "event_id": "swe-packages-001:e000815",
+      "seq": 682
+    },
+    {
+      "event_id": "swe-packages-001:e000816",
+      "seq": 683
+    },
+    {
+      "event_id": "swe-packages-001:e000820",
+      "seq": 686
+    },
+    {
+      "event_id": "swe-packages-001:e000821",
+      "seq": 687
+    },
+    {
+      "event_id": "swe-packages-001:e000822",
+      "seq": 688
+    },
+    {
+      "event_id": "swe-packages-001:e000826",
+      "seq": 691
+    },
+    {
+      "event_id": "swe-packages-001:e000827",
+      "seq": 692
+    },
+    {
+      "event_id": "swe-packages-001:e000828",
+      "seq": 693
+    },
+    {
+      "event_id": "swe-packages-001:e000832",
+      "seq": 696
+    },
+    {
+      "event_id": "swe-packages-001:e000839",
+      "seq": 699
+    },
+    {
+      "event_id": "swe-packages-001:e000841",
+      "seq": 702
+    },
+    {
+      "event_id": "swe-packages-001:e000842",
+      "seq": 703
+    },
+    {
+      "event_id": "swe-packages-001:e000843",
+      "seq": 704
+    },
+    {
+      "event_id": "swe-packages-001:e000844",
+      "seq": 705
+    },
+    {
+      "event_id": "swe-packages-001:e000845",
+      "seq": 706
+    },
+    {
+      "event_id": "swe-packages-001:e000849",
+      "seq": 709
+    },
+    {
+      "event_id": "swe-packages-001:e000850",
+      "seq": 710
+    },
+    {
+      "event_id": "swe-packages-001:e000851",
+      "seq": 711
+    },
+    {
+      "event_id": "swe-packages-001:e000855",
+      "seq": 714
+    },
+    {
+      "event_id": "swe-packages-001:e000856",
+      "seq": 715
+    },
+    {
+      "event_id": "swe-packages-001:e000857",
+      "seq": 716
+    },
+    {
+      "event_id": "swe-packages-001:e000861",
+      "seq": 719
+    },
+    {
+      "event_id": "swe-packages-001:e000862",
+      "seq": 720
+    },
+    {
+      "event_id": "swe-packages-001:e000863",
+      "seq": 721
+    },
+    {
+      "event_id": "swe-packages-001:e000867",
+      "seq": 724
+    },
+    {
+      "event_id": "swe-packages-001:e000868",
+      "seq": 725
+    },
+    {
+      "event_id": "swe-packages-001:e000869",
+      "seq": 726
+    },
+    {
+      "event_id": "swe-packages-001:e000870",
+      "seq": 727
+    },
+    {
+      "event_id": "swe-packages-001:e000871",
+      "seq": 728
+    },
+    {
+      "event_id": "swe-packages-001:e000875",
+      "seq": 731
+    },
+    {
+      "event_id": "swe-packages-001:e000876",
+      "seq": 732
+    },
+    {
+      "event_id": "swe-packages-001:e000877",
+      "seq": 733
+    },
+    {
+      "event_id": "swe-packages-001:e000881",
+      "seq": 736
+    },
+    {
+      "event_id": "swe-packages-001:e000882",
+      "seq": 737
+    },
+    {
+      "event_id": "swe-packages-001:e000883",
+      "seq": 738
+    },
+    {
+      "event_id": "swe-packages-001:e000887",
+      "seq": 741
+    },
+    {
+      "event_id": "swe-packages-001:e000888",
+      "seq": 742
+    },
+    {
+      "event_id": "swe-packages-001:e000889",
+      "seq": 743
+    },
+    {
+      "event_id": "swe-packages-001:e000893",
+      "seq": 746
+    },
+    {
+      "event_id": "swe-packages-001:e000894",
+      "seq": 747
+    },
+    {
+      "event_id": "swe-packages-001:e000895",
+      "seq": 748
+    },
+    {
+      "event_id": "swe-packages-001:e000899",
+      "seq": 751
+    },
+    {
+      "event_id": "swe-packages-001:e000906",
+      "seq": 754
+    },
+    {
+      "event_id": "swe-packages-001:e000908",
+      "seq": 757
+    },
+    {
+      "event_id": "swe-packages-001:e000909",
+      "seq": 758
+    },
+    {
+      "event_id": "swe-packages-001:e000910",
+      "seq": 759
+    },
+    {
+      "event_id": "swe-packages-001:e000911",
+      "seq": 760
+    },
+    {
+      "event_id": "swe-packages-001:e000912",
+      "seq": 761
+    },
+    {
+      "event_id": "swe-packages-001:e000914",
+      "seq": 763
+    },
+    {
+      "event_id": "swe-packages-001:e000915",
+      "seq": 764
+    },
+    {
+      "event_id": "swe-packages-001:e000916",
+      "seq": 765
+    },
+    {
+      "event_id": "swe-packages-001:e000917",
+      "seq": 766
+    },
+    {
+      "event_id": "swe-packages-001:e000918",
+      "seq": 767
+    },
+    {
+      "event_id": "swe-packages-001:e000919",
+      "seq": 768
+    },
+    {
+      "event_id": "swe-packages-001:e000920",
+      "seq": 769
+    },
+    {
+      "event_id": "swe-packages-001:e000921",
+      "seq": 770
+    },
+    {
+      "event_id": "swe-packages-001:e000922",
+      "seq": 771
+    },
+    {
+      "event_id": "swe-packages-001:e000923",
+      "seq": 772
+    },
+    {
+      "event_id": "swe-packages-001:e000927",
+      "seq": 775
+    },
+    {
+      "event_id": "swe-packages-001:e000928",
+      "seq": 776
+    },
+    {
+      "event_id": "swe-packages-001:e000929",
+      "seq": 777
+    },
+    {
+      "event_id": "swe-packages-001:e000930",
+      "seq": 778
+    },
+    {
+      "event_id": "swe-packages-001:e000931",
+      "seq": 779
+    },
+    {
+      "event_id": "swe-packages-001:e000935",
+      "seq": 782
+    },
+    {
+      "event_id": "swe-packages-001:e000936",
+      "seq": 783
+    },
+    {
+      "event_id": "swe-packages-001:e000937",
+      "seq": 784
+    },
+    {
+      "event_id": "swe-packages-001:e000939",
+      "seq": 786
+    },
+    {
+      "event_id": "swe-packages-001:e000940",
+      "seq": 787
+    },
+    {
+      "event_id": "swe-packages-001:e000943",
+      "seq": 789
+    },
+    {
+      "event_id": "swe-packages-001:e000944",
+      "seq": 790
+    },
+    {
+      "event_id": "swe-packages-001:e000947",
+      "seq": 792
+    },
+    {
+      "event_id": "swe-packages-001:e000950",
+      "seq": 795
+    },
+    {
+      "event_id": "swe-packages-001:e000951",
+      "seq": 796
+    },
+    {
+      "event_id": "swe-packages-001:e000952",
+      "seq": 797
+    },
+    {
+      "event_id": "swe-packages-001:e000953",
+      "seq": 798
+    },
+    {
+      "event_id": "swe-packages-001:e000954",
+      "seq": 799
+    },
+    {
+      "event_id": "swe-packages-001:e000958",
+      "seq": 802
+    },
+    {
+      "event_id": "swe-packages-001:e000959",
+      "seq": 803
+    },
+    {
+      "event_id": "swe-packages-001:e000960",
+      "seq": 804
+    },
+    {
+      "event_id": "swe-packages-001:e000961",
+      "seq": 805
+    },
+    {
+      "event_id": "swe-packages-001:e000962",
+      "seq": 806
+    },
+    {
+      "event_id": "swe-packages-001:e000966",
+      "seq": 809
+    },
+    {
+      "event_id": "swe-packages-001:e000967",
+      "seq": 810
+    },
+    {
+      "event_id": "swe-packages-001:e000968",
+      "seq": 811
+    },
+    {
+      "event_id": "swe-packages-001:e000972",
+      "seq": 814
+    },
+    {
+      "event_id": "swe-packages-001:e000973",
+      "seq": 815
+    },
+    {
+      "event_id": "swe-packages-001:e000974",
+      "seq": 816
+    },
+    {
+      "event_id": "swe-packages-001:e000975",
+      "seq": 817
+    },
+    {
+      "event_id": "swe-packages-001:e000976",
+      "seq": 818
+    },
+    {
+      "event_id": "swe-packages-001:e000980",
+      "seq": 821
+    },
+    {
+      "event_id": "swe-packages-001:e000981",
+      "seq": 822
+    },
+    {
+      "event_id": "swe-packages-001:e000982",
+      "seq": 823
+    },
+    {
+      "event_id": "swe-packages-001:e000983",
+      "seq": 824
+    },
+    {
+      "event_id": "swe-packages-001:e000984",
+      "seq": 825
+    },
+    {
+      "event_id": "swe-packages-001:e000988",
+      "seq": 828
+    },
+    {
+      "event_id": "swe-packages-001:e000989",
+      "seq": 829
+    },
+    {
+      "event_id": "swe-packages-001:e000990",
+      "seq": 830
+    },
+    {
+      "event_id": "swe-packages-001:e000991",
+      "seq": 831
+    },
+    {
+      "event_id": "swe-packages-001:e000992",
+      "seq": 832
+    },
+    {
+      "event_id": "swe-packages-001:e000996",
+      "seq": 835
+    },
+    {
+      "event_id": "swe-packages-001:e000997",
+      "seq": 836
+    },
+    {
+      "event_id": "swe-packages-001:e000998",
+      "seq": 837
+    },
+    {
+      "event_id": "swe-packages-001:e000999",
+      "seq": 838
+    },
+    {
+      "event_id": "swe-packages-001:e001000",
+      "seq": 839
+    },
+    {
+      "event_id": "swe-packages-001:e001004",
+      "seq": 842
+    },
+    {
+      "event_id": "swe-packages-001:e001005",
+      "seq": 843
+    },
+    {
+      "event_id": "swe-packages-001:e001006",
+      "seq": 844
+    },
+    {
+      "event_id": "swe-packages-001:e001010",
+      "seq": 847
+    },
+    {
+      "event_id": "swe-packages-001:e001011",
+      "seq": 848
+    },
+    {
+      "event_id": "swe-packages-001:e001012",
+      "seq": 849
+    },
+    {
+      "event_id": "swe-packages-001:e001013",
+      "seq": 850
+    },
+    {
+      "event_id": "swe-packages-001:e001014",
+      "seq": 851
+    },
+    {
+      "event_id": "swe-packages-001:e001018",
+      "seq": 854
+    },
+    {
+      "event_id": "swe-packages-001:e001019",
+      "seq": 855
+    },
+    {
+      "event_id": "swe-packages-001:e001020",
+      "seq": 856
+    },
+    {
+      "event_id": "swe-packages-001:e001021",
+      "seq": 857
+    },
+    {
+      "event_id": "swe-packages-001:e001022",
+      "seq": 858
+    },
+    {
+      "event_id": "swe-packages-001:e001026",
+      "seq": 861
+    },
+    {
+      "event_id": "swe-packages-001:e001027",
+      "seq": 862
+    },
+    {
+      "event_id": "swe-packages-001:e001028",
+      "seq": 863
+    },
+    {
+      "event_id": "swe-packages-001:e001032",
+      "seq": 866
+    },
+    {
+      "event_id": "swe-packages-001:e001033",
+      "seq": 867
+    },
+    {
+      "event_id": "swe-packages-001:e001034",
+      "seq": 868
+    },
+    {
+      "event_id": "swe-packages-001:e001038",
+      "seq": 871
+    },
+    {
+      "event_id": "swe-packages-001:e001039",
+      "seq": 872
+    },
+    {
+      "event_id": "swe-packages-001:e001040",
+      "seq": 873
+    },
+    {
+      "event_id": "swe-packages-001:e001044",
+      "seq": 876
+    },
+    {
+      "event_id": "swe-packages-001:e001045",
+      "seq": 877
+    },
+    {
+      "event_id": "swe-packages-001:e001046",
+      "seq": 878
+    },
+    {
+      "event_id": "swe-packages-001:e001050",
+      "seq": 881
+    },
+    {
+      "event_id": "swe-packages-001:e001051",
+      "seq": 882
+    },
+    {
+      "event_id": "swe-packages-001:e001052",
+      "seq": 883
+    },
+    {
+      "event_id": "swe-packages-001:e001056",
+      "seq": 886
+    },
+    {
+      "event_id": "swe-packages-001:e001057",
+      "seq": 887
+    },
+    {
+      "event_id": "swe-packages-001:e001058",
+      "seq": 888
+    },
+    {
+      "event_id": "swe-packages-001:e001059",
+      "seq": 889
+    },
+    {
+      "event_id": "swe-packages-001:e001060",
+      "seq": 890
+    },
+    {
+      "event_id": "swe-packages-001:e001064",
+      "seq": 893
+    },
+    {
+      "event_id": "swe-packages-001:e001065",
+      "seq": 894
+    },
+    {
+      "event_id": "swe-packages-001:e001066",
+      "seq": 895
+    },
+    {
+      "event_id": "swe-packages-001:e001070",
+      "seq": 898
+    },
+    {
+      "event_id": "swe-packages-001:e001071",
+      "seq": 899
+    },
+    {
+      "event_id": "swe-packages-001:e001072",
+      "seq": 900
+    },
+    {
+      "event_id": "swe-packages-001:e001073",
+      "seq": 901
+    },
+    {
+      "event_id": "swe-packages-001:e001074",
+      "seq": 902
+    },
+    {
+      "event_id": "swe-packages-001:e001078",
+      "seq": 905
+    },
+    {
+      "event_id": "swe-packages-001:e001079",
+      "seq": 906
+    },
+    {
+      "event_id": "swe-packages-001:e001080",
+      "seq": 907
+    },
+    {
+      "event_id": "swe-packages-001:e001084",
+      "seq": 910
+    },
+    {
+      "event_id": "swe-packages-001:e001085",
+      "seq": 911
+    },
+    {
+      "event_id": "swe-packages-001:e001086",
+      "seq": 912
+    },
+    {
+      "event_id": "swe-packages-001:e001087",
+      "seq": 913
+    },
+    {
+      "event_id": "swe-packages-001:e001088",
+      "seq": 914
+    },
+    {
+      "event_id": "swe-packages-001:e001092",
+      "seq": 917
+    },
+    {
+      "event_id": "swe-packages-001:e001093",
+      "seq": 918
+    },
+    {
+      "event_id": "swe-packages-001:e001094",
+      "seq": 919
+    },
+    {
+      "event_id": "swe-packages-001:e001098",
+      "seq": 922
+    },
+    {
+      "event_id": "swe-packages-001:e001099",
+      "seq": 923
+    },
+    {
+      "event_id": "swe-packages-001:e001100",
+      "seq": 924
+    },
+    {
+      "event_id": "swe-packages-001:e001104",
+      "seq": 927
+    },
+    {
+      "event_id": "swe-packages-001:e001105",
+      "seq": 928
+    },
+    {
+      "event_id": "swe-packages-001:e001106",
+      "seq": 929
+    },
+    {
+      "event_id": "swe-packages-001:e001107",
+      "seq": 930
+    },
+    {
+      "event_id": "swe-packages-001:e001108",
+      "seq": 931
+    },
+    {
+      "event_id": "swe-packages-001:e001112",
+      "seq": 934
+    },
+    {
+      "event_id": "swe-packages-001:e001113",
+      "seq": 935
+    },
+    {
+      "event_id": "swe-packages-001:e001114",
+      "seq": 936
+    },
+    {
+      "event_id": "swe-packages-001:e001115",
+      "seq": 937
+    },
+    {
+      "event_id": "swe-packages-001:e001116",
+      "seq": 938
+    },
+    {
+      "event_id": "swe-packages-001:e001120",
+      "seq": 941
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001129",
+      "seq": 946
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001130",
+      "seq": 947
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001132",
+      "seq": 949
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001134",
+      "seq": 950
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001135",
+      "seq": 951
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001136",
+      "seq": 952
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001138",
+      "seq": 954
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001139",
+      "seq": 955
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001140",
+      "seq": 956
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001141",
+      "seq": 957
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001142",
+      "seq": 958
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001143",
+      "seq": 959
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001145",
+      "seq": 961
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001146",
+      "seq": 962
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001149",
+      "seq": 964
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001150",
+      "seq": 965
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001151",
+      "seq": 966
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001155",
+      "seq": 969
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001156",
+      "seq": 970
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001157",
+      "seq": 971
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001158",
+      "seq": 972
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001159",
+      "seq": 973
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001163",
+      "seq": 976
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001164",
+      "seq": 977
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001165",
+      "seq": 978
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001166",
+      "seq": 979
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001167",
+      "seq": 980
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001171",
+      "seq": 983
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001172",
+      "seq": 984
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001175",
+      "seq": 986
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001178",
+      "seq": 989
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001179",
+      "seq": 990
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001180",
+      "seq": 991
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001181",
+      "seq": 992
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001182",
+      "seq": 993
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001186",
+      "seq": 996
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001187",
+      "seq": 997
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001188",
+      "seq": 998
+    },
+    {
+      "event_id": "swe-packages-001-direct-v2-on:e001192",
+      "seq": 1001
+    }
+  ],
+  "structural_records": [
+    {
+      "seq": 0,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 5,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 11,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 12,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 18,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 19,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 25,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 26,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 32,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 33,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 39,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 40,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 46,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 47,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 53,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 54,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 60,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 61,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 67,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 68,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 74,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 75,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 81,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 82,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 88,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 89,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 95,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 96,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 102,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 103,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 109,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 110,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 116,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 117,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 123,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 124,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 130,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 131,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 137,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 138,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 144,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 145,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 151,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 152,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 158,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 185,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 186,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 190,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 191,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 195,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 196,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 200,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 201,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 205,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 206,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 210,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 211,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 213,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 214,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 216,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 217,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 223,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 224,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 228,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 229,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 233,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 234,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 238,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 239,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 243,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 244,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 248,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 249,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 251,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 252,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 254,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 255,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 261,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 262,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 266,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 267,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 271,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 272,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 275,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 277,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 278,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 284,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 285,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 289,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 290,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 294,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 295,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 299,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 300,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 304,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 305,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 309,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 310,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 314,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 315,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 319,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 320,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 324,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 325,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 329,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 330,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 334,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 335,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 339,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 340,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 344,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 345,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 349,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 350,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 354,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 355,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 361,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 362,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 366,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 367,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 371,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 372,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 376,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 377,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 381,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 382,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 386,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 387,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 391,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 392,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 396,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 397,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 403,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 404,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 410,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 411,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 413,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 414,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 416,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 417,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 423,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 424,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 430,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 431,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 437,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 438,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 442,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 443,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 447,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 448,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 452,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 453,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 457,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 458,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 460,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 461,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 463,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 464,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 468,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 469,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 473,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 474,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 480,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 481,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 485,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 486,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 490,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 501,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 502,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 506,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 507,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 511,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 512,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 518,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 519,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 521,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 522,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 524,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 525,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 531,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 532,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 538,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 541,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 542,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 548,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 549,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 552,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 554,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 555,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 561,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 562,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 568,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 569,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 573,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 574,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 578,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 579,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 583,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 584,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 588,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 589,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 593,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 594,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 598,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 599,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 601,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 602,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 604,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 605,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 609,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 610,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 614,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 615,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 619,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 620,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 624,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 625,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 629,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 630,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 634,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 635,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 639,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 640,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 646,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 647,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 651,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 652,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 656,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 657,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 661,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 662,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 666,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 667,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 669,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 670,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 672,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 673,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 679,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 680,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 684,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 685,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 689,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 690,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 694,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 695,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 697,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 698,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 700,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 701,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 707,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 708,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 712,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 713,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 717,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 718,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 722,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 723,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 729,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 730,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 734,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 735,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 739,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 740,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 744,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 745,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 749,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 750,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 752,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 753,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 755,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 756,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 762,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 773,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 774,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 780,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 781,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 785,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 788,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 791,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 793,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 794,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 800,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 801,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 807,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 808,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 812,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 813,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 819,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 820,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 826,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 827,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 833,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 834,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 840,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 841,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 845,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 846,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 852,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 853,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 859,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 860,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 864,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 865,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 869,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 870,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 874,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 875,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 879,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 880,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 884,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 885,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 891,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 892,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 896,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 897,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 903,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 904,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 908,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 909,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 915,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 916,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 920,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 921,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 925,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 926,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 932,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 933,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 939,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 940,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 942,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 943,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 944,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 945,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 948,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 953,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 960,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 963,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 967,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 968,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 974,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 975,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 981,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 982,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 985,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 987,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 988,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 994,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 995,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 999,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1000,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1002,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1003,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1004,
+      "purpose": "load_boundary"
+    }
+  ],
+  "attachments": [],
+  "attachment_occurrences": [],
+  "input_boundary": {
+    "end_exclusive": 950,
+    "question_event_id": "swe-packages-001-direct-v2-on:e001130"
+  }
+}

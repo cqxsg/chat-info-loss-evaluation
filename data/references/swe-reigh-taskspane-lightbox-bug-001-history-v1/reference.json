@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D1",
+      "expected": "点击已进入 shot editor，但深链执行时 pairCount 和 segmentSlotsCount 实测均为 0。",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D2",
+      "expected": "深链打出等待 pairData 的日志并先退出，数据稍后才就绪。",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D3",
+      "expected": "媒体查看器前闪出无视频的表单，带 prompt/settings 字段；随后才换成有切换箭头的视频。",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D4",
+      "expected": "先点仍属于 shot 的视频，正确进入有 shot 上下文的查看器，再点没有时间线位置的视频，正确进入简版。",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D5",
+      "expected": "简版仍开着时又点第一个视频，没有反应，也没有出现 shot 查看器。",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D6",
+      "expected": "手动关掉简版后重新点同一个有归属的视频，才能正常打开。",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ]
+    }
+  ]
+}

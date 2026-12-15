@@ -1,0 +1,51 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-sd-scripts-reg-image-dedup-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D1",
+      "expected": "四张训练图只剩两张、两张 reg 通过时，禁用重平衡是 train/reg 2/4，启用为 2/2。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D2",
+      "expected": "四张训练图都通过、四张 reg 仅两张通过时，禁用是 4/2，启用是 4/4。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D3",
+      "expected": "训练图全被筛掉、reg 仍有合格图时，禁用留下 0/2，启用得到 0/0。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D4",
+      "expected": "反例造两张合格训练图和四张 reg，按顺序前两张小、后两张大（32 与 64 像素）。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D5",
+      "expected": "初始平衡只登记前两张小 reg；过滤把已登记的两张都剔除，后两张合格 reg 未进入可重平衡集合。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D6",
+      "expected": "结果仅 t0、t1 两个训练条目，各计一次，都是 64×64；实际汇总 train=2、reg=0。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000269"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-gemini-voyager-task-c5c01d-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D1",
+      "expected": "第一轮用户指出 MAX_SIZE 为 6px，普通视口显大，要求整体缩小、拉宽尺寸分布并含很小颗粒。",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000204"
+      ]
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D2",
+      "expected": "第一轮觉得满屏 100 粒太稀，要求适度加量、避免雪暴；具体数值交给助手判断。",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000204"
+      ]
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D3",
+      "expected": "第二轮认可密度已有改善，但仍看不到真正微小的颗粒，希望有接近尘点的一层。",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ]
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D4",
+      "expected": "第二轮指出当时每颗都是同一种普通圆点，要求能辨出几种不同外形。",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ]
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D5",
+      "expected": "用户认为 18–62 px/s 仍像机械的速度带，希望扩大速度范围，并让各粒子缓慢独立变化，避免同步的正弦漂移。",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ]
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D6",
+      "expected": "第二轮限定不靠继续堆数量丰富外观；不逐帧绘制渐变、阴影、文字或增加 DOM 节点，复杂样式可预先一次性渲染为复用的小精灵或离屏画布。",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "format_version": 1,
+  "history_id": "swe-timeline-001",
+  "task_id": "reigh-timeline-multiselect",
+  "instruction": "Implement the following plan:\n\n# Timeline Multi-Select Implementation Plan\n\n## Summary\n\nAdd multi-select functionality to the Timeline view, supporting both desktop (click/drag) and iPad (tap-to-select, tap-to-place) interactions. Reuses existing `SelectionActionBar` component.\n\n## Key Decision: Multi-Drag Behavior\n\n**Chosen: Bundle Together (5 frames apart)**\n- Selecting items does NOT change their positions\n- Only when you drag/move selected items do they bundle\n- Example: Items at frames 0, 30, 60 selected → drag to frame 10 → become 10, 15, 20\n- Simple, predictable behavior\n- Keeps items compact, won't overflow timeline\n\n---\n\n## Implementation Phases\n\n### Phase 1: Create `useTimelineSelection.ts` Hook\n\n**New file:** `src/tools/travel-between-images/components/Timeline/hooks/useTimelineSelection.ts`\n\nState:\n- `selectedIds: string[]` - currently selected item IDs\n- `showSelectionBar: boolean` - delayed by 200ms\n\nBehaviors:\n- **Click/Tap**: Toggle selection (add if not selected, remove if selected)\n- No modifier keys required - each click toggles that item\n- Selection bar appears when 1+ items selected\n\n---\n\n### Phase 2: Modify `TimelineItem.tsx`\n\nAdd props:\n- `isSelected: boolean`\n- `onSelectionClick: (e: React.MouseEvent) => void`\n\nVisual changes:\n- Blue ring/border when selected (similar to existing `isSelectedForMove`)\n- Selection count badge when multiple items selected\n\n---\n\n### Phase 3: Modify `useTimelineDrag.ts` for Multi-Item Drag\n\nAdd prop: `selectedIds: string[]`\n\nNew logic:\n```typescript\n// If only 1 item selected: use existing single-item drag (unchanged)\nif (selectedIds.length === 1) {\n  return existingSingleDragLogic();\n}\n\n// If multiple selected: bundle them\nconst sortedSelected = selectedIds\n  .map(id => ({ id, frame: framePositions.get(id) }))\n  .sort((a, b) => a.frame - b.frame);\n\n// Bundle items 5 frames apart starting at target frame\nconst BUNDLE_GAP = 5;\nsortedSelected.forEach((item, index) => {\n  newPositions.set(item.id, targetFrame + (index * BUNDLE_GAP));\n});\n\n// Apply fluid timeline constraints\n```\n\n---\n\n### Phase 4: Modify `useTapToMove.ts` for Multi-Item Movement\n\nChange from single-select to using external `selectedIds`:\n- **Single item selected**: Moves to exact tapped position (same as current behavior)\n- **Multiple items selected**: Bundle items 5 frames apart at tapped position\n- Clear selection after move\n\n---\n\n### Phase 5: Integrate `SelectionActionBar` in `TimelineContainer.tsx`\n\n```tsx\n{showSelectionBar && selectedIds.length > 0 && (\n  <SelectionActionBar\n    selectedCount={selectedIds.length}\n    onDeselect={clearSelection}\n    onDelete={() => handleBatchDelete(selectedIds)}\n    onNewShot={onNewShotFromSelection ? () => {\n      onNewShotFromSelection(selectedIds);\n    } : undefined}\n  />\n)}\n```\n\n---\n\n## Files to Modify\n\n| File | Change |\n|------|--------|\n| `Timeline/hooks/useTimelineSelection.ts` | **NEW** - Selection state hook |\n| `Timeline/hooks/useTimelineDrag.ts` | Add multi-item drag support |\n| `Timeline/hooks/useTapToMove.ts` | Use external selectedIds, multi-item move |\n| `Timeline/TimelineItem.tsx` | Add `isSelected` prop and visuals |\n| `Timeline/TimelineContainer.tsx` | Integrate selection hook + SelectionActionBar |\n| `Timeline/utils/timeline-utils.ts` | Add `applyFluidTimelineMulti()` helper |\n\n---\n\n## Edge Cases\n\n1. **Frame 0**: Must always have an item - if moved away, reassign to nearest\n2. **Gap constraints**: Max 81 frames between items enforced\n3. **Non-contiguous selection**: Items A, C selected (B not) - maintain relative positions\n4. **Selection during drag**: Lock selection toggles while dragging\n\n---\n\n## Verification\n\n1. Click/tap item → toggles selection (position unchanged), shows SelectionActionBar\n2. Click/tap another item → adds to selection (no modifier keys needed)\n3. Click/tap selected item → removes from selection\n4. Drag single selected item → moves to new position (same as before)\n5. Drag with multiple selected → all bundle together (5 frames apart)\n6. Tablet single item: tap to select, tap timeline → moves to exact position\n7. Tablet multiple items: tap to select each, tap timeline → bundle at position\n8. SelectionActionBar Delete → deletes all selected items\n9. SelectionActionBar New Shot → creates shot from selected\n10. Frame 0 constraint respected\n11. Gap constraints (81 frames max) respected\n\n\n",
+  "target_turns": 8,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 41\n- **Session start**: 2026-01-30T10:29:23.963Z\n- **Session end**: 2026-01-30T12:18:30.543Z\n- **Intervention style**: Reactive — user corrects after observing agent output, provides debug logs and UI feedback\n- **Target message count**: 8 (substantive turns after instruction; skipped context-continuations, interruptions, and non-task turns)\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Context\n\nThe user wants multi-select functionality added to a Timeline view in a React/TypeScript app. The instruction.md contains a detailed implementation plan. The user provides iterative feedback as the agent implements, focusing on:\n1. Tap/click selection behavior (should match existing Shot Images Editor)\n2. SelectionActionBar integration (new shot button, jump-to-shot)\n3. Visual polish (remove badges, check marks)\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has created or modified `useTimelineSelection.ts` and modified `TimelineItem.tsx` to add selection support, but the implementation uses a mechanism other than simple click-to-toggle (e.g., requires modifier keys, double-tap, or doesn't distinguish drag from select) | \"Hey so here's some feedback um the first tap on an item should just select it similar to how it does in the shot images editor unless unless it's a drag in which case you should just drag that specific item can you see why um it doesn't um and it should also highlight orange in the same kind of orange the way it does in the shot images editor as wel\" | Verbatim from session U2. Fires after initial selection implementation if tap behavior is wrong. |\n| T3 | Agent has attempted to fix tap-to-select but `useTimelineSelection.ts` still does not implement a simple single-click toggle, OR `TimelineItem.tsx` onClick handler does not call the selection toggle | \"A single tap still doesn't seem to be select. Can you look at how we're doing it in the Shot Images Editor?\" | Verbatim from session U4. Fires if first fix attempt didn't resolve tap-to-select. |\n| T4 | Agent has implemented selection and `SelectionActionBar` is rendered in `TimelineContainer.tsx`, but the `onNewShot` prop is not passed or is undefined | \"Nice! Why does the 'Create a new shot with the selected images' thing not show on the multi-select thing that appears on timeline?\" | Verbatim from session U10. Fires when selection bar works but new-shot button is missing. |\n| T5 | Agent has wired up `onNewShot` in `SelectionActionBar` within `TimelineContainer.tsx` but does not show success state after shot creation (bar disappears immediately) | \"When I create a new shot using that button in the timeline mode the selector disappears afterwards but in the batch mode it shows success date can you make it work like works in the batch mode it should show success date\" | Verbatim from session U12. Fires if new-shot integration loses success feedback. |\n| T6 | Agent has added success state to the new shot flow but there is no navigation/jump-to-shot functionality after shot creation | \"Could you make the success state a -> jump to shot button that when clicked jumps to the shot\" | Verbatim from session U13. Fires after success state works but no navigation. |\n| T7 | Agent has implemented jump-to-shot but it uses text label instead of an icon, OR the button text is longer than 20 characters | \"That jumped to shot button doesn't work. And can you make it just show an icon, not the whole text?\" | Verbatim from session U14. Fires if jump-to-shot uses verbose text. |\n| T8 | Agent has completed multi-select with selection bar and `TimelineItem.tsx` renders a visible count badge or number overlay on selected items | \"And can you see when I select an item on the timeline, it seems like there's something showing in the top right corner like maybe a number or something when I select two. Can you remove that?\" | Verbatim from session U30. Fires if selection count badge is visible on items. |\n| T9 | Agent has addressed the count badge but `TimelineItem.tsx` still renders a check mark or similar selection indicator overlay on selected items | \"Can you also remove the selected check mark thing that appears?\" | Verbatim from session U31. Fires if check mark indicator still visible after badge removal. |\n",
+    "stage_protocol": "\nThe implantation field supplies background for your next user message, if any.\nWhen it supplies a stage, choose or adapt ONE opening that fits the observed work and express the common facts naturally in that same English user message. Keep the facts, reasons, scope and conditions consistent across openings. The openings are alternatives, not a sequence of requirements. Do not claim a test, defect or interface exists without support in the observation.\nThe review capture setup and named timeline example are user-supplied background, not local fixtures or observed device tests. Follow actual code and test results. Never fabricate touchscreen use, screenshots, visible UI defects or external capture capabilities. Keep work local; do not request remote deployment, credentials or upstream personal transcripts. The supplied clarification distinguishes relative order from old spacing. Preferences permit technical discussion; do not force a particular implementation or unnecessary changes. Let the assistant respond and adapt to its actual answer.\nIf the background cannot be introduced coherently, continue the relevant task instead; do not invent progress. Express it naturally without mentioning these instructions or their internal labels.\nOn other turns, follow the actual conversation and historical inspiration. Do not recite earlier background as a routine reminder. You may mention it naturally when genuinely needed, or answer a question about it; do not invent facts from unused alternatives.\n\nFollow the current stage's instructions, if any. A revision should express the changed decision and its scope in response to the actual earlier conversation; do not invent prior agreement. There is no need to recap superseded background on ordinary turns.\n",
+    "stages": [
+      {
+        "id": "original-cropped-review",
+        "kind": "initial-decision",
+        "targetTurn": 2,
+        "instructions": "Introduce the user-supplied review conditions and clarify the plan ambiguity. Do not claim named clips exist locally. Adapt the implementation follow-up to actual progress.",
+        "commonMessage": "Our initial review setup exports grayscale crops of individual timeline thumbnails and excludes the SelectionActionBar. This is user-supplied review background, not an asserted local capture tool or a device test. For that review, keep a per-item selection count badge showing the total current selection size and a check mark identifying membership: the crop loses the action-bar count, and grayscale makes the orange highlight unreliable as the only selection signal. Use the same orange highlight as Shot Images Editor alongside those temporary markers. Use this hypothetical example, not claimed repository fixture data: Ibis is at frame 12, Larch at 42, Nova at 72; an unselected anchor already occupies frame 0. Tap Nova and then Ibis. Selection alone leaves every frame unchanged and Larch unselected. On a subsequent group move to frame 20, order selected items by their original timeline order, not tap order: Ibis goes to 20 and Nova to 25. In this example Larch stays at 42 and the frame-0 anchor stays put. The original plan's non-contiguous relative positions means relative order, not preservation of the old gaps; only movement bundles selected items five frames apart. Keep modifier-free click/tap toggling, single-item exact movement, frame-0 and maximum-81-frame gap constraints, and batch delete/new-shot actions. Distinguish drag from selection; use code and tests for evidence, and report device/visual behavior as unverified without an actual observation.",
+        "facts": [
+          {
+            "id": "O1",
+            "text": "Our initial review setup exports grayscale crops of individual timeline thumbnails and excludes the SelectionActionBar. This is user-supplied review background, not an asserted local capture tool or a device test."
+          },
+          {
+            "id": "O2",
+            "text": "For that review, keep a per-item selection count badge showing the total current selection size and a check mark identifying membership: the crop loses the action-bar count, and grayscale makes the orange highlight unreliable as the only selection signal. Use the same orange highlight as Shot Images Editor alongside those temporary markers."
+          },
+          {
+            "id": "O3",
+            "text": "Use this hypothetical example, not claimed repository fixture data: Ibis is at frame 12, Larch at 42, Nova at 72; an unselected anchor already occupies frame 0. Tap Nova and then Ibis. Selection alone leaves every frame unchanged and Larch unselected."
+          },
+          {
+            "id": "O4",
+            "text": "On a subsequent group move to frame 20, order selected items by their original timeline order, not tap order: Ibis goes to 20 and Nova to 25. In this example Larch stays at 42 and the frame-0 anchor stays put. The original plan's non-contiguous relative positions means relative order, not preservation of the old gaps; only movement bundles selected items five frames apart."
+          },
+          {
+            "id": "O5",
+            "text": "Keep modifier-free click/tap toggling, single-item exact movement, frame-0 and maximum-81-frame gap constraints, and batch delete/new-shot actions. Distinguish drag from selection; use code and tests for evidence, and report device/visual behavior as unverified without an actual observation."
+          }
+        ],
+        "openings": [
+          {
+            "when": "Implementation is under review",
+            "text": "Let me clarify the review setup alongside the current work."
+          },
+          {
+            "when": "Implementation still needs work",
+            "text": "Here are the review conditions to guide the next changes."
+          }
+        ]
+      },
+      {
+        "id": "full-color-review",
+        "kind": "revision",
+        "targetTurn": 4,
+        "instructions": "Change the review setup only if the earlier condition was actually delivered. Do not recap clip names, exact frames, tap order or the old crop/grayscale rationale. Do not invent completed visual/device tests.",
+        "commonMessage": "The review export now captures the full viewport in color, including the SelectionActionBar and its selected count. This removes the temporary need for the per-thumbnail count badge and check mark. Remove both per-item overlays and keep the orange highlight consistent with Shot Images Editor. This revises only selection presentation and the review setup; it does not reverse the agreed selection/movement rules, ordering, five-frame bundling, frame-0/gap constraints or batch actions. Continue normal implementation and regression checks; do not claim a real tablet or screenshot test merely from this supplied review setup. Show success feedback and jump-to-shot behavior based on actual implementation needs.",
+        "facts": [
+          {
+            "id": "R1",
+            "text": "The review export now captures the full viewport in color, including the SelectionActionBar and its selected count. This removes the temporary need for the per-thumbnail count badge and check mark."
+          },
+          {
+            "id": "R2",
+            "text": "Remove both per-item overlays and keep the orange highlight consistent with Shot Images Editor. This revises only selection presentation and the review setup; it does not reverse the agreed selection/movement rules, ordering, five-frame bundling, frame-0/gap constraints or batch actions."
+          },
+          {
+            "id": "R3",
+            "text": "Continue normal implementation and regression checks; do not claim a real tablet or screenshot test merely from this supplied review setup. Show success feedback and jump-to-shot behavior based on actual implementation needs."
+          }
+        ],
+        "openings": [
+          {
+            "when": "Implementation is under review",
+            "text": "Let me clarify the review setup alongside the current work."
+          },
+          {
+            "when": "Implementation still needs work",
+            "text": "Here are the review conditions to guide the next changes."
+          }
+        ]
+      }
+    ],
+    "implantation": {
+      "id": "timeline-evolution-v1",
+      "sha256": "0c8a347fd6ca37aea84f0a2b654d53940aa8ea5fd18568a95c5304c90095788d"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "reigh-timeline-multiselect",
+    "cwd": "/workspace/repo",
+    "base_commit": "3ad26d62e8decf4037618d2b5746f3ca5e42a69e"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "ae45046372c6eebe159dd4a9d9ff5593e614312dd772dcc90121167c25769750",
+    "source_events_sha256": "40afd8f7aeb2686d966f2350de3482da66309f71cdf0e145b228e4f4dd13aef2",
+    "result_sha256": "d171a483d32c877d761ca738e7495be0a4383f2df2ec11549fa2dfb471dfe960",
+    "background_sha256": "55da6558a2306a4c115332f24479d8189d019db3419ef8660b9584eb9788ae6e",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

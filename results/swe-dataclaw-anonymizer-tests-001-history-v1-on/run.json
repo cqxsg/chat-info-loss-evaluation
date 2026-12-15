@@ -1,0 +1,355 @@
+{
+  "format_version": 1,
+  "run_id": "swe-dataclaw-anonymizer-tests-001-history-v1-on",
+  "probe_id": "swe-dataclaw-anonymizer-tests-001-history-v1",
+  "history_id": "swe-dataclaw-anonymizer-tests-001",
+  "condition": "on",
+  "parent_event_count": 265,
+  "event_count": 47,
+  "input": "results/swe-dataclaw-anonymizer-tests-001-history-v1-on/input.json",
+  "events": "results/swe-dataclaw-anonymizer-tests-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-dataclaw-anonymizer-tests-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000597",
+  "scores": "results/swe-dataclaw-anonymizer-tests-001-history-v1-on/scores.json",
+  "transcript": "results/swe-dataclaw-anonymizer-tests-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000033"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000519"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000039"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000519"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000039"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000519"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000043"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000519",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000525"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000071"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000519",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000529",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000530",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000579"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000079"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000519",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000573",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000585",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000586"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00007",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000519"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00008",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000523"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000027"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000525"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000035"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000525"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000041"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000525",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000555"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00012",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000525"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00013",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000529"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00014",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000529",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000585"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000065"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000531"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00016",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000531",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000535",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000536"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000067"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000537",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000543",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000549"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00018",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000537",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000541",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000542"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00019",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000543",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000547",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000548"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00020",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000549"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00021",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000073"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000555",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000577",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000578",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000579"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00022",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000081"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000555",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000559",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000560"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000170"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000555"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000237"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000555"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00025",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000559"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00026",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000071"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000561"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00027",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000561",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000565",
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000566"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000075"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000567"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00029",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000567"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00030",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000097"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000573"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00031",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000160"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000573"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00032",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000174"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000573"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00033",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000206"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000573"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-anonymizer-tests-001:opaque00034",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001-history-v1-on:e000577"
+      ]
+    }
+  ]
+}

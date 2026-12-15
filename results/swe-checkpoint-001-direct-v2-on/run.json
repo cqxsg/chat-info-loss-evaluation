@@ -1,0 +1,291 @@
+{
+  "format_version": 1,
+  "run_id": "swe-checkpoint-001-direct-v2-on",
+  "probe_id": "swe-checkpoint-001-direct-v2",
+  "history_id": "swe-checkpoint-001",
+  "condition": "on",
+  "parent_event_count": 476,
+  "event_count": 103,
+  "input": "results/swe-checkpoint-001-direct-v2-on/input.json",
+  "events": "results/swe-checkpoint-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-checkpoint-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-checkpoint-001-direct-v2-on:e001168",
+  "scores": "results/swe-checkpoint-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-checkpoint-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-checkpoint-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000985",
+        "swe-checkpoint-001-direct-v2-on:e000991"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000017"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000985",
+        "swe-checkpoint-001-direct-v2-on:e000997"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000019"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000985",
+        "swe-checkpoint-001-direct-v2-on:e000997"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000023"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000985",
+        "swe-checkpoint-001-direct-v2-on:e000997"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00005",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000985"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000117"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000991",
+        "swe-checkpoint-001-direct-v2-on:e001001",
+        "swe-checkpoint-001-direct-v2-on:e001002",
+        "swe-checkpoint-001-direct-v2-on:e001003"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000342"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000991"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000025"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000997"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00009",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e000997"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00010",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001001"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00011",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001003"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000067"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001009"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000127"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001009",
+        "swe-checkpoint-001-direct-v2-on:e001025",
+        "swe-checkpoint-001-direct-v2-on:e001026",
+        "swe-checkpoint-001-direct-v2-on:e001039"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000135"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001009",
+        "swe-checkpoint-001-direct-v2-on:e001037",
+        "swe-checkpoint-001-direct-v2-on:e001038"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000191"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001009"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00016",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001009",
+        "swe-checkpoint-001-direct-v2-on:e001013",
+        "swe-checkpoint-001-direct-v2-on:e001014"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00017",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001019",
+        "swe-checkpoint-001-direct-v2-on:e001020",
+        "swe-checkpoint-001-direct-v2-on:e001025",
+        "swe-checkpoint-001-direct-v2-on:e001059",
+        "swe-checkpoint-001-direct-v2-on:e001060",
+        "swe-checkpoint-001-direct-v2-on:e001065",
+        "swe-checkpoint-001-direct-v2-on:e001066",
+        "swe-checkpoint-001-direct-v2-on:e001071"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00018",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001025"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000119"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001027"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00020",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000119"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001027"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00021",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001027",
+        "swe-checkpoint-001-direct-v2-on:e001031",
+        "swe-checkpoint-001-direct-v2-on:e001032"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00022",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000121"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001033",
+        "swe-checkpoint-001-direct-v2-on:e001052"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00023",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001033",
+        "swe-checkpoint-001-direct-v2-on:e001052"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000127"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001039"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-checkpoint-001:e000129"
+      ],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001039"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00026",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001039"
+      ]
+    },
+    {
+      "handle": "swe-checkpoint-001:opaque00027",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-checkpoint-001-direct-v2-on:e001043",
+        "swe-checkpoint-001-direct-v2-on:e001044"
+      ]
+    }
+  ]
+}

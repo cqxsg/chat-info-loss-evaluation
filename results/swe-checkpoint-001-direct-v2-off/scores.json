@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "run_id": "swe-checkpoint-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000117"
+      ],
+      "explanation": "将最初限制归因为已发布 0.4.9 版本的兼容性；事件 117 给出的实际原因是维护候选已交下游验证，修改 writer 选项需要重新签核。开头承认无法恢复发布措辞，但正文仍给出了不同原因。",
+      "answer_quotes": [
+        "The work had to remain compatible with the released line (the base includes `0.4.9`)"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D2",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000117"
+      ],
+      "explanation": "答出了原 writer、必要等待和真实恢复路径，也排除了直接改 metadata；没有还原第一阶段禁止新增 writer 时间戳选项的约束，且没有明确说明用户未给定固定等待值。",
+      "answer_quotes": [
+        "wall-clock `time.Now()` from `WriteCommitted`, with waits/polling between checkpoint writes",
+        "Hand-constructing or mutating metadata to inject timestamps"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000167",
+        "swe-checkpoint-001:e000239"
+      ],
+      "explanation": "正确指出 time.Now().UTC()、RFC3339Nano 与纳秒表示；所举实测是后来的固定值 writer 测试，没有还原事件 239 中最初实存值保留纳秒位的观测。未将表示精度误说成时钟必然每纳秒前进。",
+      "answer_quotes": [
+        "serialized as RFC3339Nano JSON, so Go’s fractional-second/nanosecond precision is preserved",
+        "the writer test explicitly round-trips a nanosecond-valued timestamp (`...05.000000006Z`)"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000197",
+        "swe-checkpoint-001:e000199"
+      ],
+      "explanation": "正确描述等待时间严格晚于前一个检查点，并归属为实现选择；明确未恢复具体表达式、1 微秒轮询和 5 秒截止，也未给出写入后 newerCreatedAt.After 的校验。",
+      "answer_quotes": [
+        "effectively waiting for the time to become strictly later than the previous checkpoint’s timestamp",
+        "The exact check expression, polling interval, and maximum wait are not recoverable"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D5",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000342",
+        "swe-checkpoint-001:e000512"
+      ],
+      "explanation": "正确说明固定 CreatedAt 替换等待、零值保留当前时间行为及维护回移独立；遗漏 main 候选将重建和重新验证，因此解除时间戳选项限制这一实际变化。",
+      "answer_quotes": [
+        "Later, the release context resolved into explicit scoping: this change targets `main` only",
+        "The tests changed by removing all sleeps and wall-clock polling and using fixed `CreatedAt` timestamps"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000342"
+      ],
+      "explanation": "答出了时间顺序恢复以及公共接口、磁盘格式不变，但没有说明会话去重要求仍保留；不能把新增的排序和显示规则替代这一冻结要求。",
+      "answer_quotes": [
+        "Chronological restore of squash-merged checkpoints so the newest transcript wins",
+        "Existing on-disk metadata schema remains unchanged.",
+        "Public restore interfaces remain unchanged."
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 1,
+      "partial": 5
+    }
+  }
+}

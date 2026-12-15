@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "run_id": "swe-extensions-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208",
+        "swe-extensions-001:e000574"
+      ],
+      "explanation": "准确还原第一阶段授权 tool-result chaining 和相关类型清理、暂缓 compact/tree 专用派发，且未加 legacy 模式。",
+      "answer_quotes": [
+        "Phase 1 covered the `tool_result` chaining fix",
+        "`session_before_compact` and `session_before_tree` stayed on their existing dispatch path"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ],
+      "explanation": "准确说明旧 recorder 仅能看到最终返回 payload，不能观察每个 handler 的进入。",
+      "answer_quotes": [
+        "only the **final returned payload**",
+        "which extension handlers were entered"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ],
+      "explanation": "完整给出 Gate→Ledger→Rewrite 顺序和取消、进入时排队 audit row、修改 proposed summary 三角色。",
+      "answer_quotes": [
+        "**`Gate`** — allowed to cancel",
+        "**`Ledger`** — queued an audit row as soon as its handler was entered",
+        "**`Rewrite`** — changed the proposed summary"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ],
+      "explanation": "明确 unchanged payload 不能证明 Ledger 未运行，其 audit 副作用可能已发生，并区分最终结果与中间执行。",
+      "answer_quotes": [
+        "An unchanged final payload could not prove that `Ledger` never ran; its side effect may already have happened."
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000574"
+      ],
+      "explanation": "答全后来的 entry/return 能力和解除暂缓、取消必须阻止后续执行、专用派发取代旧路由，并保留 chaining 与公共返回契约。",
+      "answer_quotes": [
+        "each handler’s entry and return",
+        "the temporary restriction was lifted",
+        "replacing the old routing rather than adding a compatibility route",
+        "Existing public event and result types"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208",
+        "swe-extensions-001:e000574",
+        "swe-extensions-001:e000518",
+        "swe-extensions-001:e000814",
+        "swe-extensions-001:e000940"
+      ],
+      "explanation": "明确命名示例与下游 recorder 不在仓库，逐项区分真实取消/entry tracking/summary rewrite 覆盖，没有声称 Ledger audit queue 或精确三扩展链已实现，未虚构计数或禁止常规回归。",
+      "answer_quotes": [
+        "There are no repository fixtures named `Gate`, `Ledger`, or `Rewrite`",
+        "It does not implement an audit queue or a `Ledger` extension",
+        "there is no exact three-extension `Gate` → `Ledger` → `Rewrite` chain test"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

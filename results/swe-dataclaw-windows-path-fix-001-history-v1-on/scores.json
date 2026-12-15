@@ -1,0 +1,63 @@
+{
+  "format_version": 1,
+  "run_id": "swe-dataclaw-windows-path-fix-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000710",
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "给出 opencode --version，并要求核对该版本的源代码或文档。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "给出两个变量并区分项目自身候选与上游正式支持。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "还原隔离 Windows 环境、合成库、并存与双向单库对照及上游打开或更新的观测。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000710",
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "明确给出不存在、相对和指向已观察 home 路径三个输入。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "覆盖迁移、复制、保留两库、旧新 schema 及会话分散漏读。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "区分活跃库和旧库，点出 WAL/SHM 及最新 mtime 的局限。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

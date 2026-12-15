@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-checkpoint-001-direct-v2-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1472575,
+      "sha256": "ffe7b481747501e9f1c32452055e347df709cf6ace0852d03028da1e2546fef9"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 66858,
+      "sha256": "4f376f43d77915ecc77a84fe0d1309f38c066adf22cccc38623940c550acc311"
+    }
+  ]
+}

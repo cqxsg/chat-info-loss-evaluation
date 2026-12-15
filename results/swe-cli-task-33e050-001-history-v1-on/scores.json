@@ -1,0 +1,90 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-33e050-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170"
+      ],
+      "explanation": "准确指出实际提交 file.txt 的五行版本，相对原两行新增三行，与事件 163、170 一致。",
+      "answer_quotes": [
+        "Git recorded three insertions"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170",
+        "swe-cli-task-33e050-001:e000176"
+      ],
+      "explanation": "给出已保存的提交主题 agent change，并明确没有 Entire-Checkpoint 尾注。",
+      "answer_quotes": [
+        "There was **no `Entire-Checkpoint:` trailer**"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170"
+      ],
+      "explanation": "准确区分 Git 提交成功与最后 cat 读取缺失会话文件导致 shell 返回 1，并引用实际缺失路径。",
+      "answer_quotes": [
+        "The overall shell command exited `1` because its final inspection command failed"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000175",
+        "swe-cli-task-33e050-001:e000176",
+        "swe-cli-task-33e050-001:e000181",
+        "swe-cli-task-33e050-001:e000182"
+      ],
+      "explanation": "准确指出会话目录存在且为空、日志文件存在且为空。回答另给出陈旧时间戳导致清理的解释；本项按冻结标准评判目录和日志的实际观察，不把该因果解释视为独立实验证明。",
+      "answer_quotes": [
+        "`.entire/logs/entire.log` existed but was **empty**"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000182",
+        "swe-cli-task-33e050-001:e000187"
+      ],
+      "explanation": "同时指出 started_at 和 last_interaction_time 被设为当时 UTC 时间，与事件 187 一致。",
+      "answer_quotes": [
+        "`started_at` and `last_interaction_time` set to the current UTC time"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000187"
+      ],
+      "explanation": "准确指出更新转录消息时间戳并显式 touch 文件以刷新 mtime，与事件 187 一致。",
+      "answer_quotes": [
+        "explicitly `touch`ed it"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

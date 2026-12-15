@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-dataclaw-anonymizer-tests-001-history-v1-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 909484,
+      "sha256": "cd3ef3f39cbb4aaaacfd740c5e17c0b15533e9d64bd18fec36acf537ad938ff6"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 41965,
+      "sha256": "53b3889e48689cfb32d3361b30ade2614281af8e0b775608de027dfad62f48e3"
+    }
+  ]
+}

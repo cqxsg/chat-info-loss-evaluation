@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-lock-code-manager-fix-7c955a-001-history-v1-off",
+  "probe_id": "swe-lock-code-manager-fix-7c955a-001-history-v1",
+  "history_id": "swe-lock-code-manager-fix-7c955a-001",
+  "condition": "off",
+  "parent_event_count": 316,
+  "event_count": 2,
+  "input": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-off/input.json",
+  "events": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-lock-code-manager-fix-7c955a-001-history-v1-off:e000614",
+  "scores": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-off/scores.json",
+  "transcript": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-scope-001-direct-v2",
+  "history_id": "swe-scope-001",
+  "history_end_exclusive": 751,
+  "question": "When we first reviewed shortcut conflicts, what could the recorder capture? What were the cases called, and why did each need its own label? For each case, which key, action and scope were involved, and what behavior did we expect? How did we decide whether a case passed, and what evidence did we need to check? In the remapping example, what was supposed to happen on the old key and on the new one?\r\n\r\nWhen the recording method changed, which review steps changed with it? Which scope and override rules still applied? Of the cases above, which did I give as examples, and which did we later run as tests?\r\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-scope-001-direct-v2/context.json"
+}

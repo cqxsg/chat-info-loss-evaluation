@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-reigh-preset-data-flow-001-history-v1",
+  "history_id": "swe-reigh-preset-data-flow-001",
+  "history_end_exclusive": 1231,
+  "question": "In the first preset fix, what happened to the form mode, the task flag and the details view when I picked a Basic preset, and what did the fix do when switching back from Advanced? What exactly did I want the UI to show instead, and what did the before-and-after extraction probes actually read back?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-reigh-preset-data-flow-001-history-v1/context.json"
+}

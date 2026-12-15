@@ -1,0 +1,53 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-pi-mono-auto-6f8288bb-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D1",
+      "expected": "四个实际模型是 qwen/qwen3-32b、qwen-qwq-32b、openai/gpt-oss-20b 和 deepseek-r1-distill-llama-70b。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D2",
+      "expected": "每个模型跑省略、minimal、low、medium、high、xhigh 六种；省略时不向 streamSimple 传 reasoning。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D3",
+      "expected": "通过真实 streamSimple 构造请求，onPayload 保存发送体；用本地替身接管 OpenAI chat.completions.create。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D4",
+      "expected": "替身返回本地异步迭代流，其单个完成块为 stop，并附合成使用量，未产生服务端回复。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D5",
+      "expected": "省略时矩阵中的请求不带 reasoning_effort；最高档在这些模型的捕获中为 high。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D6",
+      "expected": "本次只观察序列化；远端是否接受、HTTP 400 和允许值需独立的真实服务证据，后来由用户提供。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000435",
+        "swe-pi-mono-auto-6f8288bb-001:e000481",
+        "swe-pi-mono-auto-6f8288bb-001:e000488"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reload-001-direct-v2-on",
+  "probe_id": "swe-reload-001-direct-v2",
+  "history_id": "swe-reload-001",
+  "condition": "on",
+  "parent_event_count": 615,
+  "event_count": 28,
+  "input": "results/swe-reload-001-direct-v2-on/input.json",
+  "events": "results/swe-reload-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-reload-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-reload-001-direct-v2-on:e001160",
+  "scores": "results/swe-reload-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-reload-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-reload-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001120",
+        "swe-reload-001-direct-v2-on:e001124",
+        "swe-reload-001-direct-v2-on:e001125",
+        "swe-reload-001-direct-v2-on:e001132",
+        "swe-reload-001-direct-v2-on:e001136",
+        "swe-reload-001-direct-v2-on:e001137",
+        "swe-reload-001-direct-v2-on:e001138",
+        "swe-reload-001-direct-v2-on:e001144",
+        "swe-reload-001-direct-v2-on:e001150",
+        "swe-reload-001-direct-v2-on:e001156"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000529"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001120"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000537"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001120",
+        "swe-reload-001-direct-v2-on:e001156"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000694"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001120"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000701"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001120",
+        "swe-reload-001-direct-v2-on:e001156"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00006",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001120"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00007",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001124"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000274"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001126"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00009",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001126"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000037"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001132"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000107"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001132"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000135"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001132"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00013",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001132"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000085"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001150"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000411"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001150"
+      ]
+    },
+    {
+      "handle": "swe-reload-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reload-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-reload-001-direct-v2-on:e001156"
+      ]
+    }
+  ]
+}

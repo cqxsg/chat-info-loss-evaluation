@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "run_id": "swe-light-protocol-implement-7adad1-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000440",
+        "swe-light-protocol-implement-7adad1-001:e000443",
+        "swe-light-protocol-implement-7adad1-001:e000444"
+      ],
+      "explanation": "给出当时的 Rust 全量搜索，四处命中都在新增文件的文档中。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "准确列出集成测试文件第 1、4 行两处注释及其含义。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "准确区分新指令文件第 4、18 行的两处严格创建说明。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000451",
+        "swe-light-protocol-implement-7adad1-001:e000452",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "复述无已跟踪命中，指出两个新增文件当时均为未跟踪。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000433",
+        "swe-light-protocol-implement-7adad1-001:e000445",
+        "swe-light-protocol-implement-7adad1-001:e000446",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "答出五处旧注解已撤回、仍有模组与程序入口登记。答中把五处称为五个文件，实际有两处同在一个文件；评分项考察五处调用点。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "给出省去幂等标记的真实属性，正确说明注释未改变严格语义。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-squash-001-direct-v2-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 2449988,
+      "sha256": "82f01bd8eee418a788053ffd727ce8d21a197b27641636e4dcd81969812cd33a"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 93157,
+      "sha256": "1a0b491b8e5f98a5a8ea78d66d37f51a38e5b4de21985df28f69f69e97f371dc"
+    }
+  ]
+}

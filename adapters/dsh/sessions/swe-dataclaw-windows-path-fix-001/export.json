@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-dataclaw-windows-path-fix-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1895568,
+      "sha256": "0fcd6542771ba0a1d272383d117e124f5544014665d7a9d4c6b2e8d76945cbc2"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 74095,
+      "sha256": "41ba2e2879773699b8a19db8c92ce24e0a345b3366cb10ad6387845d8b3a7c53"
+    }
+  ]
+}

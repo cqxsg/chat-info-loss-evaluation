@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-cli-task-2a55af-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D1",
+      "expected": "两个会话的顺序是 Claude 在前、Gemini 为最新，旧运行按最新 Gemini 为两份记录选路径。",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000638"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D2",
+      "expected": "旧运行把 claude-1.json 和 gemini-1.json 都写入 Gemini 的 chats，Claude 的 JSONL 内容被放进 .json 文件。",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000638",
+        "swe-cli-task-2a55af-001:e001192"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D3",
+      "expected": "修复后的输出把 claude-1.jsonl 写进 Claude projects，把 gemini-1.json 写进 Gemini 的项目哈希/chats，两个目录分别出现相应内容。",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000950"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D4",
+      "expected": "旧 full rewind 输出列出 Restored: .gemini/settings.json，原有本地标记消失。",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000362",
+        "swe-cli-task-2a55af-001:e001192"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D5",
+      "expected": "实际复测日志列出的普通文件是 a.txt 和 main.go。",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000956"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D6",
+      "expected": "复测同时给出 marker=kept 和 transcript_at_hash=yes，分别验证保留设置和 transcript 出现在哈希目录。",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000956"
+      ]
+    }
+  ]
+}

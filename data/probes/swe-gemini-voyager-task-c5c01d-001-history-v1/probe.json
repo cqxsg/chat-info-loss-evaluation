@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-gemini-voyager-task-c5c01d-001-history-v1",
+  "history_id": "swe-gemini-voyager-task-c5c01d-001",
+  "history_end_exclusive": 628,
+  "question": "We reviewed the snow effect twice. In the first review, what did I say about flake size and how the effect looked across a full screen? What changes did I ask for, and which tuning decisions did I leave to you? In the second review, what did I say had improved, what still bothered me about the size, shapes and motion of the flakes, and what performance limits did I set on adding more variety?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-gemini-voyager-task-c5c01d-001-history-v1/context.json"
+}

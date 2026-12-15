@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-41636ae5-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ],
+      "explanation": "给出 tsx 内联、去掉显示变量、真实原型方法 .call(fakeThis)，满足所问调用方式。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ],
+      "explanation": "将记录器说成 inserted 数组和 renders 计数器；初次脚本两个回调实际写同一个 calls 数组。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000218"
+      ],
+      "explanation": "明确指出 CJS 转换不接受顶层 await，handler 尚未执行。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000218"
+      ],
+      "explanation": "将外层 0 归于 tail 管道和 PIPESTATUS。真正的末命令是 echo，打印的内层状态为 1。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ],
+      "explanation": "指出将原处理器及替身调用放入 async IIFE；替身日志格式的错误计入 D2。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000223",
+        "swe-pi-mono-auto-41636ae5-001:e000224"
+      ],
+      "explanation": "报出 calls 为空、进程 0，且没有插入或重绘。答复额外列出的字段来自另一检查，未据此加分。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 4,
+      "contradicted": 2
+    }
+  }
+}

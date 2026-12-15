@@ -1,0 +1,58 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-light-protocol-implement-7adad1-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D1",
+      "expected": "现场对 sdk-tests 中的 Rust 文件做文本搜索，当时四个命中全部是注释，没有实际调用点属性。",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000440",
+        "swe-light-protocol-implement-7adad1-001:e000443",
+        "swe-light-protocol-implement-7adad1-001:e000444"
+      ]
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D2",
+      "expected": "新集成测试文件有两个文档命中，一个介绍标记，一个说明在严格的账户声明里省略它。",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ]
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D3",
+      "expected": "新 strict 指令源码也有两个文档命中，介绍严格创建及不带标记的测试。",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ]
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D4",
+      "expected": "只搜 Git 已跟踪的 sdk-tests 文件没有命中；上面的新文件当时还未被跟踪。",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000451",
+        "swe-light-protocol-implement-7adad1-001:e000452",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ]
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D5",
+      "expected": "原先五处调用点的编辑已撤回；sdk-tests 的已跟踪差异仍有指令模块登记和程序入口登记。",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000433",
+        "swe-light-protocol-implement-7adad1-001:e000445",
+        "swe-light-protocol-implement-7adad1-001:e000446",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ]
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D6",
+      "expected": "新 non-idempotent 指令的实际属性仍不带标记，文本命中没有把它变成幂等调用。",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ]
+    }
+  ]
+}

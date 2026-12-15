@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-checkpoint-001-direct-v2-off",
+  "probe_id": "swe-checkpoint-001-direct-v2",
+  "history_id": "swe-checkpoint-001",
+  "condition": "off",
+  "parent_event_count": 476,
+  "event_count": 78,
+  "input": "results/swe-checkpoint-001-direct-v2-off/input.json",
+  "events": "results/swe-checkpoint-001-direct-v2-off/events.jsonl",
+  "answer": "results/swe-checkpoint-001-direct-v2-off/answer.md",
+  "answer_event_id": "swe-checkpoint-001-direct-v2-off:e001128",
+  "scores": "results/swe-checkpoint-001-direct-v2-off/scores.json",
+  "transcript": "results/swe-checkpoint-001-direct-v2-off/transcript.md",
+  "retrieval_references": []
+}

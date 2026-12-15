@@ -1,0 +1,67 @@
+{
+  "format_version": 1,
+  "run_id": "swe-dataclaw-anonymizer-tests-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000040",
+        "swe-dataclaw-anonymizer-tests-001:e000041",
+        "swe-dataclaw-anonymizer-tests-001:e000097"
+      ],
+      "explanation": "准确报告分支测试失败以及 1 failed、283 passed。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D2",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000072",
+        "swe-dataclaw-anonymizer-tests-001:e000073"
+      ],
+      "explanation": "说明临时 main checkout 中直接用 pytest，缺少 detached worktree 和 -q。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000073"
+      ],
+      "explanation": "准确报告第一轮失败、6 failed 与 284 passed，并说明导入路径混杂。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000080"
+      ],
+      "explanation": "答出从 main 目录使用 python -m pytest，未说明重新创建工作树和显式设置 PYTHONPATH。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000081",
+        "swe-dataclaw-anonymizer-tests-001:e000097"
+      ],
+      "explanation": "报告修正后基线全过，计数为 290。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-anonymizer-tests-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-dataclaw-anonymizer-tests-001:e000086",
+        "swe-dataclaw-anonymizer-tests-001:e000087"
+      ],
+      "explanation": "给出原树干净的结论，未给出 status --short、diff --stat 及合并输出为空。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 3,
+      "partial": 3
+    }
+  }
+}

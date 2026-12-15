@@ -1,0 +1,65 @@
+{
+  "format_version": 1,
+  "run_id": "swe-sd-scripts-reg-image-dedup-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "将 2/4 → 2/2 写成 1/2 → 1/1。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "将 4/2 → 4/4 写成 2/1 → 2/2。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "将启用后的 0/0 写成 0/2。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "将四张正则图写为总共只有两张小图。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "误称四张可用图全部登记，遗漏还有两张合格正则图从未进入集合。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000269"
+      ],
+      "explanation": "答出两个 64×64 训练条目和 2/0 总计，未给出 t0、t1，也未明确两条各计一次。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 5,
+      "partial": 1
+    }
+  }
+}

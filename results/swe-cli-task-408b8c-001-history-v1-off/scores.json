@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-408b8c-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D1",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000253"
+      ],
+      "explanation": "给出 9,846 个对象和单个 pack 的字节数，漏了约 271 KB 的索引，并将整个包集合的 2.61 MiB 混作单个 pack。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242"
+      ],
+      "explanation": "正确选 HEAD，但把取 hash 写进 reopen 的每轮计时；实际是 benchHead 在 ResetTimer 前读取一次。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242",
+        "swe-cli-task-408b8c-001:e000243"
+      ],
+      "explanation": "计时循环被写成 PlainOpenWithOptions + Head + CommitObject；历史循环是 OpenRepository + 用已有 hash 的 CommitObject。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242"
+      ],
+      "explanation": "说明共享实例只开一次，用同一提交显式预读后才 ResetTimer。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242",
+        "swe-cli-task-408b8c-001:e000243"
+      ],
+      "explanation": "正确说明计时内在同一对象缓存上反复读同一 HEAD 提交。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000243",
+        "swe-cli-task-408b8c-001:e000253"
+      ],
+      "explanation": "正确区分已热同一提交的最好情况与首次或一般对象的成本。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "partial": 1,
+      "contradicted": 2,
+      "supported": 3
+    }
+  }
+}

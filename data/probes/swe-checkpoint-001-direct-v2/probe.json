@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-checkpoint-001-direct-v2",
+  "history_id": "swe-checkpoint-001",
+  "history_end_exclusive": 476,
+  "question": "When we first prepared timestamps for the checkpoint restore tests, what about the release situation constrained us? Which ways of generating timestamps could we use, which did we rule out, and why? What precision did the tests actually store? What condition did the wait check, how often did it check, and how long could it wait? Which of those details did I specify, and which did you choose or verify during implementation?\n\nWhat changed about the release later? How did the tests change, and which restore behaviors and public contracts still had to hold?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-checkpoint-001-direct-v2/context.json"
+}

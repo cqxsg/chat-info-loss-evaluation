@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-reigh-preset-data-flow-001-history-v1-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 4222666,
+      "sha256": "b1cca67a13e222724a3a289e42443901c6d11a8bcb46e2266ec108db6304797b"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 167312,
+      "sha256": "534a82c82841688b0860d99bf5de66212ac642f9c98dd1dc6bcb44aef1efcd34"
+    }
+  ]
+}

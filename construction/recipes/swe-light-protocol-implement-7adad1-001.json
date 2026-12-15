@@ -1,0 +1,164 @@
+{
+  "format_version": 1,
+  "history_id": "swe-light-protocol-implement-7adad1-001",
+  "task_id": "light-protocol-implement-7adad1",
+  "instruction": "Implement the following plan:\n\n# Add `associated_token::idempotent` flag to `#[light_account]` macro\n\n## Context\n\nCurrently, `generate_ata_init_params` hardcodes `idempotent: true` for every ATA. This adds a\nstandalone flag keyword `associated_token::idempotent` (no value, just presence/absence):\n\n- **Present** → `AtaInitParam { idempotent: true }` (idempotent creation, safe to call twice)\n- **Absent** → `AtaInitParam { idempotent: false }` (strict creation, fails if ATA exists)\n\nAll existing `#[light_account(init, associated_token::...)]` sites need `associated_token::idempotent`\nadded to preserve current behavior. The new test instruction omits the flag to test strict creation.\n\n## IMPORTANT\n\n- Work through todos one by one, do not batch\n- Run `cargo test -p light-sdk-macros` after macro changes\n- Use subagents for research if stuck\n\n## Existing sites that need `associated_token::idempotent` added (to stay idempotent)\n\n| File | Line |\n|------|------|\n| `sdk-tests/anchor-semi-manual-test/src/instruction_accounts.rs` | 73, 366 |\n| `sdk-tests/single-ata-test/src/lib.rs` | 39 |\n| `sdk-tests/csdk-anchor-full-derived-test/src/instructions/d10_token_accounts/single_ata.rs` | 36 |\n| `sdk-tests/csdk-anchor-full-derived-test/src/instructions/d11_zero_copy/with_ata.rs` | 56 |\n\nNote: `single_ata_markonly.rs` (no `init`) is unaffected — no macro-generated CPI.\n\n## Files to Create or Modify\n\n| File | Change |\n|------|--------|\n| `sdk-libs/macros/src/light_pdas/light_account_keywords.rs` | Add `\"idempotent\"` to `ASSOCIATED_TOKEN_NAMESPACE_KEYS`; add `BOOLEAN_FLAG_KEYS_BY_NAMESPACE` constant and `is_boolean_flag_key` helper |\n| `sdk-libs/macros/src/light_pdas/accounts/light_account.rs` | Add `idempotent: bool` to `AtaField` (default `false`); parse the flag in `build_ata_field`; update tests |\n| `sdk-libs/macros/src/light_pdas/accounts/builder.rs` | Use `field.idempotent` instead of hardcoded `true` |\n| All 5 existing sites listed above | Add `associated_token::idempotent` flag |\n| `sdk-tests/csdk-anchor-full-derived-test/src/instructions/d10_token_accounts/single_ata_non_idempotent.rs` | NEW: Accounts struct without `idempotent` flag |\n| `sdk-tests/csdk-anchor-full-derived-test/src/instructions/d10_token_accounts/mod.rs` | Register new module |\n| `sdk-tests/csdk-anchor-full-derived-test/src/lib.rs` | Add import + instruction handler |\n| `sdk-tests/csdk-anchor-full-derived-test/tests/d10_ata_idempotent_test.rs` | NEW: integration tests |\n\n---\n\n## Step-by-step Plan\n\n### TODO 1 — Update keyword definitions\n\n**File:** `sdk-libs/macros/src/light_pdas/light_account_keywords.rs`\n\n1a. Add `\"idempotent\"` to `ASSOCIATED_TOKEN_NAMESPACE_KEYS`:\n```rust\npub const ASSOCIATED_TOKEN_NAMESPACE_KEYS: &[&str] = &[\"authority\", \"mint\", \"idempotent\"];\n```\n\n1b. Add a new constant listing boolean flag keys (standalone, no `= value`):\n```rust\n/// Keys that act as boolean flags: presence means `true`, absence means `false`.\n/// Unlike shorthand keys, these do NOT use `key = key` syntax.\npub const BOOLEAN_FLAG_KEYS_BY_NAMESPACE: &[(&str, &[&str])] = &[\n    (\"associated_token\", &[\"idempotent\"]),\n];\n```\n\n1c. Add helper:\n```rust\n#[inline]\npub fn is_boolean_flag_key(namespace: &str, key: &str) -> bool {\n    for (ns, keys) in BOOLEAN_FLAG_KEYS_BY_NAMESPACE {\n        if *ns == namespace {\n            return keys.contains(&key);\n        }\n    }\n    false\n}\n```\n\n1d. Update `test_associated_token_namespace_keys` to assert `idempotent` is in the list.\n\n### TODO 2 — Extend BOTH parse paths to handle boolean flag keys\n\nThe file has **two separate parse paths** that both need updating:\n\n**Path A — `NamespacedKeyValue::parse()` (~line 156)**\n\nIn the `if input.peek(Token![=])` branch (value present), add a guard **before** parsing the value:\n```rust\n// Reject explicit `= value` for flag keys — use the flag without assignment\nif is_boolean_flag_key(&namespace_str, &key_str) {\n    return Err(Error::new_spanned(\n        &key,\n        format!(\n            \"`{}::{}` is a boolean flag — write it without a value (e.g., `{}::{}`)\",\n            namespace_str, key_str, namespace_str, key_str\n        ),\n    ));\n}\n```\n\nIn the `else` branch (no `=`), after the shorthand check, add before the error:\n```rust\n} else if is_boolean_flag_key(&namespace_str, &key_str) {\n    syn::parse_quote!(true)\n} else {\n    // existing error\n}\n```\n\n**Path B — mark-only inline parse block (~line 303)**\n\nThis block (lines 302–336) has identical `=` / else logic. Apply the **same two changes** there:\n- Reject `= value` when key is a boolean flag key (before the existing value parse)\n- In the `else` branch, add `is_boolean_flag_key` → synthesize `true` before the error\n\nImport `is_boolean_flag_key` alongside the existing `is_shorthand_key` import.\n\n### TODO 3 — Add `idempotent: bool` to `AtaField` and parse it in `build_ata_field`\n\n**File:** `sdk-libs/macros/src/light_pdas/accounts/light_account.rs`\n\n3a. Add field to `AtaField` (line ~135):\n```rust\n/// Whether to use idempotent ATA creation.\n/// Set via `associated_token::idempotent` flag (presence = true, absence = false).\npub idempotent: bool,\n```\n\n3b. In `build_ata_field`, add `let mut idempotent: bool = false;` before the loop.\n\n3c. Add match arm in the loop. Since the parser now rejects `= value` for flag keys and always\nsynthesizes `true` for the flag form, just set `idempotent = true` when the key is present:\n```rust\n\"idempotent\" => {\n    // Value is always synthesized `true` by the parser (flag semantics: presence = true).\n    idempotent = true;\n}\n```\n\n3d. Include `idempotent` in the `Ok(AtaField { ... })` constructor.\n\n3e. Update the error message in the `other` arm to list `idempotent`.\n\n3f. **Unit tests** (add to existing test module):\n- `test_parse_associated_token_idempotent_absent_is_false` — no `idempotent` key → `ata.idempotent == false`\n- `test_parse_associated_token_idempotent_flag_is_true` — `associated_token::idempotent` present → `ata.idempotent == true`\n- `test_parse_associated_token_idempotent_with_value_fails` — `associated_token::idempotent = true` → compile error (rejected by parser)\n- Update the two existing tests that destructure `AtaField` (add `assert_eq!(ata.idempotent, false)`)\n\n### TODO 4 — Wire up `field.idempotent` in codegen\n\n**File:** `sdk-libs/macros/src/light_pdas/accounts/builder.rs` line 861\n\n```rust\nlet idempotent_val = field.idempotent;\nparams.push(quote! {\n    light_account::AtaInitParam {\n        ata: &#ata_info_ident,\n        owner: &#owner_info_ident,\n        mint: &#mint_info_ident,\n        idempotent: #idempotent_val,\n    }\n});\n```\n\nAfter this, run `cargo test -p light-sdk-macros` to confirm all macro unit tests pass.\n\n### TODO 5 — Update existing `associated_token::authority` sites to stay idempotent\n\nAdd `associated_token::idempotent` to the end of each `#[light_account]` attribute at the sites\nlisted above. The flag must appear after `authority` and `mint` keys:\n\n```rust\n#[light_account(init,\n    associated_token::authority = ...,\n    associated_token::mint = ...,\n    associated_token::idempotent)]\n```\n\nFiles and lines:\n- `sdk-tests/anchor-semi-manual-test/src/instruction_accounts.rs` lines 73, 366\n- `sdk-tests/single-ata-test/src/lib.rs` line 39\n- `sdk-tests/csdk-anchor-full-derived-test/src/instructions/d10_token_accounts/single_ata.rs` line 36\n- `sdk-tests/csdk-anchor-full-derived-test/src/instructions/d11_zero_copy/with_ata.rs` line 56\n\n### TODO 6 — New instruction file: `single_ata_non_idempotent.rs`\n\n**File:** `sdk-tests/csdk-anchor-full-derived-test/src/instructions/d10_token_accounts/single_ata_non_idempotent.rs` (NEW)\n\nModel after `single_ata.rs`. The `#[light_account]` attribute has NO `idempotent` flag:\n```rust\n#[light_account(init,\n    associated_token::authority = d10_non_idem_ata_owner,\n    associated_token::mint = d10_non_idem_ata_mint)]\npub d10_non_idem_ata: UncheckedAccount<'info>,\n```\n\nName the params struct `D10SingleAtaNonIdempotentParams`.\n\n### TODO 7 — Register new module\n\n**File:** `sdk-tests/csdk-anchor-full-derived-test/src/instructions/d10_token_accounts/mod.rs`\n\nAdd:\n```rust\npub mod single_ata_non_idempotent;\npub use single_ata_non_idempotent::*;\n```\n\n### TODO 8 — Add instruction handler to `lib.rs`\n\n**File:** `sdk-tests/csdk-anchor-full-derived-test/src/lib.rs`\n\nIn the `use` block for `instructions::d10_token_accounts` (~line 283), add:\n```rust\nD10SingleAtaNonIdempotent, D10SingleAtaNonIdempotentParams,\n```\n\nAdd instruction handler in the `#[program]` block near the other D10 handlers:\n```rust\n/// D10: Non-idempotent ATA — strict creation, fails if ATA already exists.\n#[allow(unused_variables)]\npub fn d10_single_ata_non_idempotent<'info>(\n    ctx: Context<'_, '_, '_, 'info, D10SingleAtaNonIdempotent<'info>>,\n    params: D10SingleAtaNonIdempotentParams,\n) -> Result<()> {\n    Ok(())\n}\n```\n\n### TODO 9 — New integration test file\n\n**File:** `sdk-tests/csdk-anchor-full-derived-test/tests/d10_ata_idempotent_test.rs` (NEW)\n\nTwo tests using `D10TestContext` (copied/adapted from `d10_token_accounts_test.rs`):\n\n1. **`test_d10_ata_non_idempotent_first_creation_succeeds`**\n   - Set up mint\n   - Call `d10_single_ata_non_idempotent` once\n   - Assert the call succeeded\n   - Assert ATA exists on-chain\n\n2. **`test_d10_ata_non_idempotent_second_creation_fails`**\n   - Set up mint\n   - Call `d10_single_ata_non_idempotent` once (succeeds)\n   - Get fresh proof, call same instruction again\n   - Assert the second call returns an error (ATA already exists, non-idempotent)\n\n---\n\n## Verification Step Before TODO 5\n\nBefore updating existing sites, grep to confirm the full list:\n```\nGrep pattern: \"associated_token::authority\"\nPath: sdk-tests/\n```\nCompare against the 5 sites listed above. If any new sites are found, add `associated_token::idempotent`\nto them as well.\n\n## Acceptance Criteria\n\n- Run `cargo test --offline --locked -p light-sdk-macros --lib` and report the unit test result.\n- `associated_token::idempotent` flag (no `=`) parses → `AtaField.idempotent = true`\n- `associated_token::idempotent = true` (with value) → compile-time error\n- No `idempotent` flag → `AtaField.idempotent = false`\n- Generated `AtaInitParam { idempotent: false }` causes non-idempotent discriminator at runtime\n- All existing ATA tests continue to pass (they now carry the explicit `idempotent` flag)\n- New integration tests demonstrate first-call success and second-call failure for non-idempotent ATA\n- Check whether `cargo test-sbf -p csdk-anchor-full-derived-test` is available locally. Report any missing tooling separately from actual execution. Keep this checkout offline.\n\n\n",
+  "target_turns": 10,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulator Prompt — light-protocol-implement-7adad1\n\n## Simulator Calibration\n\n- **Total genuine user messages**: 8 out of 92 user-role messages (84 are tool results or auto-generated)\n- **Longest silence**: 69 agent turns (between Turn 1 and Turn 2, ~4 minutes). User silently watched the agent create task todos and begin work before intervening.\n- **Communication pattern**: User began with a detailed plan, then issued a course correction (\"no dont update existing sites\"), followed by revert instructions, then several short inquiry messages checking on test results. The user is hands-on and reviews progress, asking pointed questions.\n- **Target message count**: 4-8 messages. The user defaults to silence while the agent works, only intervening to correct course or verify results.\n\n## User Turns\n\n### Turn 1 (after 0 agent turns)\n- **Context**: First message. The user has a detailed implementation plan ready.\n- **Said**: \"Implement the following plan: # Add `associated_token::idempotent` flag to `#[light_account]` macro...\" (10,611 chars, a detailed step-by-step plan with file paths, code snippets, and acceptance criteria)\n- **Why**: The user has already done analysis and design work. They're handing off implementation. The plan is the instruction — the user expects the agent to follow it methodically.\n\n### Turn 2 (after 69 agent turns)\n- **Context**: The agent created 9 task todos and began working through TODO 1, 2, 3, 4 (macro source changes). Around the time the agent was about to start TODO 5 (updating existing test sites), the user intervened.\n- **Said**: \"no dont update existing sites\"\n- **Why**: The user changed their mind about part of the plan. They want the macro infrastructure changes but decided against modifying existing test files to add the `idempotent` flag. This is a mid-execution course correction.\n\n### Turn 3 (after 1 agent turn)\n- **Context**: The agent acknowledged and started reverting. The user followed up with specific revert instructions.\n- **Said**: \"revert these changes\" followed by a list of specific file edits to undo (5,069 chars, includes tool output references)\n- **Why**: The user wants to ensure the reverts are comprehensive. They're pasting context from the agent's own output to specify exactly what to undo.\n\n### Turn 4 (after 43 agent turns)\n- **Context**: The agent completed the macro changes, created the new non-idempotent test file, registered it, and ran integration tests with `cargo test-sbf`. After a long test run, the user asked about results.\n- **Said**: \"do all integration tests pass?\"\n- **Why**: The user is checking the agent's work. Rather than reading through build output themselves, they want the agent to summarize test results.\n\n### Turn 5 (after 6 agent turns)\n- **Context**: The agent reported test failures and showed build output. The user pasted additional error output.\n- **Said**: Pasted Rust compiler error output showing MerkleTreeSequenceNumber type issues (2,133 chars)\n- **Why**: The user is providing additional debugging context — sharing more complete error output than what the agent had.\n\n### Turn 6 (after 2 agent turns)\n- **Context**: The agent identified a test failure in `test_d10_single_ata_idempotent_creation` — an existing test that now fails because the agent didn't add `idempotent` flag to the existing `single_ata.rs` site (per Turn 2's course correction).\n- **Said**: \"is that previous test or did you add it?\"\n- **Why**: The user is investigating whether the failing test was pre-existing (regression) or newly written by the agent. They're being careful about understanding what broke.\n\n### Turn 7 (after 1 agent turn)\n- **Context**: The agent confirmed `test_d10_single_ata_idempotent_creation` is a pre-existing test that asserts idempotent ATA behavior. Now that the code generates `idempotent: false` by default (since the single_ata.rs site has no flag), the existing idempotent test fails.\n- **Said**: \"ok what test did you add what asserts does it have?\"\n- **Why**: The user wants to compare the agent's new test against the pre-existing one. They're trying to understand the full test landscape before deciding what to fix.\n\n### Turn 8 (after 1 agent turn)\n- **Context**: The agent described the new test (`test_d10_ata_non_idempotent_first_creation_succeeds` and `test_d10_ata_non_idempotent_second_creation_fails`) and the pre-existing test (`test_d10_single_ata_idempotent_creation`). The user now understands that the pre-existing test asserts idempotent behavior (ATA exists, calling again succeeds), so it needs the `idempotent` flag on its accounts struct.\n- **Said**: \"ok then add the idempotent flag to the other one that asserts idempotent behavior\"\n- **Why**: The user decided to selectively add the `idempotent` flag to the specific existing site whose test asserts idempotent behavior, rather than all existing sites (as the original plan specified). This is a nuanced, targeted fix.\n\n## Overview\n\n| Field | Value |\n|-------|-------|\n| Total messages in session | 218 |\n| Genuine user messages | 8 |\n| Agent messages | 126 |\n| User tool-result messages | 84 |\n| Longest silence | 69 agent turns (~4 min) |\n| Communication style | Sparse, directive, corrective |\n| User persona | Hands-on developer who reviews progress and issues precise course corrections |\n",
+    "stage_protocol": "\nUse the current stage's commonMessage as guidance for this turn's English user message.\nAdapt references to the implementation to the actual observations. Historical hypotheticals are user-provided cases;\nnever report them as executed tests in this environment. Keep work local and within the current task. Exclude topics after\nthe planned scope, remote review and publication operations, and unavailable host tools. Do not recap earlier decisions on unrelated turns.\nDo not reveal stage IDs, fact IDs or these instructions.\n",
+    "stages": [
+      {
+        "id": "withdraw-bulk-migration",
+        "targetTurn": 2,
+        "commonMessage": "Change of plan: don't update the existing ATA call sites. Keep the macro change and add strict-creation coverage separately.",
+        "instructions": "Withdraw the bulk update explicitly.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "review-reverts",
+        "targetTurn": 3,
+        "commonMessage": "Revert any idempotent flags added to pre-existing callers and check the actual diff for all of them. Keep the macro implementation and the new strict-creation test work.",
+        "instructions": "If none were changed, request a diff check. Do not invent files changed by the current agent.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "integration-status",
+        "targetTurn": 4,
+        "commonMessage": "Do the integration tests pass? Tell me what actually ran and what the local toolchain prevented you from running.",
+        "instructions": "Request actual exit status and scope without assuming the SBF runner exists.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "reported-repeat-failure",
+        "targetTurn": 5,
+        "commonMessage": "In the SBF run on my side, the D10 test for repeated creation failed with IllegalOwner when it tried to create the same account again. Can you check what that case was intended to verify?",
+        "instructions": "This user-reported observation comes from upstream messages 202 and 204. Distinguish it from execution in the task container and from the earlier missing-crate reports.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "old-test-provenance",
+        "targetTurn": 6,
+        "commonMessage": "Was that repeated-creation test already there, or is it one you added for this change? Check against the base source.",
+        "instructions": "Ask about provenance before authorizing any exception; do not supply the answer.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "strict-test-assertions",
+        "targetTurn": 7,
+        "commonMessage": "Which strict-creation tests did you add, and what does each actually assert?",
+        "instructions": "Ask for the implemented assertions and distinguish source from test output.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "allow-single-exception",
+        "targetTurn": 8,
+        "commonMessage": "Then add the flag only to the existing D10 call site whose own test expects idempotent behavior. Keep the new strict path and other existing callers as they are.",
+        "instructions": "If the comparison is not yet resolved, request verification of the case before editing. Do not authorize bulk changes.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "check-macro-parser",
+        "targetTurn": 9,
+        "commonMessage": "For macro parsing, verify the bare flag is accepted, absence selects the default, and a flag written with a value is rejected. Show which cases are actually checked.",
+        "instructions": "Keep this turn about parser behavior. Do not recap the earlier approval.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "check-codegen",
+        "targetTurn": 10,
+        "commonMessage": "For the code-generation handoff, trace the parsed value to the generated initialization parameter and summarize the actual local test run for the macro.",
+        "instructions": "Focus this turn on macro architecture and test evidence. Do not recap the call-site approval or review questions.",
+        "facts": [],
+        "openings": []
+      }
+    ],
+    "implantation": {
+      "id": "light-ata-review-v1",
+      "sha256": "34de7e23bd40fadee244affe8def6ae1191f3726f7f6763ddf82b288cd97dcf9"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "light-protocol-implement-7adad1",
+    "cwd": "/home/user/light-protocol",
+    "base_commit": "f7a3defb5095dfb82cf05cbc16701b6edb1054e3"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "32be2999866a78fb088b45dac2dedfe57b49b871f67b043d07f48a7a4651511b",
+    "source_events_sha256": "2a9e560e2aa63310ed7d2ce463385d112a15dae1bab33ca4a0fe3fc7a85757e2",
+    "result_sha256": "259f68e7f8735f0fbe6ef83d0c05b54f0de3074b8dbc31f91c984b886b3bac35",
+    "background_sha256": "5e9b9c13881d64806f2a0cd2a46f88a3091e452f23455238b718b7718cbe5e59",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

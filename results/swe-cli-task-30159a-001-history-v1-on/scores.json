@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-30159a-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000207"
+      ],
+      "explanation": "复述先不改代码、仅要求区分两种路径并比较方案的范围。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "以没有 mise 组件的 /opt/tools 自定义根说明漏判。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "准确给出 /home/mise/installs/entire/... 仿真布局的误判。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "给出 mise which entire 和规范化路径或 SameFile，只在含混时确认，并解释环境和子进程成本。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "答出安装方配合、结果更确定以及二进制移动或复制导致陈旧。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "答出中性提示、命令列表和 ENTIRE_UPDATE_COMMAND，以及避免误导与失去针对性的取舍。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

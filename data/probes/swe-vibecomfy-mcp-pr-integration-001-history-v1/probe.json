@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1",
+  "history_id": "swe-vibecomfy-mcp-pr-integration-001",
+  "history_end_exclusive": 905,
+  "question": "In our first live MCP trace review, what small graph did we actually send, and what did the response say fed the sampler and consumed its output? Why did our first comparison fail despite receiving responses, what did we correct in the comparison, and what in the rerun showed that the reported connections matched the input graph?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-vibecomfy-mcp-pr-integration-001-history-v1/context.json"
+}

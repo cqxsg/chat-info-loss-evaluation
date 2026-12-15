@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-checkpoint-001-direct-v2",
+  "condition": "custom-history-reader",
+  "input": { "kind": "history" },
+  "metadata": { "method": "deterministic interface example; not a model evaluation" },
+  "executor": {
+    "command": ["node", "history-reader.mjs"],
+    "timeout_ms": 30000,
+    "parameters": { "search_text": "timestamp" }
+  },
+  "checks": [
+    {
+      "id": "input-readable",
+      "stage": "before_run",
+      "command": ["node", "check-input.mjs"],
+      "on_failure": "stop",
+      "timeout_ms": 10000
+    }
+  ]
+}

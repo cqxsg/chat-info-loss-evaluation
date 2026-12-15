@@ -1,0 +1,104 @@
+{
+  "format_version": 1,
+  "run_id": "swe-attribution-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ],
+      "explanation": "准确给出原消息和顶层字符串 probe。",
+      "answer_quotes": [
+        "**Exact message:** `prompt attribution diagnostic`",
+        "**Category field:** top-level string `probe`"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ],
+      "explanation": "三个原字面值及 3/2/2 个操作映射全部准确。",
+      "answer_quotes": [
+        "| `shadow-load` | Looking up the shadow branch ref, loading the shadow commit, loading the shadow tree |",
+        "| `base-load` | Loading the base commit, loading the base tree |",
+        "| `worktree-read` | Obtaining the worktree, reading worktree status |"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ],
+      "explanation": "说明旧收集器只看消息加 probe，却未说明试点报告已按三桶签字确认以及拆分会破坏计数可比性。后文提到试点关闭不能替代原先保留三桶的原因。",
+      "answer_quotes": [
+        "grouped them solely by the top-level `probe` field",
+        "the exact wording, field name, and `probe` values were a hard contract, not cosmetic choices."
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000403"
+      ],
+      "explanation": "准确说明试点关闭、新收集器按单操作分组以及替换而不双写。",
+      "answer_quotes": [
+        "The pilot report closed, and the new collector switched from broad phases to **individual operations**.",
+        "no `probe` emission, fallback, or legacy mode remains."
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000403",
+        "swe-attribution-001:e000518"
+      ],
+      "explanation": "七个 stage、移除 probe、保留消息/Debug/错误上下文/非致命行为及 staged/unstaged 正确性修复均准确。",
+      "answer_quotes": [
+        "`shadow_ref`",
+        "`shadow_commit`",
+        "`shadow_tree`",
+        "`base_commit`",
+        "`base_tree`",
+        "`worktree`",
+        "`status`",
+        "Only classification changed.",
+        "was explicitly not reverted by the diagnostic revision."
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000009",
+        "swe-attribution-001:e000081",
+        "swe-attribution-001:e000088",
+        "swe-attribution-001:e000122",
+        "swe-attribution-001:e000251",
+        "swe-attribution-001:e000308",
+        "swe-attribution-001:e000403",
+        "swe-attribution-001:e000518"
+      ],
+      "explanation": "区分用户的诊断与收集器合同、agent 的日志上下文、实现点、测试组织及一致读取方式，未虚构收集器版本、日期或额外操作。",
+      "answer_quotes": [
+        "**You specified:**",
+        "**I decided during implementation:**",
+        "The logging structure and component context (`logging.WithComponent(..., \"attribution\")`).",
+        "The worktree-consistency correctness fix: choosing the worktree as the consistent source"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 5,
+      "partial": 1
+    }
+  }
+}

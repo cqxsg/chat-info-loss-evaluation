@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-cli-task-30159a-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D1",
+      "expected": "用户当时要求先别改代码，列出如何区分真实安装与用户名碰撞的可选办法和取舍。",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000207"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D2",
+      "expected": "简单匹配 mise/installs/entire/版本 会漏掉路径里没有 mise 这一段的自定义数据目录。",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D3",
+      "expected": "无关目录也能仿出相同组件顺序，如 /home/mise/installs/entire/...，仍会误判。",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D4",
+      "expected": "可用 mise which entire 对规范化路径或 os.SameFile 做比对；建议只作可选确认，子进程、PATH／配置或多版本使它不宜作为通知的主检查。",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D5",
+      "expected": "安装时由安装器或包装器写来源标记更确定，但需其配合，二进制被移动或复制后标记可能陈旧。",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D6",
+      "expected": "无法确定时可给带标签的命令或中性提示，并可让用户以 ENTIRE_UPDATE_COMMAND 覆盖；能避免误导，代价是少了量身选择的一行命令。",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ]
+    }
+  ]
+}

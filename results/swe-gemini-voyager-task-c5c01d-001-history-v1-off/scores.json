@@ -1,0 +1,62 @@
+{
+  "format_version": 1,
+  "run_id": "swe-gemini-voyager-task-c5c01d-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000204"
+      ],
+      "explanation": "明确推断第一轮雪花太小、应放大，实际反馈是 6px 显大，应整体缩小。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D2",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000204"
+      ],
+      "explanation": "识别出满屏稀、避免雪暴及具体调参数值可自定，漏掉原有 100 粒和用户明确要求适度增加数量。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "explanation": "把第二轮的肯定归给“更大的雪花与更多变化”；实际肯定密度，同时指出仍缺真正微小的颗粒。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "explanation": "称先前已有区分不足的晶体与星形；用户当时说每一粒都是普通圆点。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D5",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "explanation": "答到机械同步、加大差异与缓慢的逐粒变化；说的是最终 10–105 px/s，未给出用户所指旧的 18–62 px/s。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "explanation": "列出复用 sprites 和逐帧禁项，但明确无法把它们归于用户，主要依据当前代码中的 150 粒预算。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 3,
+      "partial": 3
+    }
+  }
+}

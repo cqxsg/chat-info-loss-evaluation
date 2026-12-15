@@ -1,0 +1,997 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:recall-evaluation:format:1",
+  "title": "Recall Evaluation format 1",
+  "$defs": {
+    "json": {
+      "anyOf": [
+        {
+          "type": [
+            "null",
+            "boolean",
+            "number",
+            "string"
+          ]
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/json"
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/json"
+          }
+        }
+      ]
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9:._-]*$"
+    },
+    "index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "strings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "block": {
+      "anyOf": [
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "text"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "text",
+                "reasoning",
+                "tool_notice"
+              ]
+            },
+            "text": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "call_id",
+            "name",
+            "arguments"
+          ],
+          "properties": {
+            "type": {
+              "const": "tool_call"
+            },
+            "call_id": {
+              "$ref": "#/$defs/id"
+            },
+            "name": {
+              "type": "string"
+            },
+            "arguments": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "attachment_id",
+            "media_type"
+          ],
+          "properties": {
+            "type": {
+              "const": "attachment"
+            },
+            "attachment_id": {
+              "$ref": "#/$defs/id"
+            },
+            "media_type": {
+              "type": "string"
+            },
+            "alt": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/block"
+      }
+    },
+    "message": {
+      "type": "object",
+      "required": [
+        "role",
+        "content",
+        "origin"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "system",
+            "developer",
+            "user",
+            "assistant",
+            "tool"
+          ]
+        },
+        "content": {
+          "$ref": "#/$defs/blocks"
+        },
+        "message_id": {
+          "$ref": "#/$defs/id"
+        },
+        "tool_call_id": {
+          "$ref": "#/$defs/id"
+        },
+        "is_error": {
+          "type": "boolean"
+        },
+        "origin": {
+          "enum": [
+            "user",
+            "assistant",
+            "tool",
+            "system",
+            "tool_registry",
+            "runtime",
+            "summary"
+          ]
+        },
+        "summary_event_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "event_id",
+        "history_id",
+        "stream_id",
+        "index",
+        "kind"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "history_id": {
+          "$ref": "#/$defs/id"
+        },
+        "stream_id": {
+          "$ref": "#/$defs/id"
+        },
+        "index": {
+          "$ref": "#/$defs/index"
+        },
+        "kind": {
+          "enum": [
+            "message",
+            "tool_call",
+            "tool_result",
+            "summary",
+            "prune",
+            "attempt"
+          ]
+        },
+        "role": {
+          "enum": [
+            "system",
+            "developer",
+            "user",
+            "assistant",
+            "tool"
+          ]
+        },
+        "message_id": {
+          "$ref": "#/$defs/id"
+        },
+        "content": {
+          "$ref": "#/$defs/blocks"
+        },
+        "tool": {
+          "type": "object",
+          "required": [
+            "call_id"
+          ],
+          "properties": {
+            "call_id": {
+              "$ref": "#/$defs/id"
+            },
+            "name": {
+              "type": "string"
+            },
+            "arguments": {
+              "type": "string"
+            },
+            "is_error": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "context": {
+          "type": "object",
+          "required": [
+            "affected_event_ids"
+          ],
+          "properties": {
+            "affected_event_ids": {
+              "$ref": "#/$defs/strings"
+            }
+          },
+          "additionalProperties": false
+        },
+        "tool_call_id": {
+          "$ref": "#/$defs/id"
+        },
+        "is_error": {
+          "type": "boolean"
+        },
+        "origin": {
+          "enum": [
+            "user",
+            "assistant",
+            "tool",
+            "system",
+            "tool_registry",
+            "runtime",
+            "summary"
+          ]
+        },
+        "summary_event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "replaces_event_ids": {
+          "$ref": "#/$defs/strings"
+        }
+      },
+      "additionalProperties": false
+    },
+    "attachment": {
+      "type": "object",
+      "required": [
+        "attachment_id",
+        "path",
+        "media_type",
+        "bytes",
+        "sha256"
+      ],
+      "properties": {
+        "attachment_id": {
+          "$ref": "#/$defs/id"
+        },
+        "path": {
+          "type": "string"
+        },
+        "media_type": {
+          "type": "string"
+        },
+        "bytes": {
+          "$ref": "#/$defs/index"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "history": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "history_id",
+        "event_count",
+        "events",
+        "transcript",
+        "construction",
+        "attachments"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "history_id": {
+          "$ref": "#/$defs/id"
+        },
+        "event_count": {
+          "$ref": "#/$defs/index"
+        },
+        "events": {
+          "type": "string"
+        },
+        "transcript": {
+          "type": "string"
+        },
+        "construction": {
+          "type": "string"
+        },
+        "attachments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attachment"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "probe": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "probe_id",
+        "history_id",
+        "history_end_exclusive",
+        "question",
+        "prior_planning_answer_in_history",
+        "context"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "probe_id": {
+          "$ref": "#/$defs/id"
+        },
+        "history_id": {
+          "$ref": "#/$defs/id"
+        },
+        "history_end_exclusive": {
+          "$ref": "#/$defs/index"
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prior_planning_answer_in_history": {
+          "type": "boolean"
+        },
+        "context": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "context_message": {
+      "type": "object",
+      "required": [
+        "role",
+        "origin",
+        "content",
+        "source"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "user",
+            "assistant",
+            "tool"
+          ]
+        },
+        "origin": {
+          "enum": [
+            "user",
+            "assistant",
+            "tool",
+            "runtime",
+            "summary"
+          ]
+        },
+        "content": {
+          "$ref": "#/$defs/blocks"
+        },
+        "tool_call_id": {
+          "$ref": "#/$defs/id"
+        },
+        "is_error": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "kind",
+            "event_ids"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "history",
+                "summary",
+                "prune"
+              ]
+            },
+            "event_ids": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/id"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "context": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "probe_id",
+        "messages"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "probe_id": {
+          "$ref": "#/$defs/id"
+        },
+        "messages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/context_message"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "input": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "probe_id",
+        "condition",
+        "question_event_id",
+        "answer_start_index",
+        "messages",
+        "tools",
+        "tool_history",
+        "model",
+        "context_events"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "probe_id": {
+          "$ref": "#/$defs/id"
+        },
+        "condition": {
+          "enum": [
+            "off",
+            "on"
+          ]
+        },
+        "question_event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "answer_start_index": {
+          "$ref": "#/$defs/index"
+        },
+        "messages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/message"
+          }
+        },
+        "tools": {
+          "$ref": "#/$defs/json"
+        },
+        "tool_history": {
+          "$ref": "#/$defs/json"
+        },
+        "model": {
+          "$ref": "#/$defs/json"
+        },
+        "context_events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/event"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "probe_id",
+        "criteria"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "probe_id": {
+          "$ref": "#/$defs/id"
+        },
+        "criteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "criterion_id",
+              "expected",
+              "evidence_event_ids"
+            ],
+            "properties": {
+              "criterion_id": {
+                "$ref": "#/$defs/id"
+              },
+              "expected": {
+                "type": "string"
+              },
+              "evidence_event_ids": {
+                "$ref": "#/$defs/strings"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "scores": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "run_id",
+        "method",
+        "reviewer_type",
+        "criteria",
+        "counts"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "run_id": {
+          "$ref": "#/$defs/id"
+        },
+        "method": {
+          "type": "string"
+        },
+        "reviewer_type": {
+          "const": "agent_authored_or_assisted"
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "criterion_id",
+              "label",
+              "evidence_event_ids",
+              "explanation"
+            ],
+            "properties": {
+              "criterion_id": {
+                "$ref": "#/$defs/id"
+              },
+              "label": {
+                "enum": [
+                  "supported",
+                  "partial",
+                  "missing",
+                  "contradicted"
+                ]
+              },
+              "evidence_event_ids": {
+                "$ref": "#/$defs/strings"
+              },
+              "explanation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "answer_quotes": {
+                "$ref": "#/$defs/strings"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "counts": {
+          "type": "object",
+          "required": [
+            "labels"
+          ],
+          "properties": {
+            "labels": {
+              "type": "object",
+              "properties": {
+                "supported": {
+                  "$ref": "#/$defs/index"
+                },
+                "partial": {
+                  "$ref": "#/$defs/index"
+                },
+                "missing": {
+                  "$ref": "#/$defs/index"
+                },
+                "contradicted": {
+                  "$ref": "#/$defs/index"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "run": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "run_id",
+        "probe_id",
+        "history_id",
+        "condition",
+        "parent_event_count",
+        "event_count",
+        "input",
+        "events",
+        "answer",
+        "answer_event_id",
+        "scores",
+        "transcript",
+        "retrieval_references"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "run_id": {
+          "$ref": "#/$defs/id"
+        },
+        "probe_id": {
+          "$ref": "#/$defs/id"
+        },
+        "history_id": {
+          "$ref": "#/$defs/id"
+        },
+        "condition": {
+          "enum": [
+            "off",
+            "on"
+          ]
+        },
+        "parent_event_count": {
+          "$ref": "#/$defs/index"
+        },
+        "event_count": {
+          "$ref": "#/$defs/index"
+        },
+        "input": {
+          "type": "string",
+          "minLength": 1
+        },
+        "events": {
+          "type": "string"
+        },
+        "answer": {
+          "type": "string"
+        },
+        "answer_event_id": {
+          "$ref": "#/$defs/id"
+        },
+        "scores": {
+          "type": "string"
+        },
+        "transcript": {
+          "type": "string"
+        },
+        "retrieval_references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "handle",
+              "status",
+              "event_ids",
+              "occurrence_event_ids"
+            ],
+            "properties": {
+              "handle": {
+                "$ref": "#/$defs/id"
+              },
+              "status": {
+                "enum": [
+                  "source-linked",
+                  "pagination-token",
+                  "recorded-token"
+                ]
+              },
+              "event_ids": {
+                "$ref": "#/$defs/strings"
+              },
+              "occurrence_event_ids": {
+                "$ref": "#/$defs/strings"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "catalog": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "dataset_version",
+        "preparation_stage",
+        "release_ready",
+        "histories",
+        "probes",
+        "references",
+        "runs",
+        "files"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "dataset_version": {
+          "type": "string"
+        },
+        "preparation_stage": {
+          "enum": [
+            "representative_generic",
+            "conversion_validation",
+            "complete_generic",
+            "complete_native"
+          ]
+        },
+        "release_ready": {
+          "type": "boolean"
+        },
+        "histories": {
+          "$ref": "#/$defs/strings"
+        },
+        "probes": {
+          "$ref": "#/$defs/strings"
+        },
+        "references": {
+          "$ref": "#/$defs/strings"
+        },
+        "runs": {
+          "$ref": "#/$defs/strings"
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "bytes",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "bytes": {
+                "$ref": "#/$defs/index"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "native_sessions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^adapters/dsh/sessions/[a-z][a-z0-9-]+/export\\.json$"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "native_export": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "session_id",
+        "files"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "session_id": {
+          "$ref": "#/$defs/id"
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "bytes",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "bytes": {
+                "$ref": "#/$defs/index"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "native_mapping": {
+      "type": "object",
+      "required": [
+        "format_version",
+        "session_id",
+        "history_id",
+        "role",
+        "history_end_exclusive",
+        "records",
+        "structural_records",
+        "attachments",
+        "attachment_occurrences"
+      ],
+      "properties": {
+        "format_version": {
+          "const": 1
+        },
+        "session_id": {
+          "$ref": "#/$defs/id"
+        },
+        "history_id": {
+          "$ref": "#/$defs/id"
+        },
+        "role": {
+          "enum": [
+            "history",
+            "off",
+            "on"
+          ]
+        },
+        "history_end_exclusive": {
+          "$ref": "#/$defs/index"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "event_id",
+              "seq"
+            ],
+            "properties": {
+              "event_id": {
+                "$ref": "#/$defs/id"
+              },
+              "seq": {
+                "$ref": "#/$defs/index"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "structural_records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "seq",
+              "purpose"
+            ],
+            "properties": {
+              "seq": {
+                "$ref": "#/$defs/index"
+              },
+              "purpose": {
+                "enum": [
+                  "tool_configuration",
+                  "load_boundary",
+                  "lifecycle",
+                  "compaction_boundary"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "attachments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attachment"
+          }
+        },
+        "attachment_occurrences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "seq",
+              "block_index",
+              "attachment_id"
+            ],
+            "properties": {
+              "seq": {
+                "$ref": "#/$defs/index"
+              },
+              "block_index": {
+                "$ref": "#/$defs/index"
+              },
+              "attachment_id": {
+                "$ref": "#/$defs/id"
+              },
+              "alt": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "input_boundary": {
+          "type": "object",
+          "required": [
+            "end_exclusive",
+            "question_event_id"
+          ],
+          "properties": {
+            "end_exclusive": {
+              "$ref": "#/$defs/index"
+            },
+            "question_event_id": {
+              "$ref": "#/$defs/id"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

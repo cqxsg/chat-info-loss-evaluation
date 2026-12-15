@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-reigh-taskspane-lightbox-bug-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 4962888,
+      "sha256": "8d57603f85b4ef973ce05b9cea7a1b59fb20136e158d1e1bba7e27bee02d1720"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 202695,
+      "sha256": "3bce35f51e6e73e370c5aad9f9f4f080c1e95c5ebedefe8653d44270f7beb396"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-amytis-task-e3714e-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D1",
+      "expected": "用户报告 autoPaths 打开时，series 路径下的中文文章页失败，同一类中文文章在 /posts 下能打开。",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000489"
+      ]
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D2",
+      "expected": "用户贴出的失败是 output: export 需要 generateStaticParams 提供的页面参数缺失。",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000489"
+      ]
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D3",
+      "expected": "单测原期望在关闭 autoPaths 时 posts/[slug] 的静态参数包含 slug 为 series-post 的条目。",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000892"
+      ]
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D4",
+      "expected": "实际只得到占位 slug \"_\"；用户要求检查路由过滤和测试间是否变动了 siteConfig.series.autoPaths 后没有恢复。",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000892"
+      ]
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D5",
+      "expected": "另一个报告来自 markdown-features 集成测试，getPostBySlug(\"multilingual-test\") 返回 null，依赖该文章的检查随之失败。",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e001018"
+      ]
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D6",
+      "expected": "用户要求按 markdown loader 预期的路径和文件名核对夹具，并在本地单独运行该集成测试文件。",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e001018"
+      ]
+    }
+  ]
+}

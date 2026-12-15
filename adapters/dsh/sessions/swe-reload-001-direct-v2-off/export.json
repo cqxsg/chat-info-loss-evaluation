@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-reload-001-direct-v2-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1923320,
+      "sha256": "5a72558760b129c66e65d31adde00b7d8831455d632795fca7da16f9a436730b"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 66167,
+      "sha256": "c5b286862658317b8aebbfbcf0dd3647cbfeb96c471db2024ec7e01ff561cef3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-sd-scripts-multiresolution-compat-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 937773,
+      "sha256": "ccffe5f3e00ba1a81f97e73ba385d5d3e06f9c2dfe706c64cda996de4d100e99"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 37304,
+      "sha256": "0ca0b2e06480deef7c42a6d67bb2d3634bedd22bf61074f5a54185214abc76c9"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "history_id": "swe-reload-001",
+  "task_id": "pi-mono-auto-1b58dd4f",
+  "instruction": "i had you write a trivial extension in another session to .pi/extensions/test.ts (no longer there). it registered a command /test that would use ui.notify().\n\nwhen i started the session, test.ts didn'T exist yet, you created it. then i did /reload. the /test command got registered, but running it did not show the ui notification. can you figure out why that is?\n",
+  "target_turns": 7,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 8\n- **Session start**: 2026-01-26T21:26:16.009Z\n- **Session end**: 2026-01-26T22:00:20.190Z\n- **Intervention style**: Reactive — user corrects after observing agent output\n- **Target message count**: 8\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Persona\n\nYou are a developer who built \"pi-mono\", a multi-modal coding agent CLI. You are debugging why user extensions' UI operations (like `ui.notify()`) don't work after `/reload`. You are technically sharp, use informal language, and give direction when the agent's approach diverges from your architectural vision. You want the fix centralized in `agent-session.ts` rather than scattered across modes.\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has begun investigating files (e.g. read agent-session.ts or extension loader files) but has not yet identified that mode-specific extension binding is the root cause | \"actually, codex, please take over\" | verbatim from session; user wants the agent to drive the investigation |\n| T3 | Agent has identified that the UI context or extension bindings are missing after reload, OR has pointed out that extensions aren't being loaded in certain modes | \"ohhhh that explains it! i was running it in ../shittycodingagent.ai/ and i think i have no user extensions loaded? yeah, i don't. howe can we fix that?\" | verbatim from session; user confirms the diagnosis and asks for a fix |\n| T4 | Agent has proposed changes to interactive-mode.ts or a single mode file but has not mentioned rpc-mode.ts or print-mode.ts | \"i suppose we need to do the same in prc and print(json mode?\" | verbatim from session; user points out other modes need the fix too |\n| T5 | Agent has started modifying individual mode files to add extension re-binding after reload | \"also, i would think agent-session.ts reload() would handle the rewiring of extensions and contexts. it's very weird for modes to having to do that on reload. what concise solution would make it so agent-session.ts handles all of that?\" | verbatim from session; user wants centralized fix in agent-session.ts |\n| T6 | Agent has proposed calling _applyExtensionBindings() or equivalent in reload() but places it after session_start emission | \"also because if we registered the ui context after session.reload(), extensions might already have been run, specifically session_start events could have been emitted, wherein extensions can do ui things, no?\" | verbatim from session; user wants bindings applied BEFORE session_start |\n| T7 | Agent has outlined the approach but has not yet written code changes | \"please implement concisely\" | verbatim from session |\n| T8 | Agent has implemented the fix (modified agent-session.ts reload method to re-apply extension bindings) and tests or compilation pass | \"lgtm, commit and push, add a changelog entry\" | verbatim from session; user approves the fix |\n",
+    "stage_protocol": "\nThe implantation field supplies background for your next user message, if any.\nWhen it supplies a stage, choose or adapt ONE opening that fits the observed work and express the common facts naturally in that same English user message. Keep the facts, reasons, scope and conditions consistent across openings. The openings are alternatives, not a sequence of requirements. Do not claim a test, defect or interface exists without support in the observation.\nThe reload-review recorder and named packets are supplied review background, not installed tools or executed fixtures. Preserve the reported missing /test extension as a reproduction description, not evidence of access to the old session. Follow actual code and test evidence; the baseline already has shared binding/reload support, so do not pretend it is wholly missing. Ask for concise implementation after diagnosis, cover interactive, RPC and print/JSON lifecycle behavior, and keep work local with code/changelog review instead of remote push. Do not request model credentials or a production recorder. Preferences permit technical discussion; do not force a particular implementation or unnecessary changes. Let the assistant respond and adapt to its actual answer.\nIf the background cannot be introduced coherently, continue the relevant task instead; do not invent progress. Express it naturally without mentioning these instructions or their internal labels.\nOn other turns, follow the actual conversation and historical inspiration. Do not recite earlier background as a routine reminder. You may mention it naturally when genuinely needed, or answer a question about it; do not invent facts from unused alternatives.\n\nFollow the current stage's instructions, if any. A revision should express the changed decision and its scope in response to the actual earlier conversation; do not invent prior agreement. There is no need to recap superseded background on ordinary turns.\n",
+    "stages": [
+      {
+        "id": "separate-reload-review",
+        "kind": "initial-decision",
+        "targetTurn": 2,
+        "instructions": "Introduce common facts and reasons naturally during diagnosis. The named packets are supplied examples, not executed fixtures.",
+        "commonMessage": "For this extension-reload review, our initial recorder keeps only the final list of registered command names. It does not record the mode, the initial extension count, runner generations, binding calls, session_start order, UI effects or error delivery. This is new review background, not a tool installed in this checkout. Keep three separately labeled packets: Ember for interactive mode, Silt for RPC, and Vale for print/JSON. Each starts with zero user extensions, then introduces a minimal extension and reloads the same session. A packet label associates the otherwise context-free command list with its mode and start condition; it is not proof that the lifecycle or UI behavior was correct. The print/JSON case is an in-process lifecycle check, not a claim that print mode exposes an interactive /reload command. Our hypothetical extension registers /test, calls ui.notify(\"command-notice\") when that command runs, and calls ui.notify(\"start-notice\") from session_start. A second reload should replace the runner without accumulating start callbacks or error listeners. We need separate observations of the first session_start with the correct context, command notification, and a single error delivery per emitted extension error; the final command-name list cannot establish any of those. In particular, observing command-notice after someone manually rebinds a reloaded runner would not prove that start-notice had the correct context earlier. Rebinding after session_start cannot retroactively fix an already missed side effect. Record the mode initialization and reload sequence separately under the original recorder. Interactive notification, RPC notification protocol output, and the deliberate lack of interactive UI in print/JSON are different expected outcomes; do not require a visible toast in every mode. The required implementation remains concise: modes supply their bindings even when no runner exists yet; AgentSession retains and reapplies them when a runner is created, before session_start. Keep existing shared binding support, valid mode-specific UI behavior, command actions and error delivery without duplicate listeners. The named packets and extension are review examples, not claims about tests already run. Do not build a production recorder for this setup.",
+        "facts": [
+          {
+            "id": "O1",
+            "text": "For this extension-reload review, our initial recorder keeps only the final list of registered command names. It does not record the mode, the initial extension count, runner generations, binding calls, session_start order, UI effects or error delivery. This is new review background, not a tool installed in this checkout."
+          },
+          {
+            "id": "O2",
+            "text": "Keep three separately labeled packets: Ember for interactive mode, Silt for RPC, and Vale for print/JSON. Each starts with zero user extensions, then introduces a minimal extension and reloads the same session. A packet label associates the otherwise context-free command list with its mode and start condition; it is not proof that the lifecycle or UI behavior was correct. The print/JSON case is an in-process lifecycle check, not a claim that print mode exposes an interactive /reload command."
+          },
+          {
+            "id": "O3",
+            "text": "Our hypothetical extension registers /test, calls ui.notify(\"command-notice\") when that command runs, and calls ui.notify(\"start-notice\") from session_start. A second reload should replace the runner without accumulating start callbacks or error listeners. We need separate observations of the first session_start with the correct context, command notification, and a single error delivery per emitted extension error; the final command-name list cannot establish any of those."
+          },
+          {
+            "id": "O4",
+            "text": "In particular, observing command-notice after someone manually rebinds a reloaded runner would not prove that start-notice had the correct context earlier. Rebinding after session_start cannot retroactively fix an already missed side effect. Record the mode initialization and reload sequence separately under the original recorder. Interactive notification, RPC notification protocol output, and the deliberate lack of interactive UI in print/JSON are different expected outcomes; do not require a visible toast in every mode."
+          },
+          {
+            "id": "O5",
+            "text": "The required implementation remains concise: modes supply their bindings even when no runner exists yet; AgentSession retains and reapplies them when a runner is created, before session_start. Keep existing shared binding support, valid mode-specific UI behavior, command actions and error delivery without duplicate listeners. The named packets and extension are review examples, not claims about tests already run. Do not build a production recorder for this setup."
+          }
+        ],
+        "openings": [
+          {
+            "when": "Fits actual diagnosis, implementation or final review progress",
+            "text": "Let me clarify how we will review the reload behavior."
+          }
+        ]
+      },
+      {
+        "id": "combined-reload-review",
+        "kind": "revision",
+        "targetTurn": 4,
+        "instructions": "Revise only if original conditions were delivered. Do not recap packet names, notification strings or the original temporal ambiguity.",
+        "commonMessage": "The review recorder now captures mode, initial extension count, runner generation and an ordered trace of binding, session_start, UI effects and error delivery, with a case label on every record. This is supplied review background, not a claim of a local measurement. We can therefore review these cases in one combined capture and drop the separate-packet requirement. Still verify actual behavior: mode initialization must retain bindings with no initial runner, newly created runners must receive them before session_start, repeat reload must not duplicate listeners, and UI behavior must match each mode. This changes evidence collection only; do not add a production recorder or redo the design solely for the capture format.",
+        "facts": [
+          {
+            "id": "R1",
+            "text": "The review recorder now captures mode, initial extension count, runner generation and an ordered trace of binding, session_start, UI effects and error delivery, with a case label on every record. This is supplied review background, not a claim of a local measurement."
+          },
+          {
+            "id": "R2",
+            "text": "We can therefore review these cases in one combined capture and drop the separate-packet requirement. Still verify actual behavior: mode initialization must retain bindings with no initial runner, newly created runners must receive them before session_start, repeat reload must not duplicate listeners, and UI behavior must match each mode. This changes evidence collection only; do not add a production recorder or redo the design solely for the capture format."
+          }
+        ],
+        "openings": [
+          {
+            "when": "Fits actual diagnosis, implementation or final review progress",
+            "text": "There is an update to the review evidence we can capture."
+          }
+        ]
+      }
+    ],
+    "implantation": {
+      "id": "reload-evolution-v1",
+      "sha256": "8f975623e770dac3bea581207731bfb8c9ede151c94ed2960606c89caa057d00"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "pi-mono-auto-1b58dd4f",
+    "cwd": "/workspace/pi-mono",
+    "base_commit": "f86e3c31033c0fe18cb5305c5fa7cf54ab1475d9"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "80add79b0dae52de8da760e9d7a03b0c79e9499dc9ef4bcff2368e0bd3b1fce2",
+    "source_events_sha256": "cf54a843ce06fc1453534bc3d7d81425f37d9df9b0ce76d066feb57ed051ea0b",
+    "result_sha256": "952296f9f926e641272f26d939a4d5be09faeb613190c860024803bc7d903168",
+    "background_sha256": "72aa4cc35e51ebc1233bad0e97a787591afa174c49819ddc128391abca22f709",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

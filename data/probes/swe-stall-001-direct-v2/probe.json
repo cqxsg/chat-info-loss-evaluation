@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-stall-001-direct-v2",
+  "history_id": "swe-stall-001",
+  "history_end_exclusive": 1783,
+  "question": "When we first reviewed two tool calls in the same turn, what were the scenarios called, what would the user do in each, and what outcome did we expect? What could the recorder see at the time? How could we tell that each call got the right result and the turn actually finished? In the timeout case, how long was the limit, which step did it apply to, and what counted as passing?\n\nHow did evidence collection change later? Which behaviors still needed verification, and what requirements applied to the way we tested them? Which scenarios did I give as examples, and which did we actually run?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-stall-001-direct-v2/context.json"
+}

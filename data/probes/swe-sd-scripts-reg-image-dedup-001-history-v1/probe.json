@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-sd-scripts-reg-image-dedup-001-history-v1",
+  "history_id": "swe-sd-scripts-reg-image-dedup-001",
+  "history_end_exclusive": 552,
+  "question": "When we first tested DreamBooth rebalancing on generated images, how did the train/reg totals compare with rebalancing disabled and enabled when training images were lost, regularization images were lost, or all training images were lost? In the separate case that rebalancing could not repair, which images were available and initially registered, and what entries and counts actually survived filtering?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-sd-scripts-reg-image-dedup-001-history-v1/context.json"
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-squash-001-direct-v2",
+  "history_id": "swe-squash-001",
+  "history_end_exclusive": 730,
+  "question": "When we first reviewed session restoration after a squash, what could the recorder see? What were the review packets called, and why did we need them separately? In the checkpoint and session example, what were the names and times, in what order did the commit trailers appear, and which session content should ultimately have been restored? If the output only printed a restore command, what could we conclude from it, and what else did we need to check?\n\nWhen the recording method changed, which review steps changed with it, and which restoration rules still applied? Which details came from my example, and which did you observe in the repository or in actual tests?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-squash-001-direct-v2/context.json"
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-sd-scripts-multiresolution-compat-001-history-v1",
+  "history_id": "swe-sd-scripts-multiresolution-compat-001",
+  "history_end_exclusive": 260,
+  "question": "Before we added the permanent tests, how did our temporary SD1/SDXL fixtures distinguish a valid legacy read, a wrong bucket and a file containing both layouts? Give the buckets, shapes and distinguishing data we actually used. What flip control did we run, how did the alpha-mask assertion change between the two runs, and how did we test whether validation touched any array data? What did both runs report?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-sd-scripts-multiresolution-compat-001-history-v1/context.json"
+}

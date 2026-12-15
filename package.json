@@ -1,0 +1,8 @@
+{
+  "name": "recall-evaluation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.14.0" },
+  "scripts": { "test": "node --test test/*.test.mjs", "check": "node tools/check.mjs", "scores": "node tools/scores.mjs", "run": "node tools/run.mjs", "prepare-input": "node tools/prepare-input.mjs" }
+}

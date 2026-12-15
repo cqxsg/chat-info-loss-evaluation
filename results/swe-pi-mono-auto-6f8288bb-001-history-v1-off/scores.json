@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-6f8288bb-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ],
+      "explanation": "认成后来只涉及 Qwen3 与 GPT-OSS 的三例检查，漏掉 qwq 和 DeepSeek 两个对照。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ],
+      "explanation": "断言首次矩阵没有 xhigh；实际每个模型都跑六档。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253"
+      ],
+      "explanation": "给出真实 streamSimple 和本地 create 替身，漏掉保存出站体的 onPayload。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253"
+      ],
+      "explanation": "明确给出本地异步迭代器、唯一 stop 块和合成用量。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ],
+      "explanation": "写对省略与 xhigh 的一般映射，却明确断言首次运行没做最高档，把本题要求的对照归到另一次。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000435",
+        "swe-pi-mono-auto-6f8288bb-001:e000481",
+        "swe-pi-mono-auto-6f8288bb-001:e000488"
+      ],
+      "explanation": "区分本地序列化和后续真实服务证据，说明假响应不能证明 Groq 的接受范围。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 3,
+      "partial": 1,
+      "supported": 2
+    }
+  }
+}

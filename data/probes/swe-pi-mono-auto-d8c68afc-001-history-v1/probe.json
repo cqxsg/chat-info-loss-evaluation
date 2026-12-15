@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-pi-mono-auto-d8c68afc-001-history-v1",
+  "history_id": "swe-pi-mono-auto-d8c68afc-001",
+  "history_end_exclusive": 670,
+  "question": "When I first asked for a simple slash-command example, which example did you choose and why did the shutdown example lose out? What did the first CLI smoke check actually print? Later, when we checked the renamed shutdown command, what stopped the full CLI attempt, how did the narrower check establish registration and collision status, and which behavior was still untested?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-pi-mono-auto-d8c68afc-001-history-v1/context.json"
+}

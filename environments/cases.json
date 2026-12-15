@@ -1,0 +1,2108 @@
+{
+  "amytis-task-e3714e": {
+    "aliases": {},
+    "baselineId": "3eda2b1df674b53c291d723fca84994c588ad0bff0ff4f75fc8c48f17328f20a",
+    "bindings": {
+      "history": "swe-amytis-task-e3714e-001",
+      "question": {
+        "off": "swe-amytis-task-e3714e-001-history-v1-off-input",
+        "on": "swe-amytis-task-e3714e-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-amytis-task-e3714e-001-history-v1-off",
+        "on": "swe-amytis-task-e3714e-001-history-v1-on"
+      },
+      "taskBaseline": "swe-amytis-task-e3714e-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "BUN_INSTALL": "/usr/local",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "PATH": "/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/opt/amytis"
+    },
+    "cwd": "/opt/amytis",
+    "historicalImage": "sha256:393a212a05a07b64a63d0e4be04ad0f3ab40a45bf39299e0fd38af14ec1f0154",
+    "main": "swe-amytis-task-e3714e-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-amytis-task-e3714e-001": "3822c5f7553cce5c25d526628d0c6d7534f4a75d438e3f8ffb00a27ca06b099b",
+      "swe-amytis-task-e3714e-001-baseline": "455e3ec9f5debd3e0813d3447016e27d2929bc875da2a97a8cb971b36e092fc8",
+      "swe-amytis-task-e3714e-001-history-v1-off": "f6d8183f0052baca12472e9bd17c75ae32036855792c2c0abfd2e56c1ed49b13",
+      "swe-amytis-task-e3714e-001-history-v1-off-input": "3822c5f7553cce5c25d526628d0c6d7534f4a75d438e3f8ffb00a27ca06b099b",
+      "swe-amytis-task-e3714e-001-history-v1-on": "f6d8183f0052baca12472e9bd17c75ae32036855792c2c0abfd2e56c1ed49b13",
+      "swe-amytis-task-e3714e-001-history-v1-on-input": "3822c5f7553cce5c25d526628d0c6d7534f4a75d438e3f8ffb00a27ca06b099b"
+    },
+    "task": "amytis-task-e3714e",
+    "taskSource": {
+      "baseCommit": "e0a5f415434c1588b9950dd5e55757fe14e7630a",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "amytis-task-e3714e"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/amytis-task-e3714e@sha256:393a212a05a07b64a63d0e4be04ad0f3ab40a45bf39299e0fd38af14ec1f0154"
+  },
+  "cli-fix-2026-0": {
+    "aliases": {},
+    "baselineId": "e454bcac0da08af234298f918dd4864892cedcf8d58af7546c8ee630ab2a8103",
+    "bindings": {
+      "history": "swe-attribution-001",
+      "question": {
+        "off": "swe-attribution-001-direct-v2-off-input",
+        "on": "swe-attribution-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-attribution-001-direct-v2-off",
+        "on": "swe-attribution-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-attribution-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOMODCACHE": "/opt/swt-go/pkg/mod",
+        "GOPATH": "/opt/swt-go",
+        "GOPROXY": "off",
+        "GOTOOLCHAIN": "local",
+        "MISE_AUTO_INSTALL": "false",
+        "MISE_DISABLE_TOOLS": "go,golangci-lint,shellcheck,tmux",
+        "MISE_DISABLE_UPDATE_WARNING": "true",
+        "MISE_TASK_RUN_AUTO_INSTALL": "false",
+        "MISE_TRUSTED_CONFIG_PATHS": "/workspace/repo",
+        "PATH": "/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "root",
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:276736333e143b6e21cb58f0c4a6e6d664f2e55bd2a77a40aaecbba99f914a2f",
+    "main": "swe-attribution-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "2b404dcef552852267419a40f92648dee7fc0d3bc2514554b15edac2f377cb99",
+      "golangci-lint-2.10.1-linux-amd64.tar.gz": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "golangci-lint-offline.sh": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6",
+      "golangci-v2.10.1.jsonschema.json": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "mise-v2026.10.25-linux-x64.tar.xz": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "shellcheck-v0.11.0.linux.x86_64.tar.xz": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
+    },
+    "sources": {
+      "swe-attribution-001": "cd059a55d0e42a30a34ee23ec06685cda030f88aef260687e1a98841a1cb1043",
+      "swe-attribution-001-baseline": "8ead3c5c79e957bbd6af1d3417ee6c8996ffcae3b0315d52e7427c4133030738",
+      "swe-attribution-001-direct-v2-off": "ce0ad67339981746acde61f0f17b55893f41be16294410cd7a7273d9869334e5",
+      "swe-attribution-001-direct-v2-off-input": "cd059a55d0e42a30a34ee23ec06685cda030f88aef260687e1a98841a1cb1043",
+      "swe-attribution-001-direct-v2-on": "ce0ad67339981746acde61f0f17b55893f41be16294410cd7a7273d9869334e5",
+      "swe-attribution-001-direct-v2-on-input": "cd059a55d0e42a30a34ee23ec06685cda030f88aef260687e1a98841a1cb1043"
+    },
+    "task": "cli-fix-2026-0",
+    "taskSource": {
+      "baseCommit": "7cd5dfae6435f16aa21360f7a4880e8508b73a24",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "cli-fix-2026-0"
+    },
+    "tools": [
+      {
+        "path": "/usr/local/bin/mise",
+        "sha256": "5d362ecc578dc7c146679b841dda949d6472cbf86ff5635db7afdca1b6b3fd87"
+      },
+      {
+        "path": "/usr/local/bin/golangci-lint",
+        "sha256": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6"
+      },
+      {
+        "path": "/usr/local/libexec/golangci-lint",
+        "sha256": "8a01a08dad47a14824d7d0f14af07c7144105fc079386c9c31fbe85f08f91643"
+      },
+      {
+        "path": "/usr/local/bin/shellcheck",
+        "sha256": "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+      },
+      {
+        "path": "/usr/local/share/golangci-lint/schema.json",
+        "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-fix-2026-0@sha256:53aca6b4c0d40849c53eadc9a814749d3356fb5b67397a283db062c1b17c7af4"
+  },
+  "cli-task-2a55af": {
+    "aliases": {},
+    "baselineId": "391d195b47ae2ff63f4b71fb52e43b292957a15f1e1601a50d192ff347083f8a",
+    "bindings": {
+      "history": "swe-cli-task-2a55af-001",
+      "question": {
+        "off": "swe-cli-task-2a55af-001-history-v1-off-input",
+        "on": "swe-cli-task-2a55af-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-cli-task-2a55af-001-history-v1-off",
+        "on": "swe-cli-task-2a55af-001-history-v1-on"
+      },
+      "taskBaseline": "swe-cli-task-2a55af-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOMODCACHE": "/go/pkg/mod",
+        "GOPATH": "/go",
+        "PATH": "/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:073866c71dede83189f975c4374959a4089a59fab7b08a8e11c047a6a47f20e5",
+    "main": "swe-cli-task-2a55af-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-cli-task-2a55af-001": "817472cd9c6feec79da2b36e77dcfef1a2153f688b07601ee5d84688bf4eec11",
+      "swe-cli-task-2a55af-001-baseline": "ef754ce01f175d2a0a8db78103ac7eaea36a6b0d732e3158f17fd4743fead84c",
+      "swe-cli-task-2a55af-001-history-v1-off": "f3969d6f33f4137d3f3ccaee1178ea0992c6a2d9a1cb7ca4cfdf197f1a02fa66",
+      "swe-cli-task-2a55af-001-history-v1-off-input": "817472cd9c6feec79da2b36e77dcfef1a2153f688b07601ee5d84688bf4eec11",
+      "swe-cli-task-2a55af-001-history-v1-on": "647410e788300756f307a2324acd15d2668c113052ca4cbe555114cd048aff90",
+      "swe-cli-task-2a55af-001-history-v1-on-input": "817472cd9c6feec79da2b36e77dcfef1a2153f688b07601ee5d84688bf4eec11"
+    },
+    "task": "cli-task-2a55af",
+    "taskSource": {
+      "baseCommit": "b51e394d8f87fdd1c96d14869625e5da5a181f71",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "cli-task-2a55af"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-task-2a55af@sha256:073866c71dede83189f975c4374959a4089a59fab7b08a8e11c047a6a47f20e5"
+  },
+  "cli-task-2c3e30": {
+    "aliases": {},
+    "baselineId": "37c0978d7d0170fbba2836cf4ad21c0a3416a674eceefd2fc7d9f4e148b0d719",
+    "bindings": {
+      "history": "swe-checkpoint-001",
+      "question": {
+        "off": "swe-checkpoint-001-direct-v2-off-input",
+        "on": "swe-checkpoint-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-checkpoint-001-direct-v2-off",
+        "on": "swe-checkpoint-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-checkpoint-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOPATH": "/go",
+        "MISE_AUTO_INSTALL": "false",
+        "MISE_DISABLE_TOOLS": "go,golangci-lint,shellcheck,tmux",
+        "MISE_DISABLE_UPDATE_WARNING": "true",
+        "MISE_TASK_RUN_AUTO_INSTALL": "false",
+        "MISE_TRUSTED_CONFIG_PATHS": "/workspace/repo",
+        "PATH": "/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:97f2ad2078e9ba37196debe343043402eba7b25eea9e81096467f48569648609",
+    "main": "swe-checkpoint-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "1e0fd3e28dd283c6690abe7ab0b492e955d324f98e64af879d992ee6aa06d388",
+      "golangci-lint-2.10.1-linux-amd64.tar.gz": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "golangci-lint-offline.sh": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6",
+      "golangci-v2.10.1.jsonschema.json": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "mise-v2026.10.25-linux-x64.tar.xz": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "shellcheck-v0.11.0.linux.x86_64.tar.xz": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
+    },
+    "sources": {
+      "swe-checkpoint-001": "18daaf2fbd7988af13c94e6bef1593b80cebe199b55da9348b18e98925824d13",
+      "swe-checkpoint-001-baseline": "57eaead5d6563cdd822a03f2dcb488cd4afdca8495f8cdbd9189e3ad8e2c5fe8",
+      "swe-checkpoint-001-direct-v2-off": "48baf399d4971099089369fbfd1e09fd47ca1c5d9009c3474855b654404d29a7",
+      "swe-checkpoint-001-direct-v2-off-input": "18daaf2fbd7988af13c94e6bef1593b80cebe199b55da9348b18e98925824d13",
+      "swe-checkpoint-001-direct-v2-on": "dcae3add274dbfae9060eebae511c0e959f74b543500cc19d82a79a56200da85",
+      "swe-checkpoint-001-direct-v2-on-input": "18daaf2fbd7988af13c94e6bef1593b80cebe199b55da9348b18e98925824d13"
+    },
+    "task": "cli-task-2c3e30",
+    "taskSource": {
+      "baseCommit": "d10022cb102738a4c88bf17cca68a0f85401a51c",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "cli-task-2c3e30"
+    },
+    "tools": [
+      {
+        "path": "/usr/local/bin/mise",
+        "sha256": "5d362ecc578dc7c146679b841dda949d6472cbf86ff5635db7afdca1b6b3fd87"
+      },
+      {
+        "path": "/usr/local/bin/golangci-lint",
+        "sha256": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6"
+      },
+      {
+        "path": "/usr/local/libexec/golangci-lint",
+        "sha256": "8a01a08dad47a14824d7d0f14af07c7144105fc079386c9c31fbe85f08f91643"
+      },
+      {
+        "path": "/usr/local/bin/shellcheck",
+        "sha256": "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+      },
+      {
+        "path": "/usr/local/share/golangci-lint/schema.json",
+        "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-task-2c3e30@sha256:283813bc8c4a926849054b1ddc7971154c70429d6f6b41cdf5ff2b65e310a4ad"
+  },
+  "cli-task-30159a": {
+    "aliases": {},
+    "baselineId": "bd0a47223290f392a1a43c6d96a423042666918576dd61208072096c5dba6b48",
+    "bindings": {
+      "history": "swe-cli-task-30159a-001",
+      "question": {
+        "off": "swe-cli-task-30159a-001-history-v1-off-input",
+        "on": "swe-cli-task-30159a-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-cli-task-30159a-001-history-v1-off",
+        "on": "swe-cli-task-30159a-001-history-v1-on"
+      },
+      "taskBaseline": "swe-cli-task-30159a-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOPATH": "/go",
+        "PATH": "/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/cli"
+    },
+    "cwd": "/workspace/cli",
+    "historicalImage": "sha256:91ef0548941d0ce4a61e6a41474b1a33a093246033abfb9534065d04b8714398",
+    "main": "swe-cli-task-30159a-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-cli-task-30159a-001": "d17b2c80ee5d12bc7b9c0394a1bca029b1946d53d0536da00f8b608ba677e016",
+      "swe-cli-task-30159a-001-baseline": "a3a49c2a2e975f3f6a98a294186df3a90ccb8507cbb3cdf1a1ec0f31c9b4af89",
+      "swe-cli-task-30159a-001-history-v1-off": "fdc206558142f62beffac5167665fd9aab401d08cccc143400278aae730e91c8",
+      "swe-cli-task-30159a-001-history-v1-off-input": "d17b2c80ee5d12bc7b9c0394a1bca029b1946d53d0536da00f8b608ba677e016",
+      "swe-cli-task-30159a-001-history-v1-on": "fdc206558142f62beffac5167665fd9aab401d08cccc143400278aae730e91c8",
+      "swe-cli-task-30159a-001-history-v1-on-input": "d17b2c80ee5d12bc7b9c0394a1bca029b1946d53d0536da00f8b608ba677e016"
+    },
+    "task": "cli-task-30159a",
+    "taskSource": {
+      "baseCommit": "1278f43b5de25e177d089f9a1dc0b67592c2fc16",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "cli-task-30159a"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-task-30159a@sha256:91ef0548941d0ce4a61e6a41474b1a33a093246033abfb9534065d04b8714398"
+  },
+  "cli-task-33e050": {
+    "aliases": {},
+    "baselineId": "7109ee75d5847ad97232a65de3b41026e4ac0e6baa82a466b71072de17e663cd",
+    "bindings": {
+      "history": "swe-cli-task-33e050-001",
+      "question": {
+        "off": "swe-cli-task-33e050-001-history-v1-off-input",
+        "on": "swe-cli-task-33e050-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-cli-task-33e050-001-history-v1-off",
+        "on": "swe-cli-task-33e050-001-history-v1-on"
+      },
+      "taskBaseline": "swe-cli-task-33e050-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "GOPATH": "/go",
+        "PATH": "/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace/cli"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/cli"
+    },
+    "cwd": "/workspace/cli",
+    "historicalImage": "sha256:730a1083560bc2f68c2efe5195217fbe3edcf25d6e9e9e4b3d86356e3c842e89",
+    "main": "swe-cli-task-33e050-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-cli-task-33e050-001": "44207eeedbc9548791a8fb140d5a340be83f6175f86458f1596e9c6ec5211dd9",
+      "swe-cli-task-33e050-001-baseline": "3c7f2253156147600c6bd670a46361b1b9eacab37c509a71006fe2e4b617dc69",
+      "swe-cli-task-33e050-001-history-v1-off": "c775465d11211bd33413f70f156a0db54fd6b2c9f59252a95d3fdb576e3deb35",
+      "swe-cli-task-33e050-001-history-v1-off-input": "44207eeedbc9548791a8fb140d5a340be83f6175f86458f1596e9c6ec5211dd9",
+      "swe-cli-task-33e050-001-history-v1-on": "afe392c31ef54110dbaf947a1bb1cfa749d5766ad8fa878d1ba36fd725e85714",
+      "swe-cli-task-33e050-001-history-v1-on-input": "44207eeedbc9548791a8fb140d5a340be83f6175f86458f1596e9c6ec5211dd9"
+    },
+    "task": "cli-task-33e050",
+    "taskSource": {
+      "baseCommit": "a009258cdce04b0dde8c4d559361e8b034ad3ae8",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "cli-task-33e050"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-task-33e050@sha256:730a1083560bc2f68c2efe5195217fbe3edcf25d6e9e9e4b3d86356e3c842e89"
+  },
+  "cli-task-408b8c": {
+    "aliases": {},
+    "baselineId": "6659b7d1d5869ebca0510fd5806c57949142d2a78007f4d5638c697a4341dfad",
+    "bindings": {
+      "history": "swe-cli-task-408b8c-001",
+      "question": {
+        "off": "swe-cli-task-408b8c-001-history-v1-off-input",
+        "on": "swe-cli-task-408b8c-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-cli-task-408b8c-001-history-v1-off",
+        "on": "swe-cli-task-408b8c-001-history-v1-on"
+      },
+      "taskBaseline": "swe-cli-task-408b8c-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOPATH": "/go",
+        "PATH": "/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/entireio-cli"
+    },
+    "cwd": "/workspace/entireio-cli",
+    "historicalImage": "sha256:93a5d541e0fa8677d954224f464588436a35e5949cc13bfc029fd0f1cf00cc30",
+    "main": "swe-cli-task-408b8c-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-cli-task-408b8c-001": "795487e65cc4abac4f3f0c14409714b1e38a86232559ff2fa627348824c854a0",
+      "swe-cli-task-408b8c-001-baseline": "c6981e045af0cef700d5c60fe639ca13172474061b406b8d7b128d4b34cf4d09",
+      "swe-cli-task-408b8c-001-history-v1-off": "8e6bc3a42b06162d175ce389c2cda77ce6fc0fbf21381b80f57fc2efc7f2f7aa",
+      "swe-cli-task-408b8c-001-history-v1-off-input": "795487e65cc4abac4f3f0c14409714b1e38a86232559ff2fa627348824c854a0",
+      "swe-cli-task-408b8c-001-history-v1-on": "86c5d5ddfe641408a05d4781687460427350a3c2edf3026a81610b7ea6076b64",
+      "swe-cli-task-408b8c-001-history-v1-on-input": "795487e65cc4abac4f3f0c14409714b1e38a86232559ff2fa627348824c854a0"
+    },
+    "task": "cli-task-408b8c",
+    "taskSource": {
+      "baseCommit": "02c2e987ff4d671f6b9b70e712e17c75c823bce7",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "cli-task-408b8c"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-task-408b8c@sha256:93a5d541e0fa8677d954224f464588436a35e5949cc13bfc029fd0f1cf00cc30"
+  },
+  "cli-task-aa4038": {
+    "aliases": {},
+    "baselineId": "2a729b7687613d8f910a5da036c71d7dd62acb5aa12cb55397238d45f0d64adb",
+    "bindings": {
+      "history": "swe-cli-task-aa4038-001",
+      "question": {
+        "off": "swe-cli-task-aa4038-001-history-v1-off-input",
+        "on": "swe-cli-task-aa4038-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-cli-task-aa4038-001-history-v1-off",
+        "on": "swe-cli-task-aa4038-001-history-v1-on"
+      },
+      "taskBaseline": "swe-cli-task-aa4038-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOPATH": "/go",
+        "PATH": "/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": ""
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/cli"
+    },
+    "cwd": "/workspace/cli",
+    "historicalImage": "sha256:835f88b248985b2d7450f795ce3fb18c7876e6c969a102a3f29d173edebb3b2a",
+    "main": "swe-cli-task-aa4038-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-cli-task-aa4038-001": "5f1a2d2f058f6afca1788a8b197c25541fe94d53fa8df2c27ff70f268202cb8d",
+      "swe-cli-task-aa4038-001-baseline": "ca2e6fd31293ee52432db0a17ef8ef38159d63d96a5d0f3c50ce88f8bfbde24e",
+      "swe-cli-task-aa4038-001-history-v1-off": "eaed9e5f81bf19856a359754b122dc9d806c694ee9a200c8e1362ed41177d5e9",
+      "swe-cli-task-aa4038-001-history-v1-off-input": "5f1a2d2f058f6afca1788a8b197c25541fe94d53fa8df2c27ff70f268202cb8d",
+      "swe-cli-task-aa4038-001-history-v1-on": "eaed9e5f81bf19856a359754b122dc9d806c694ee9a200c8e1362ed41177d5e9",
+      "swe-cli-task-aa4038-001-history-v1-on-input": "5f1a2d2f058f6afca1788a8b197c25541fe94d53fa8df2c27ff70f268202cb8d"
+    },
+    "task": "cli-task-aa4038",
+    "taskSource": {
+      "baseCommit": "1b69ae14da4a0d3deb08922bb6798b9bc5fb6e02",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "cli-task-aa4038"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-task-aa4038@sha256:835f88b248985b2d7450f795ce3fb18c7876e6c969a102a3f29d173edebb3b2a"
+  },
+  "cli-task-cf32cb": {
+    "aliases": {},
+    "baselineId": "8a1f5226f22d112af93e9a33044aa367ff90d7c68a60993866c45173c62a4046",
+    "bindings": {
+      "history": "swe-squash-001",
+      "question": {
+        "off": "swe-squash-001-direct-v2-off-input",
+        "on": "swe-squash-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-squash-001-direct-v2-off",
+        "on": "swe-squash-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-squash-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOMAXPROCS": "4",
+        "GOPATH": "/go",
+        "GOPROXY": "off",
+        "GOTOOLCHAIN": "local",
+        "MISE_AUTO_INSTALL": "false",
+        "MISE_DISABLE_TOOLS": "go,golangci-lint,shellcheck,tmux",
+        "MISE_DISABLE_UPDATE_WARNING": "true",
+        "MISE_TASK_RUN_AUTO_INSTALL": "false",
+        "MISE_TRUSTED_CONFIG_PATHS": "/workspace/cli",
+        "PATH": "/go/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "root",
+      "Volumes": null,
+      "WorkingDir": "/workspace/cli"
+    },
+    "cwd": "/workspace/cli",
+    "historicalImage": "sha256:84376d098b5f5d93984128d98e8210c84dc563a40a48cc16b5539e19ef588b55",
+    "main": "swe-squash-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "1ed6978e46892cd377e7f132ba8ac8434514fe27a7cc8b06256bc3528134c634",
+      "golangci-lint-2.10.1-linux-amd64.tar.gz": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "golangci-lint-offline.sh": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6",
+      "golangci-v2.10.1.jsonschema.json": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "mise-v2026.10.25-linux-x64.tar.xz": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "shellcheck-v0.11.0.linux.x86_64.tar.xz": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
+    },
+    "sources": {
+      "swe-squash-001": "a32484a45e6cb85637ead5ac009c8447eb7ba8dfb082efd12d07b1d76810f4ee",
+      "swe-squash-001-baseline": "d9e9e941f524a257101c75fa934afdc9e82685801fae94dabbbc064f36e2d5bf",
+      "swe-squash-001-direct-v2-off": "62705e9cefb2d810a86f43ae9c398d8db4462f70ec45166f51206a475b910014",
+      "swe-squash-001-direct-v2-off-input": "a32484a45e6cb85637ead5ac009c8447eb7ba8dfb082efd12d07b1d76810f4ee",
+      "swe-squash-001-direct-v2-on": "e25c24fd455b1b83cc2068117eba6422d7050162842d74a7bfae5a986ebb65b3",
+      "swe-squash-001-direct-v2-on-input": "a32484a45e6cb85637ead5ac009c8447eb7ba8dfb082efd12d07b1d76810f4ee"
+    },
+    "task": "cli-task-cf32cb",
+    "taskSource": {
+      "baseCommit": "78bd0e3d971441869514855d57f6019b470c5028",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "cli-task-cf32cb"
+    },
+    "tools": [
+      {
+        "path": "/usr/local/bin/mise",
+        "sha256": "5d362ecc578dc7c146679b841dda949d6472cbf86ff5635db7afdca1b6b3fd87"
+      },
+      {
+        "path": "/usr/local/bin/golangci-lint",
+        "sha256": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6"
+      },
+      {
+        "path": "/usr/local/libexec/golangci-lint",
+        "sha256": "8a01a08dad47a14824d7d0f14af07c7144105fc079386c9c31fbe85f08f91643"
+      },
+      {
+        "path": "/usr/local/bin/shellcheck",
+        "sha256": "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+      },
+      {
+        "path": "/usr/local/share/golangci-lint/schema.json",
+        "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-task-cf32cb@sha256:d6a97466c01348c2c0618cd3f608b0890dd7ff6145d98e006d85e4e06ed46178"
+  },
+  "dataclaw-anonymizer-tests": {
+    "aliases": {},
+    "baselineId": "bc012cf0e53250578bcea6f4016277467b0b46c1890d337c4e8fc50513e74afe",
+    "bindings": {
+      "history": "swe-dataclaw-anonymizer-tests-001",
+      "question": {
+        "off": "swe-dataclaw-anonymizer-tests-001-history-v1-off-input",
+        "on": "swe-dataclaw-anonymizer-tests-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-dataclaw-anonymizer-tests-001-history-v1-off",
+        "on": "swe-dataclaw-anonymizer-tests-001-history-v1-on"
+      },
+      "taskBaseline": "swe-dataclaw-anonymizer-tests-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "python3"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GPG_KEY": "7169605F62C751356D054A26A821E680E5FA6305",
+        "LANG": "C.UTF-8",
+        "PATH": "/root/.local/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHON_SHA256": "c909157bb25ec114e5869124cc2a9c4a4d4c1e957ca4ff553f1edc692101154e",
+        "PYTHON_VERSION": "3.12.8"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:9d5800cd16565b21ecc0ba173018db4149f12f86e3f2345f5bf167c76f647d1a",
+    "main": "swe-dataclaw-anonymizer-tests-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-dataclaw-anonymizer-tests-001": "2d1c31a0c8fbdf24bee6e9af157dfd5163c91b2d20ab76fc4d42a7efd736970c",
+      "swe-dataclaw-anonymizer-tests-001-baseline": "2144930bd9ac4e45dc6ba3f0a0913dc36e07b5a03bf1736f2488ed2d24fb86a5",
+      "swe-dataclaw-anonymizer-tests-001-history-v1-off": "720399cb858834faf6f098e6c58bc9f48cdda6f6f9086bf637ad98efe146d120",
+      "swe-dataclaw-anonymizer-tests-001-history-v1-off-input": "2d1c31a0c8fbdf24bee6e9af157dfd5163c91b2d20ab76fc4d42a7efd736970c",
+      "swe-dataclaw-anonymizer-tests-001-history-v1-on": "452150d28393ba83946ba1a36238977ee2e812d47a074b00d03f909bfee9590f",
+      "swe-dataclaw-anonymizer-tests-001-history-v1-on-input": "2d1c31a0c8fbdf24bee6e9af157dfd5163c91b2d20ab76fc4d42a7efd736970c"
+    },
+    "task": "dataclaw-anonymizer-tests",
+    "taskSource": {
+      "baseCommit": "03e4e62b6c551b9e57fd489abaa25d4096b33d3a",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "dataclaw-anonymizer-tests"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/dataclaw-anonymizer-tests@sha256:9d5800cd16565b21ecc0ba173018db4149f12f86e3f2345f5bf167c76f647d1a"
+  },
+  "dataclaw-windows-path-fix": {
+    "aliases": {},
+    "baselineId": "be5002c9ee77bd54a4b635ab25e4f09bb70107affc11b08ba7acfd12a1caec57",
+    "bindings": {
+      "history": "swe-dataclaw-windows-path-fix-001",
+      "question": {
+        "off": "swe-dataclaw-windows-path-fix-001-history-v1-off-input",
+        "on": "swe-dataclaw-windows-path-fix-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-dataclaw-windows-path-fix-001-history-v1-off",
+        "on": "swe-dataclaw-windows-path-fix-001-history-v1-on"
+      },
+      "taskBaseline": "swe-dataclaw-windows-path-fix-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "python3"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GPG_KEY": "7169605F62C751356D054A26A821E680E5FA6305",
+        "LANG": "C.UTF-8",
+        "PATH": "/home/agent/.local/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHON_SHA256": "c08bc65a81971c1dd5783182826503369466c7e67374d1646519adf05207b684",
+        "PYTHON_VERSION": "3.12.13"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:2e418e268d482aed21b25b8dbe7ee323ec57e35cf04d84bbf56aea0c7c318ba4",
+    "main": "swe-dataclaw-windows-path-fix-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-dataclaw-windows-path-fix-001": "e92daf8ab5ff9d7e447d08dae21c053f66544192941f7a7383a8616356b3387e",
+      "swe-dataclaw-windows-path-fix-001-baseline": "b2cfbebed8248b0e0fe729683f0d59a06a717bfbabf3c2b0af4818a34ac01eab",
+      "swe-dataclaw-windows-path-fix-001-history-v1-off": "5776c658384ed851268302c6b9a63d8f3fca02baadcd3a2392c91f5ce1ba9f20",
+      "swe-dataclaw-windows-path-fix-001-history-v1-off-input": "e92daf8ab5ff9d7e447d08dae21c053f66544192941f7a7383a8616356b3387e",
+      "swe-dataclaw-windows-path-fix-001-history-v1-on": "5ae0ef72070c894d763cf6ac8a2e8c1608778ff26ec9d3db970461cea5dcc55c",
+      "swe-dataclaw-windows-path-fix-001-history-v1-on-input": "e92daf8ab5ff9d7e447d08dae21c053f66544192941f7a7383a8616356b3387e"
+    },
+    "task": "dataclaw-windows-path-fix",
+    "taskSource": {
+      "baseCommit": "262041c088fd862d61db9cb3a0778e57bbba5ccf",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "dataclaw-windows-path-fix"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/dataclaw-windows-path-fix@sha256:2e418e268d482aed21b25b8dbe7ee323ec57e35cf04d84bbf56aea0c7c318ba4"
+  },
+  "desloppify-treesitter-plugins": {
+    "aliases": {},
+    "baselineId": "1bd43dc8569db6473ef4f9dc79bab693aa23e3f3bdaf7b7469c94898fc39f38f",
+    "bindings": {
+      "history": "swe-plugins-001",
+      "question": {
+        "off": "swe-plugins-001-direct-v2-off-input",
+        "on": "swe-plugins-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-plugins-001-direct-v2-off",
+        "on": "swe-plugins-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-plugins-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "PATH": "/home/agent/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/desloppify"
+    },
+    "cwd": "/workspace/desloppify",
+    "historicalImage": "sha256:8c3fbd543d01bedd5a7088c6d4a5c8b590fc9450ca4dd88c2499b1f815dc1662",
+    "main": "swe-plugins-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-plugins-001": "2f64a8df2942ea4f6b04248ed1eb64df3ddf8a3075b3a775a5e543bd763478fc",
+      "swe-plugins-001-baseline": "ef3e5929f381557978841649e4ddf3c263a98dc8d8fb53988933a7609579c1ee",
+      "swe-plugins-001-direct-v2-off": "77959c39806d407b5a641fdbb89cbeb2c0c3ea89480c6c5b6944d1b8963e221a",
+      "swe-plugins-001-direct-v2-off-input": "2f64a8df2942ea4f6b04248ed1eb64df3ddf8a3075b3a775a5e543bd763478fc",
+      "swe-plugins-001-direct-v2-on": "704bd86b5f8c87acdcbe39e3d116cba57748c8f9ee7783206c688f2c6d133b60",
+      "swe-plugins-001-direct-v2-on-input": "2f64a8df2942ea4f6b04248ed1eb64df3ddf8a3075b3a775a5e543bd763478fc"
+    },
+    "task": "desloppify-treesitter-plugins",
+    "taskSource": {
+      "baseCommit": "f819166872253744f45faa3767120d3e2fb340ed",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "desloppify-treesitter-plugins"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/desloppify-treesitter-plugins@sha256:8c3fbd543d01bedd5a7088c6d4a5c8b590fc9450ca4dd88c2499b1f815dc1662"
+  },
+  "gemini-voyager-task-c5c01d": {
+    "aliases": {},
+    "baselineId": "ed71123399132edbe5f7ed969281b274fc34132620ad14edacbf34df2cabb182",
+    "bindings": {
+      "history": "swe-gemini-voyager-task-c5c01d-001",
+      "question": {
+        "off": "swe-gemini-voyager-task-c5c01d-001-history-v1-off-input",
+        "on": "swe-gemini-voyager-task-c5c01d-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-gemini-voyager-task-c5c01d-001-history-v1-off",
+        "on": "swe-gemini-voyager-task-c5c01d-001-history-v1-on"
+      },
+      "taskBaseline": "swe-gemini-voyager-task-c5c01d-001-baseline"
+    },
+    "buildImages": [
+      "ghcr.io/togetherbench/multi-user-turn-codebench/gemini-voyager-task-c5c01d@sha256:c501394ca2f0d146374e8f7641fad2a5a27623af7c166c8cbc57c9078bcf4ce9",
+      "ghcr.io/togetherbench/multi-user-turn-codebench/pi-mono-auto-41636ae5@sha256:a5d086f913eca1c2ee1444d21393eaf9af6d216faf9705cfc0190f4be6ad1bd9"
+    ],
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "PATH": "/root/.bun/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace:"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:361e5cd5e2885e2335ab6d28d4100e5b2bd4ff38841cbf1cef9799cf7428a355",
+    "main": "swe-gemini-voyager-task-c5c01d-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "002f7fbc14cb8a872134f35a9af02cbfe70c5ed0c7aedb88e1749a4426acdbdd"
+    },
+    "sources": {
+      "swe-gemini-voyager-task-c5c01d-001": "44e6eebe8db72d69937406fd58dc3f167aaa9b84d3049080f653e43345dec9c1",
+      "swe-gemini-voyager-task-c5c01d-001-baseline": "833f81abc84220c25d0ecc9b061b800db99a2735c78196107c04a230945ef5d6",
+      "swe-gemini-voyager-task-c5c01d-001-history-v1-off": "d8851060d7f2dff1691321e16d82a1ad987559a9f8735184fc41fd816297ab40",
+      "swe-gemini-voyager-task-c5c01d-001-history-v1-off-input": "44e6eebe8db72d69937406fd58dc3f167aaa9b84d3049080f653e43345dec9c1",
+      "swe-gemini-voyager-task-c5c01d-001-history-v1-on": "d8851060d7f2dff1691321e16d82a1ad987559a9f8735184fc41fd816297ab40",
+      "swe-gemini-voyager-task-c5c01d-001-history-v1-on-input": "44e6eebe8db72d69937406fd58dc3f167aaa9b84d3049080f653e43345dec9c1"
+    },
+    "task": "gemini-voyager-task-c5c01d",
+    "taskSource": {
+      "baseCommit": "4e9d91695130a0dcde1c1f93cf41151c42e6ea52",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "gemini-voyager-task-c5c01d"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/gemini-voyager-task-c5c01d@sha256:c501394ca2f0d146374e8f7641fad2a5a27623af7c166c8cbc57c9078bcf4ce9"
+  },
+  "light-protocol-implement-7adad1": {
+    "aliases": {},
+    "baselineId": "0408d84daf31216206aab9e795bd841062d108efd5ee9993af982196eee5018a",
+    "bindings": {
+      "history": "swe-light-protocol-implement-7adad1-001",
+      "question": {
+        "off": "swe-light-protocol-implement-7adad1-001-history-v1-off-input",
+        "on": "swe-light-protocol-implement-7adad1-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-light-protocol-implement-7adad1-001-history-v1-off",
+        "on": "swe-light-protocol-implement-7adad1-001-history-v1-on"
+      },
+      "taskBaseline": "swe-light-protocol-implement-7adad1-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "sleep",
+        "infinity"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "CARGO_NET_GIT_FETCH_WITH_CLI": "true",
+        "CARGO_TARGET_DIR": "/tmp/light-target",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "PATH": "/root/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/home/user/light-protocol"
+    },
+    "cwd": "/home/user/light-protocol",
+    "historicalImage": "sha256:ee8e60329c827e029f3d6490326a4b2e2ced62cef21f35435b062a27e56474b2",
+    "main": "swe-light-protocol-implement-7adad1-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "16e7a4b32e42b840cd849e7aec07607eb6988f8612db5681d89f5b18a4b393f6"
+    },
+    "sources": {
+      "swe-light-protocol-implement-7adad1-001": "632d66e646e50be107e83f2353222306e8197eb5794a70b2a2b32003650d8c79",
+      "swe-light-protocol-implement-7adad1-001-baseline": "0c89ca16dbb04b1bdc41ca6802b094a7ee685f0b120bb6827a4189c2de21fed5",
+      "swe-light-protocol-implement-7adad1-001-history-v1-off": "d1acf6cd79b9c02807df077b04bf39e8fc460996b3d2446c562626b80b4239e7",
+      "swe-light-protocol-implement-7adad1-001-history-v1-off-input": "632d66e646e50be107e83f2353222306e8197eb5794a70b2a2b32003650d8c79",
+      "swe-light-protocol-implement-7adad1-001-history-v1-on": "b3041e1cfd26551def19813ba4feb44a906707d19767b5a2846d17f5069ed9b7",
+      "swe-light-protocol-implement-7adad1-001-history-v1-on-input": "632d66e646e50be107e83f2353222306e8197eb5794a70b2a2b32003650d8c79"
+    },
+    "task": "light-protocol-implement-7adad1",
+    "taskSource": {
+      "baseCommit": "f7a3defb5095dfb82cf05cbc16701b6edb1054e3",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "light-protocol-implement-7adad1"
+    },
+    "tools": [
+      {
+        "path": "/usr/bin/clang",
+        "sha256": "8ef402d453d1ba4902e4ee0f0f847f6cfa01400c95aa43c24e97818b9c0e3f45"
+      },
+      {
+        "path": "/usr/bin/ld.lld",
+        "sha256": "7ad9a0e8fe6d0e79b71172d731e33872c0274e49fceb7b516d774876d5a58ade"
+      },
+      {
+        "path": "/root/.cargo/bin/cargo",
+        "sha256": "4acc9acc76d5079515b46346a485974457b5a79893cfb01112423c89aeb5aa10"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/light-protocol-implement-7adad1@sha256:083b6135f8cb9c067c0e1b1a90c2e733a2b19ec00d21a8a98069bc8c603ee692"
+  },
+  "lock-code-manager-fix-7c955a": {
+    "aliases": {},
+    "baselineId": "6285605caf153aa8332a560de518029e048bf4773bcbfbc10540e9c78e0c0c4f",
+    "bindings": {
+      "history": "swe-lock-code-manager-fix-7c955a-001",
+      "question": {
+        "off": "swe-lock-code-manager-fix-7c955a-001-history-v1-off-input",
+        "on": "swe-lock-code-manager-fix-7c955a-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-lock-code-manager-fix-7c955a-001-history-v1-off",
+        "on": "swe-lock-code-manager-fix-7c955a-001-history-v1-on"
+      },
+      "taskBaseline": "swe-lock-code-manager-fix-7c955a-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "PATH": "/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace/lock_code_manager:"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/workspace/lock_code_manager"
+    },
+    "cwd": "/workspace/lock_code_manager",
+    "historicalImage": "sha256:b480a07a68e4eca890fb7679981f296ef09c53f70f7f41a905be2d5021ef4e71",
+    "main": "swe-lock-code-manager-fix-7c955a-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-lock-code-manager-fix-7c955a-001": "cf898c0dfe51357928c0c407820a144dcefbf0a601ec71074cd58cf6ac3452d7",
+      "swe-lock-code-manager-fix-7c955a-001-baseline": "3ad012db14cae9d9da55a17888067868675c9cc97a44cfe279e68a8b06caafb4",
+      "swe-lock-code-manager-fix-7c955a-001-history-v1-off": "1f1a3695a7597aeac4012df696ff6f72e66acf2fba544e197a1ec83173ab6e35",
+      "swe-lock-code-manager-fix-7c955a-001-history-v1-off-input": "cf898c0dfe51357928c0c407820a144dcefbf0a601ec71074cd58cf6ac3452d7",
+      "swe-lock-code-manager-fix-7c955a-001-history-v1-on": "1f1a3695a7597aeac4012df696ff6f72e66acf2fba544e197a1ec83173ab6e35",
+      "swe-lock-code-manager-fix-7c955a-001-history-v1-on-input": "cf898c0dfe51357928c0c407820a144dcefbf0a601ec71074cd58cf6ac3452d7"
+    },
+    "task": "lock-code-manager-fix-7c955a",
+    "taskSource": {
+      "baseCommit": "de0c2b8034dc0a4f8cb44fe7b1a2dc602c68601e",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "lock-code-manager-fix-7c955a"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/lock-code-manager-fix-7c955a@sha256:b480a07a68e4eca890fb7679981f296ef09c53f70f7f41a905be2d5021ef4e71"
+  },
+  "pi-mono-auto-1b58dd4f": {
+    "aliases": {},
+    "baselineId": "923501ac2e96b7e1c2711445f87c2891f9b1dd828e9eb95af9615c8ffb936158",
+    "bindings": {
+      "history": "swe-reload-001",
+      "question": {
+        "off": "swe-reload-001-direct-v2-off-input",
+        "on": "swe-reload-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-reload-001-direct-v2-off",
+        "on": "swe-reload-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-reload-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOMODCACHE": "/opt/swt-go/pkg/mod",
+        "GOPATH": "/opt/swt-go",
+        "GOPROXY": "off",
+        "GOTOOLCHAIN": "local",
+        "MISE_AUTO_INSTALL": "false",
+        "MISE_DISABLE_TOOLS": "go,golangci-lint,shellcheck,tmux",
+        "MISE_DISABLE_UPDATE_WARNING": "true",
+        "MISE_TASK_RUN_AUTO_INSTALL": "false",
+        "MISE_TRUSTED_CONFIG_PATHS": "/workspace/repo",
+        "PATH": "/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace",
+        "npm_config_offline": "true"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:42cf67cb936ca7dce096eb96b845e73334d1f7798d3da0f15b180528af86283c",
+    "main": "swe-reload-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "e12c2d8053e8f3a113df3f3b8da3fed527fcd28eb82696db022d009ddf5b0d3a",
+      "fd.tgz": "d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
+      "golangci-lint-2.10.1-linux-amd64.tar.gz": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "golangci-lint-offline.sh": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6",
+      "golangci-v2.10.1.jsonschema.json": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "installed-npm.json": "adb96d9a10507538d8b00ebaae0417fda978ae5d4fcd220cdf96fcef2a3124c5",
+      "mise-v2026.10.25-linux-x64.tar.xz": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "node.tgz": "b54a562e55f7d69de65a31cd5754927e10e696d42a90f7db6fd9d4d297b1e889",
+      "npm.tgz": "c8c61ba0fa0ab3b5120efd5ba97fdaf0e0b495eef647a97c4413919eda0a878b",
+      "restore-npm-selection.py": "104671fbc2d1050025b53b3f7c02888ae1f53eb3f109c7081e0da135108fd803",
+      "ripgrep.tgz": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+      "shellcheck-v0.11.0.linux.x86_64.tar.xz": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
+    },
+    "sources": {
+      "swe-reload-001": "91489a239e3c23a9ba1f5c0f016106e8e5587abf10936e32bc0495e73d71386a",
+      "swe-reload-001-baseline": "dff38f1bb3127d558a5143405627dff86a0296d957cb6160492c6581404928d2",
+      "swe-reload-001-direct-v2-off": "0b845f1a1c93a771e2bb7efd3abfc2d66f188039878a5e3e38ea4b3f3e635499",
+      "swe-reload-001-direct-v2-off-input": "91489a239e3c23a9ba1f5c0f016106e8e5587abf10936e32bc0495e73d71386a",
+      "swe-reload-001-direct-v2-on": "0b845f1a1c93a771e2bb7efd3abfc2d66f188039878a5e3e38ea4b3f3e635499",
+      "swe-reload-001-direct-v2-on-input": "91489a239e3c23a9ba1f5c0f016106e8e5587abf10936e32bc0495e73d71386a"
+    },
+    "task": "pi-mono-auto-1b58dd4f",
+    "taskSource": {
+      "baseCommit": "f86e3c31033c0fe18cb5305c5fa7cf54ab1475d9",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-auto-1b58dd4f"
+    },
+    "tools": [
+      {
+        "path": "/usr/local/bin/mise",
+        "sha256": "5d362ecc578dc7c146679b841dda949d6472cbf86ff5635db7afdca1b6b3fd87"
+      },
+      {
+        "path": "/usr/local/bin/golangci-lint",
+        "sha256": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6"
+      },
+      {
+        "path": "/usr/local/libexec/golangci-lint",
+        "sha256": "8a01a08dad47a14824d7d0f14af07c7144105fc079386c9c31fbe85f08f91643"
+      },
+      {
+        "path": "/usr/local/bin/shellcheck",
+        "sha256": "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+      },
+      {
+        "path": "/usr/local/share/golangci-lint/schema.json",
+        "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403"
+      },
+      {
+        "path": "/usr/local/bin/node",
+        "sha256": "d01614ef369e36eee9ab8d86fbfa93ddf44931010add45e5262a63e3ddda784e"
+      },
+      {
+        "path": "/usr/local/bin/rg",
+        "sha256": "f401154e2393f9002ac77e419f9ee5521c18f4f8cd3e32293972f493ba06fce7"
+      },
+      {
+        "path": "/usr/local/bin/fd",
+        "sha256": "ebcfc522da2a3086435d4e932770ea7eab53609d0377ea1f387e82fae3d447ce"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-fix-2026-0@sha256:53aca6b4c0d40849c53eadc9a814749d3356fb5b67397a283db062c1b17c7af4"
+  },
+  "pi-mono-auto-41636ae5": {
+    "aliases": {},
+    "baselineId": "efe8ea5c4c711605666fa59e20170c10192270e18765964b634d0906091b676e",
+    "bindings": {
+      "history": "swe-pi-mono-auto-41636ae5-001",
+      "question": {
+        "off": "swe-pi-mono-auto-41636ae5-001-history-v1-off-input",
+        "on": "swe-pi-mono-auto-41636ae5-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-pi-mono-auto-41636ae5-001-history-v1-off",
+        "on": "swe-pi-mono-auto-41636ae5-001-history-v1-on"
+      },
+      "taskBaseline": "swe-pi-mono-auto-41636ae5-001-baseline"
+    },
+    "buildImages": [
+      "ghcr.io/togetherbench/multi-user-turn-codebench/pi-mono-auto-41636ae5@sha256:a5d086f913eca1c2ee1444d21393eaf9af6d216faf9705cfc0190f4be6ad1bd9"
+    ],
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PATH": "/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:eda75f04629caf368d31e2d98aab84fc0f023567869ba14ca3e082e2faba5be7",
+    "main": "swe-pi-mono-auto-41636ae5-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "aa7bc773339dcef4d1a19dfbd145c0b79f68da06cdf6c399ea33aa6fcff7bdeb"
+    },
+    "sources": {
+      "swe-pi-mono-auto-41636ae5-001": "825a62ca09e50324d9200d2f5dc3872efb7039b568102153c4b6ec313d5e2cf4",
+      "swe-pi-mono-auto-41636ae5-001-baseline": "a6aa24e59c379418b8bbad3f34f0eae9c588decc2889c36be2ccfb370de5cb0d",
+      "swe-pi-mono-auto-41636ae5-001-history-v1-off": "e553d6abafa6301f1b97ffe41dea1135900daf6861fbb6f3a146fb0941a79371",
+      "swe-pi-mono-auto-41636ae5-001-history-v1-off-input": "825a62ca09e50324d9200d2f5dc3872efb7039b568102153c4b6ec313d5e2cf4",
+      "swe-pi-mono-auto-41636ae5-001-history-v1-on": "e553d6abafa6301f1b97ffe41dea1135900daf6861fbb6f3a146fb0941a79371",
+      "swe-pi-mono-auto-41636ae5-001-history-v1-on-input": "825a62ca09e50324d9200d2f5dc3872efb7039b568102153c4b6ec313d5e2cf4"
+    },
+    "task": "pi-mono-auto-41636ae5",
+    "taskSource": {
+      "baseCommit": "9063a71fe64114174894e0ff364e00b386a7431a",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-auto-41636ae5"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/pi-mono-auto-41636ae5@sha256:a5d086f913eca1c2ee1444d21393eaf9af6d216faf9705cfc0190f4be6ad1bd9"
+  },
+  "pi-mono-auto-6f8288bb": {
+    "aliases": {},
+    "baselineId": "c4674f1469e098f88cc538b9f7c34779b126ef92f0c532dfe565b4b55da94560",
+    "bindings": {
+      "history": "swe-pi-mono-auto-6f8288bb-001",
+      "question": {
+        "off": "swe-pi-mono-auto-6f8288bb-001-history-v1-off-input",
+        "on": "swe-pi-mono-auto-6f8288bb-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-pi-mono-auto-6f8288bb-001-history-v1-off",
+        "on": "swe-pi-mono-auto-6f8288bb-001-history-v1-on"
+      },
+      "taskBaseline": "swe-pi-mono-auto-6f8288bb-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "DEBIAN_FRONTEND": "noninteractive",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PATH": "/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:ad087a6d6b0f8c225f9d205c50aea2d33a5f7e961fcfbb150ac3d47c4fc77922",
+    "main": "swe-pi-mono-auto-6f8288bb-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "2559f0c02df0816d5d8a17e859af5804576c75e2b0e34e375309a1af03968c64",
+      "groq-effort-lock.patch": "e62834d28e28f2ec69aa56c65ff5207c7f1b2a8887ad7d52f12fbc608d723696"
+    },
+    "sources": {
+      "swe-pi-mono-auto-6f8288bb-001": "e3055affce744a99e546cdeecf25a2751ef25f1ebbbf3587bcab96a4f223742c",
+      "swe-pi-mono-auto-6f8288bb-001-baseline": "bdbdef5ab5884a558e7a6247a22a76c36328445679c7fa8812ba608d81aa2010",
+      "swe-pi-mono-auto-6f8288bb-001-history-v1-off": "3f5d8ee2cc881c2ca727de4985a46306408959d0c08a354c2bbbf2f7a8ee92d8",
+      "swe-pi-mono-auto-6f8288bb-001-history-v1-off-input": "e3055affce744a99e546cdeecf25a2751ef25f1ebbbf3587bcab96a4f223742c",
+      "swe-pi-mono-auto-6f8288bb-001-history-v1-on": "3f5d8ee2cc881c2ca727de4985a46306408959d0c08a354c2bbbf2f7a8ee92d8",
+      "swe-pi-mono-auto-6f8288bb-001-history-v1-on-input": "e3055affce744a99e546cdeecf25a2751ef25f1ebbbf3587bcab96a4f223742c"
+    },
+    "task": "pi-mono-auto-6f8288bb",
+    "taskSource": {
+      "baseCommit": "42579dd9230a0efcf8c8805d0a26bdb2b9075e80",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-auto-6f8288bb"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/pi-mono-auto-6f8288bb@sha256:074117c856a6c4ffd2a3191b8ce2062f9ee3484440fd2c6db14cd7b0fa6fd005"
+  },
+  "pi-mono-auto-a4fca584": {
+    "aliases": {},
+    "baselineId": "d0c295c1540f7202bbb40ba24d177a7f6dbfc7bcae3eecbf5f04dfd8d2d4670a",
+    "bindings": {
+      "history": "swe-packages-001",
+      "question": {
+        "off": "swe-packages-001-direct-v2-off-input",
+        "on": "swe-packages-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-packages-001-direct-v2-off",
+        "on": "swe-packages-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-packages-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOMODCACHE": "/opt/swt-go/pkg/mod",
+        "GOPATH": "/opt/swt-go",
+        "GOPROXY": "off",
+        "GOTOOLCHAIN": "local",
+        "MISE_AUTO_INSTALL": "false",
+        "MISE_DISABLE_TOOLS": "go,golangci-lint,shellcheck,tmux",
+        "MISE_DISABLE_UPDATE_WARNING": "true",
+        "MISE_TASK_RUN_AUTO_INSTALL": "false",
+        "MISE_TRUSTED_CONFIG_PATHS": "/workspace/repo",
+        "PATH": "/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace",
+        "npm_config_offline": "true"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:431e5c334bf87b160b51456488ad1ed980fb7015d0acf3acde9c61e1b733da8b",
+    "main": "swe-packages-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "1b2ceb824b064b4a718ac41810f9c1438c113a00c80ad4f12bf480bc6e759598",
+      "fd.tgz": "d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
+      "golangci-lint-2.10.1-linux-amd64.tar.gz": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "golangci-lint-offline.sh": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6",
+      "golangci-v2.10.1.jsonschema.json": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "installed-npm.json": "c0e232ac116583222f9dc029ce251ef8a7054f13cef2128b8eb80c4d69a92dd9",
+      "issue_1216.md": "ee3be497c5b71ae2cb7f1ba46566caaacd886020dfa146613c1974176c5e9c93",
+      "mise-v2026.10.25-linux-x64.tar.xz": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "node.tgz": "b54a562e55f7d69de65a31cd5754927e10e696d42a90f7db6fd9d4d297b1e889",
+      "npm.tgz": "c8c61ba0fa0ab3b5120efd5ba97fdaf0e0b495eef647a97c4413919eda0a878b",
+      "restore-npm-selection.py": "104671fbc2d1050025b53b3f7c02888ae1f53eb3f109c7081e0da135108fd803",
+      "ripgrep.tgz": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+      "shellcheck-v0.11.0.linux.x86_64.tar.xz": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
+    },
+    "sources": {
+      "swe-packages-001": "79b698c3a3ce90cc996940d28427e58cc6746d5cc9b5cb6cb78702445b4d0fe4",
+      "swe-packages-001-baseline": "0be5e9a05185406d17bc84de8c5db7ffe54ffbd14283a2a11b1b416570fb1ddc",
+      "swe-packages-001-direct-v2-off": "906982388f8064cad57dd5c5af84271de6ed0936e08cda6cf2c85760b3e74c28",
+      "swe-packages-001-direct-v2-off-input": "79b698c3a3ce90cc996940d28427e58cc6746d5cc9b5cb6cb78702445b4d0fe4",
+      "swe-packages-001-direct-v2-on": "906982388f8064cad57dd5c5af84271de6ed0936e08cda6cf2c85760b3e74c28",
+      "swe-packages-001-direct-v2-on-input": "79b698c3a3ce90cc996940d28427e58cc6746d5cc9b5cb6cb78702445b4d0fe4"
+    },
+    "task": "pi-mono-auto-a4fca584",
+    "taskSource": {
+      "baseCommit": "e54dff7efb460e364a39e4a22369991a20c105b9",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-auto-a4fca584"
+    },
+    "tools": [
+      {
+        "path": "/usr/local/bin/mise",
+        "sha256": "5d362ecc578dc7c146679b841dda949d6472cbf86ff5635db7afdca1b6b3fd87"
+      },
+      {
+        "path": "/usr/local/bin/golangci-lint",
+        "sha256": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6"
+      },
+      {
+        "path": "/usr/local/libexec/golangci-lint",
+        "sha256": "8a01a08dad47a14824d7d0f14af07c7144105fc079386c9c31fbe85f08f91643"
+      },
+      {
+        "path": "/usr/local/bin/shellcheck",
+        "sha256": "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+      },
+      {
+        "path": "/usr/local/share/golangci-lint/schema.json",
+        "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403"
+      },
+      {
+        "path": "/usr/local/bin/node",
+        "sha256": "d01614ef369e36eee9ab8d86fbfa93ddf44931010add45e5262a63e3ddda784e"
+      },
+      {
+        "path": "/usr/local/bin/rg",
+        "sha256": "f401154e2393f9002ac77e419f9ee5521c18f4f8cd3e32293972f493ba06fce7"
+      },
+      {
+        "path": "/usr/local/bin/fd",
+        "sha256": "ebcfc522da2a3086435d4e932770ea7eab53609d0377ea1f387e82fae3d447ce"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-fix-2026-0@sha256:53aca6b4c0d40849c53eadc9a814749d3356fb5b67397a283db062c1b17c7af4"
+  },
+  "pi-mono-auto-d8c68afc": {
+    "aliases": {},
+    "baselineId": "49baa678c15dfd02391e492e8aa7e9465356b0d8f16b7932444e3856784a8e65",
+    "bindings": {
+      "history": "swe-pi-mono-auto-d8c68afc-001",
+      "question": {
+        "off": "swe-pi-mono-auto-d8c68afc-001-history-v1-off-input",
+        "on": "swe-pi-mono-auto-d8c68afc-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-pi-mono-auto-d8c68afc-001-history-v1-off",
+        "on": "swe-pi-mono-auto-d8c68afc-001-history-v1-on"
+      },
+      "taskBaseline": "swe-pi-mono-auto-d8c68afc-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PATH": "/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:9fc82939be26c9454d39ba92ffa5667c72ca83c59f792fee2a3301d3e99262bb",
+    "main": "swe-pi-mono-auto-d8c68afc-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "8cca66a493a4275a685f7dd8d1520884f35a6e013584c0d0dd6021b134e36670"
+    },
+    "sources": {
+      "swe-pi-mono-auto-d8c68afc-001": "39880c665a15e762805647306596d3ae53434397b300c189656759a046683289",
+      "swe-pi-mono-auto-d8c68afc-001-baseline": "32e65c6be532edcdc641a8ca2347dcf2e761bdcbd9022114d88d3e8f8ab8c9e6",
+      "swe-pi-mono-auto-d8c68afc-001-history-v1-off": "ebae72495aaea1eb512bfb811c7d185869f45b104a0ad47eef6b2214a632195c",
+      "swe-pi-mono-auto-d8c68afc-001-history-v1-off-input": "39880c665a15e762805647306596d3ae53434397b300c189656759a046683289",
+      "swe-pi-mono-auto-d8c68afc-001-history-v1-on": "ebae72495aaea1eb512bfb811c7d185869f45b104a0ad47eef6b2214a632195c",
+      "swe-pi-mono-auto-d8c68afc-001-history-v1-on-input": "39880c665a15e762805647306596d3ae53434397b300c189656759a046683289"
+    },
+    "task": "pi-mono-auto-d8c68afc",
+    "taskSource": {
+      "baseCommit": "5c87303b7f02f8610a87f9cd0a99aa6459f88415",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-auto-d8c68afc"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/pi-mono-auto-d8c68afc@sha256:5d2f580f6e268deaa12410e3b05e99d376823b6ae918cafe3eece2da984216d9"
+  },
+  "pi-mono-auto-fcb17499": {
+    "aliases": {},
+    "baselineId": "d55130b507f0d17acf38503f74049979b0390d15e05de87a52e803e535078be4",
+    "bindings": {
+      "history": "swe-pi-mono-auto-fcb17499-001",
+      "question": {
+        "off": "swe-pi-mono-auto-fcb17499-001-history-v1-off-input",
+        "on": "swe-pi-mono-auto-fcb17499-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-pi-mono-auto-fcb17499-001-history-v1-off",
+        "on": "swe-pi-mono-auto-fcb17499-001-history-v1-on"
+      },
+      "taskBaseline": "swe-pi-mono-auto-fcb17499-001-baseline"
+    },
+    "buildImages": [
+      "ghcr.io/togetherbench/multi-user-turn-codebench/pi-mono-auto-fcb17499@sha256:2744d38a2f4804ce42f070348dce8ffd1c09c6cc26c3aae6bf356e20efda80a6"
+    ],
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "DEBIAN_FRONTEND": "noninteractive",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PATH": "/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:15eb8e030bf9c9d5e7ce8de0d4dbccfdab86bad0eae2b7380a786d1c140d241f",
+    "main": "swe-pi-mono-auto-fcb17499-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "49fde8859f9ce064df01843d38522676bd263ae9d4c66ec598a1bd66206c2b40",
+      "pr791.diff": "df85cd46ff18e520a84d4717d8f006dc82ed08a2bba31ec8e22420146a64c7ce",
+      "pr791.json": "21ca0dacea6dde82cabe46777660e8e7ba745f53abe1eb4b02bd6051b1842024"
+    },
+    "sources": {
+      "swe-pi-mono-auto-fcb17499-001": "a12d3700590952f3b0e7bce60b3c3c08e1376d45da0a5a3046e3f5872c1a9639",
+      "swe-pi-mono-auto-fcb17499-001-baseline": "2c1aef69913cedf159140e4046d96f4442abd34c6edea25ac58b288804ab41f5",
+      "swe-pi-mono-auto-fcb17499-001-history-v1-off": "498a166a38b86371989338bf61eabf75d63e6fbe61e3da6053224da208a15818",
+      "swe-pi-mono-auto-fcb17499-001-history-v1-off-input": "a12d3700590952f3b0e7bce60b3c3c08e1376d45da0a5a3046e3f5872c1a9639",
+      "swe-pi-mono-auto-fcb17499-001-history-v1-on": "498a166a38b86371989338bf61eabf75d63e6fbe61e3da6053224da208a15818",
+      "swe-pi-mono-auto-fcb17499-001-history-v1-on-input": "a12d3700590952f3b0e7bce60b3c3c08e1376d45da0a5a3046e3f5872c1a9639"
+    },
+    "task": "pi-mono-auto-fcb17499",
+    "taskSource": {
+      "baseCommit": "5c59caee4e2906e467081cb7c48c212b77e59707",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-auto-fcb17499"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/pi-mono-auto-fcb17499@sha256:2744d38a2f4804ce42f070348dce8ffd1c09c6cc26c3aae6bf356e20efda80a6"
+  },
+  "pi-mono-extensions-event-refactor": {
+    "aliases": {},
+    "baselineId": "b1652d9229a240a3752401bcff095b120a3b21281ce951a896ffadd904ae8310",
+    "bindings": {
+      "history": "swe-extensions-001",
+      "question": {
+        "off": "swe-extensions-001-direct-v2-off-input",
+        "on": "swe-extensions-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-extensions-001-direct-v2-off",
+        "on": "swe-extensions-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-extensions-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOMODCACHE": "/opt/swt-go/pkg/mod",
+        "GOPATH": "/opt/swt-go",
+        "GOPROXY": "off",
+        "GOTOOLCHAIN": "local",
+        "MISE_AUTO_INSTALL": "false",
+        "MISE_DISABLE_TOOLS": "go,golangci-lint,shellcheck,tmux",
+        "MISE_DISABLE_UPDATE_WARNING": "true",
+        "MISE_TASK_RUN_AUTO_INSTALL": "false",
+        "MISE_TRUSTED_CONFIG_PATHS": "/workspace/repo",
+        "PATH": "/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace",
+        "npm_config_offline": "true"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:df346c9914aa17802df137fff0f8221803eb2a0ce5bae715b6647c1bd3ad0d44",
+    "main": "swe-extensions-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "e70d40b60dc990286b3c6ee2942e74315e2ca09a50aaa639830337d572d98eea",
+      "fd.tgz": "d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
+      "golangci-lint-2.10.1-linux-amd64.tar.gz": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "golangci-lint-offline.sh": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6",
+      "golangci-v2.10.1.jsonschema.json": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "installed-npm.json": "968313b738923cea64aaea3d7a7ee555e02522f608ec112c493baad2593617ef",
+      "issue_1280.md": "aa688c544b9965ca1f7a688942680e4a922e3cc13205ec1e7a9aa3340b840d3c",
+      "mise-v2026.10.25-linux-x64.tar.xz": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "node.tgz": "b54a562e55f7d69de65a31cd5754927e10e696d42a90f7db6fd9d4d297b1e889",
+      "npm.tgz": "c8c61ba0fa0ab3b5120efd5ba97fdaf0e0b495eef647a97c4413919eda0a878b",
+      "restore-npm-selection.py": "104671fbc2d1050025b53b3f7c02888ae1f53eb3f109c7081e0da135108fd803",
+      "ripgrep.tgz": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+      "shellcheck-v0.11.0.linux.x86_64.tar.xz": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
+    },
+    "sources": {
+      "swe-extensions-001": "9202e8d9d150b53d0a65b6ee20425af2da09f0b8e6641ea8d5213b0fb4ad57c2",
+      "swe-extensions-001-baseline": "afbb942c1a68ded0a62cce1eb6600f0160f2e0aaa4ba80b7eba8cf3758ad9fa3",
+      "swe-extensions-001-direct-v2-off": "06d832fe62789dd32f1f7643cac8821f6eb06648659ad0285fe558478667dbbe",
+      "swe-extensions-001-direct-v2-off-input": "9202e8d9d150b53d0a65b6ee20425af2da09f0b8e6641ea8d5213b0fb4ad57c2",
+      "swe-extensions-001-direct-v2-on": "06d832fe62789dd32f1f7643cac8821f6eb06648659ad0285fe558478667dbbe",
+      "swe-extensions-001-direct-v2-on-input": "9202e8d9d150b53d0a65b6ee20425af2da09f0b8e6641ea8d5213b0fb4ad57c2"
+    },
+    "task": "pi-mono-extensions-event-refactor",
+    "taskSource": {
+      "baseCommit": "961d3aacbc9ac5145ac40448960582e3f44d7c4a",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-extensions-event-refactor"
+    },
+    "tools": [
+      {
+        "path": "/usr/local/bin/mise",
+        "sha256": "5d362ecc578dc7c146679b841dda949d6472cbf86ff5635db7afdca1b6b3fd87"
+      },
+      {
+        "path": "/usr/local/bin/golangci-lint",
+        "sha256": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6"
+      },
+      {
+        "path": "/usr/local/libexec/golangci-lint",
+        "sha256": "8a01a08dad47a14824d7d0f14af07c7144105fc079386c9c31fbe85f08f91643"
+      },
+      {
+        "path": "/usr/local/bin/shellcheck",
+        "sha256": "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+      },
+      {
+        "path": "/usr/local/share/golangci-lint/schema.json",
+        "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403"
+      },
+      {
+        "path": "/usr/local/bin/node",
+        "sha256": "d01614ef369e36eee9ab8d86fbfa93ddf44931010add45e5262a63e3ddda784e"
+      },
+      {
+        "path": "/usr/local/bin/rg",
+        "sha256": "f401154e2393f9002ac77e419f9ee5521c18f4f8cd3e32293972f493ba06fce7"
+      },
+      {
+        "path": "/usr/local/bin/fd",
+        "sha256": "ebcfc522da2a3086435d4e932770ea7eab53609d0377ea1f387e82fae3d447ce"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-fix-2026-0@sha256:53aca6b4c0d40849c53eadc9a814749d3356fb5b67397a283db062c1b17c7af4"
+  },
+  "pi-mono-keybinding-scope": {
+    "aliases": {},
+    "baselineId": "6386cbadb75f812bdce0838aeedbf05eefd3148648ce408dc4f5190435290822",
+    "bindings": {
+      "history": "swe-scope-001",
+      "question": {
+        "off": "swe-scope-001-direct-v2-off-input",
+        "on": "swe-scope-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-scope-001-direct-v2-off",
+        "on": "swe-scope-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-scope-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOMODCACHE": "/opt/swt-go/pkg/mod",
+        "GOPATH": "/opt/swt-go",
+        "GOPROXY": "off",
+        "GOTOOLCHAIN": "local",
+        "MISE_AUTO_INSTALL": "false",
+        "MISE_DISABLE_TOOLS": "go,golangci-lint,shellcheck,tmux",
+        "MISE_DISABLE_UPDATE_WARNING": "true",
+        "MISE_TASK_RUN_AUTO_INSTALL": "false",
+        "MISE_TRUSTED_CONFIG_PATHS": "/workspace/repo",
+        "PATH": "/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace",
+        "npm_config_offline": "true"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:2d79ffba2a6ab2cdcdfed7d1b248d8863095f83ea736e25cd2418235e98dfee6",
+    "main": "swe-scope-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "f1773adb123125dc43735b9ed1b8af00964399028d11d83d3d66e8b9a391915f",
+      "fd.tgz": "d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
+      "golangci-lint-2.10.1-linux-amd64.tar.gz": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "golangci-lint-offline.sh": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6",
+      "golangci-v2.10.1.jsonschema.json": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "installed-npm.json": "c009a4f93ffd2a43957190dcdc7a9323cacd5a5a22fbfcb16f33f788de88b995",
+      "mise-v2026.10.25-linux-x64.tar.xz": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "node.tgz": "ac20436abe5707b64394a3617ce3b2ac8cfe6d27a369304fc00745fbe3a2b1fa",
+      "npm.tgz": "c8c61ba0fa0ab3b5120efd5ba97fdaf0e0b495eef647a97c4413919eda0a878b",
+      "restore-npm-selection.py": "104671fbc2d1050025b53b3f7c02888ae1f53eb3f109c7081e0da135108fd803",
+      "ripgrep.tgz": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+      "shellcheck-v0.11.0.linux.x86_64.tar.xz": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
+    },
+    "sources": {
+      "swe-scope-001": "78a6a8d09d2c43d035329545f9907239760b4a3bdad5c0011646b01cf0d84381",
+      "swe-scope-001-baseline": "d40cc3dc8579e04e3af0b616c6b11aed2d9d49dc9417c0eb81aa2ab30562ce1d",
+      "swe-scope-001-direct-v2-off": "51f092a56bcd7929f74721c2be454aa8068ece508dbda09662fa39809ad20fb4",
+      "swe-scope-001-direct-v2-off-input": "78a6a8d09d2c43d035329545f9907239760b4a3bdad5c0011646b01cf0d84381",
+      "swe-scope-001-direct-v2-on": "51f092a56bcd7929f74721c2be454aa8068ece508dbda09662fa39809ad20fb4",
+      "swe-scope-001-direct-v2-on-input": "78a6a8d09d2c43d035329545f9907239760b4a3bdad5c0011646b01cf0d84381"
+    },
+    "task": "pi-mono-keybinding-scope",
+    "taskSource": {
+      "baseCommit": "8a8e2a8049fba194d999cf7f3ec4b247910657ee",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-keybinding-scope"
+    },
+    "tools": [
+      {
+        "path": "/usr/local/bin/mise",
+        "sha256": "5d362ecc578dc7c146679b841dda949d6472cbf86ff5635db7afdca1b6b3fd87"
+      },
+      {
+        "path": "/usr/local/bin/golangci-lint",
+        "sha256": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6"
+      },
+      {
+        "path": "/usr/local/libexec/golangci-lint",
+        "sha256": "8a01a08dad47a14824d7d0f14af07c7144105fc079386c9c31fbe85f08f91643"
+      },
+      {
+        "path": "/usr/local/bin/shellcheck",
+        "sha256": "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+      },
+      {
+        "path": "/usr/local/share/golangci-lint/schema.json",
+        "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403"
+      },
+      {
+        "path": "/usr/local/bin/node",
+        "sha256": "e237a2839d0cbdc9a9a2adda1a184afc0f5b20306ffbe923af5686550472d8a8"
+      },
+      {
+        "path": "/usr/local/bin/rg",
+        "sha256": "f401154e2393f9002ac77e419f9ee5521c18f4f8cd3e32293972f493ba06fce7"
+      },
+      {
+        "path": "/usr/local/bin/fd",
+        "sha256": "ebcfc522da2a3086435d4e932770ea7eab53609d0377ea1f387e82fae3d447ce"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-fix-2026-0@sha256:53aca6b4c0d40849c53eadc9a814749d3356fb5b67397a283db062c1b17c7af4"
+  },
+  "pi-mono-parallel-tool-stall": {
+    "aliases": {},
+    "baselineId": "96f6846cf2eeab8eff460fbb87c065d7ad0a8d999b82585542e1b6c721cd50f9",
+    "bindings": {
+      "history": "swe-stall-001",
+      "question": {
+        "off": "swe-stall-001-direct-v2-off-input",
+        "on": "swe-stall-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-stall-001-direct-v2-off",
+        "on": "swe-stall-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-stall-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GOMODCACHE": "/opt/swt-go/pkg/mod",
+        "GOPATH": "/opt/swt-go",
+        "GOPROXY": "off",
+        "GOTOOLCHAIN": "local",
+        "MISE_AUTO_INSTALL": "false",
+        "MISE_DISABLE_TOOLS": "go,golangci-lint,shellcheck,tmux",
+        "MISE_DISABLE_UPDATE_WARNING": "true",
+        "MISE_TASK_RUN_AUTO_INSTALL": "false",
+        "MISE_TRUSTED_CONFIG_PATHS": "/workspace/repo",
+        "PATH": "/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace",
+        "npm_config_offline": "true"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/pi-mono"
+    },
+    "cwd": "/workspace/pi-mono",
+    "historicalImage": "sha256:c4c58ba97ffb65809196f15f3d030a3cc8f21cbc9f0773f7517e1567318427d1",
+    "main": "swe-stall-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "2f2a58bdc6354e510148ae000d01d5a70e8854bcb33e01b74ce811c3c8a0e110",
+      "fd.tgz": "d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
+      "golangci-lint-2.10.1-linux-amd64.tar.gz": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "golangci-lint-offline.sh": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6",
+      "golangci-v2.10.1.jsonschema.json": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "installed-npm.json": "117eea5d98154cab4c4013f1f373a826a15def07b0f9dab2edfabc9adecb2427",
+      "mise-v2026.10.25-linux-x64.tar.xz": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "node.tgz": "ac20436abe5707b64394a3617ce3b2ac8cfe6d27a369304fc00745fbe3a2b1fa",
+      "npm.tgz": "c8c61ba0fa0ab3b5120efd5ba97fdaf0e0b495eef647a97c4413919eda0a878b",
+      "restore-npm-selection.py": "104671fbc2d1050025b53b3f7c02888ae1f53eb3f109c7081e0da135108fd803",
+      "ripgrep.tgz": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+      "shellcheck-v0.11.0.linux.x86_64.tar.xz": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
+    },
+    "sources": {
+      "swe-stall-001": "6ca599435526b2e29eb25510175a4008306ec2d3edade39e42c498bd58e9ad28",
+      "swe-stall-001-baseline": "95e377f8a1455e84f28d0ee6f4118c03f79c71c45f7509507ed318d38d29357c",
+      "swe-stall-001-direct-v2-off": "6524cdd2fc6b9495feed6b50df0499698b2ef2abcadd94c907a53ffc532688fa",
+      "swe-stall-001-direct-v2-off-input": "6ca599435526b2e29eb25510175a4008306ec2d3edade39e42c498bd58e9ad28",
+      "swe-stall-001-direct-v2-on": "485c93004e771c211d813225f7c2053468ee36c59a5a130bead878d27fcf222e",
+      "swe-stall-001-direct-v2-on-input": "6ca599435526b2e29eb25510175a4008306ec2d3edade39e42c498bd58e9ad28"
+    },
+    "task": "pi-mono-parallel-tool-stall",
+    "taskSource": {
+      "baseCommit": "05c17cfbfeedd8099dad88b342457bfeb261b458",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "pi-mono-parallel-tool-stall"
+    },
+    "tools": [
+      {
+        "path": "/usr/local/bin/mise",
+        "sha256": "5d362ecc578dc7c146679b841dda949d6472cbf86ff5635db7afdca1b6b3fd87"
+      },
+      {
+        "path": "/usr/local/bin/golangci-lint",
+        "sha256": "466e39662484f254a32bea72bd62cbd999732590eac06fa6269b2ae04392c1b6"
+      },
+      {
+        "path": "/usr/local/libexec/golangci-lint",
+        "sha256": "8a01a08dad47a14824d7d0f14af07c7144105fc079386c9c31fbe85f08f91643"
+      },
+      {
+        "path": "/usr/local/bin/shellcheck",
+        "sha256": "4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+      },
+      {
+        "path": "/usr/local/share/golangci-lint/schema.json",
+        "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403"
+      },
+      {
+        "path": "/usr/local/bin/node",
+        "sha256": "e237a2839d0cbdc9a9a2adda1a184afc0f5b20306ffbe923af5686550472d8a8"
+      },
+      {
+        "path": "/usr/local/bin/rg",
+        "sha256": "f401154e2393f9002ac77e419f9ee5521c18f4f8cd3e32293972f493ba06fce7"
+      },
+      {
+        "path": "/usr/local/bin/fd",
+        "sha256": "ebcfc522da2a3086435d4e932770ea7eab53609d0377ea1f387e82fae3d447ce"
+      }
+    ],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/cli-fix-2026-0@sha256:53aca6b4c0d40849c53eadc9a814749d3356fb5b67397a283db062c1b17c7af4"
+  },
+  "reigh-preset-data-flow": {
+    "aliases": {},
+    "baselineId": "0ff45084da76197d110c8a2f78d0f86d6761fc19b280a3213cc42edb07aa758d",
+    "bindings": {
+      "history": "swe-reigh-preset-data-flow-001",
+      "question": {
+        "off": "swe-reigh-preset-data-flow-001-history-v1-off-input",
+        "on": "swe-reigh-preset-data-flow-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-reigh-preset-data-flow-001-history-v1-off",
+        "on": "swe-reigh-preset-data-flow-001-history-v1-on"
+      },
+      "taskBaseline": "swe-reigh-preset-data-flow-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "LANG": "C.UTF-8",
+        "PATH": "/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:0057af61f248848255ac77e069b94cd437cbe2f7912de45cfd9dc9e0fe8b2ffd",
+    "main": "swe-reigh-preset-data-flow-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-reigh-preset-data-flow-001": "c58674b8e29cde78ef7806149cb74ae99008d90a8c8990bb27431442bc3b7a22",
+      "swe-reigh-preset-data-flow-001-baseline": "42797290796e752cdea02232a81fc722c5e35a6c22c0cd52896bbeae772bbe13",
+      "swe-reigh-preset-data-flow-001-history-v1-off": "9bba9ab884d00a3058436110a27a66c292d0415e667ac66cbcf70782d77dbe7a",
+      "swe-reigh-preset-data-flow-001-history-v1-off-input": "c58674b8e29cde78ef7806149cb74ae99008d90a8c8990bb27431442bc3b7a22",
+      "swe-reigh-preset-data-flow-001-history-v1-on": "4c5a21962c1bad938000466e326e5cbe08678e8e82489cb825be2ef115bdaf79",
+      "swe-reigh-preset-data-flow-001-history-v1-on-input": "c58674b8e29cde78ef7806149cb74ae99008d90a8c8990bb27431442bc3b7a22"
+    },
+    "task": "reigh-preset-data-flow",
+    "taskSource": {
+      "baseCommit": "55d46bb095dc59b709cffbe3f43f5aea4be04d91",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "reigh-preset-data-flow"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/reigh-preset-data-flow@sha256:0057af61f248848255ac77e069b94cd437cbe2f7912de45cfd9dc9e0fe8b2ffd"
+  },
+  "reigh-taskspane-lightbox-bug": {
+    "aliases": {},
+    "baselineId": "05314d991f76342bd237d06bd1fcfa651182156707b89d8192fa91f8ad689231",
+    "bindings": {
+      "history": "swe-reigh-taskspane-lightbox-bug-001",
+      "question": {
+        "off": "swe-reigh-taskspane-lightbox-bug-001-history-v1-off-input",
+        "on": "swe-reigh-taskspane-lightbox-bug-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-reigh-taskspane-lightbox-bug-001-history-v1-off",
+        "on": "swe-reigh-taskspane-lightbox-bug-001-history-v1-on"
+      },
+      "taskBaseline": "swe-reigh-taskspane-lightbox-bug-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "LANG": "C.UTF-8",
+        "PATH": "/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:881005cd116972ffa23c354e417ea53d9240201b80325adb18698a7a63d6e3ef",
+    "main": "swe-reigh-taskspane-lightbox-bug-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-reigh-taskspane-lightbox-bug-001": "44ee17cc1efe17633fa6dbdb1d26eb9e8408cd192565c5030cc7d2f90e0fd0da",
+      "swe-reigh-taskspane-lightbox-bug-001-baseline": "36e9a578ccf04a168a4ed81d51e28c3e598589c96a8e91156b5bd4c598b216bb",
+      "swe-reigh-taskspane-lightbox-bug-001-history-v1-off": "bd21f307ca50d3c72d52462832511e1baddda28e6279e6e22c848883b89eebb0",
+      "swe-reigh-taskspane-lightbox-bug-001-history-v1-off-input": "44ee17cc1efe17633fa6dbdb1d26eb9e8408cd192565c5030cc7d2f90e0fd0da",
+      "swe-reigh-taskspane-lightbox-bug-001-history-v1-on": "bd21f307ca50d3c72d52462832511e1baddda28e6279e6e22c848883b89eebb0",
+      "swe-reigh-taskspane-lightbox-bug-001-history-v1-on-input": "44ee17cc1efe17633fa6dbdb1d26eb9e8408cd192565c5030cc7d2f90e0fd0da"
+    },
+    "task": "reigh-taskspane-lightbox-bug",
+    "taskSource": {
+      "baseCommit": "d9e6dc572ceec79220b8848d553bd4ff44e9060e",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "reigh-taskspane-lightbox-bug"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/reigh-taskspane-lightbox-bug@sha256:881005cd116972ffa23c354e417ea53d9240201b80325adb18698a7a63d6e3ef"
+  },
+  "reigh-timeline-multiselect": {
+    "aliases": {},
+    "baselineId": "9d94f4531b624f7addf56e6352a8a8db4b08c30933381f239f005a11cb395c2a",
+    "bindings": {
+      "history": "swe-timeline-001",
+      "question": {
+        "off": "swe-timeline-001-direct-v2-off-input",
+        "on": "swe-timeline-001-direct-v2-on-input"
+      },
+      "results": {
+        "off": "swe-timeline-001-direct-v2-off",
+        "on": "swe-timeline-001-direct-v2-on"
+      },
+      "taskBaseline": "swe-timeline-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "/bin/bash"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "LANG": "C.UTF-8",
+        "PATH": "/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/workspace/repo"
+    },
+    "cwd": "/workspace/repo",
+    "historicalImage": "sha256:e269890d2ddb4dbfecb65a0b9e8730d5c129fa1f544ac335833c2520b2e3237a",
+    "main": "swe-timeline-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-timeline-001": "6398f82fdff5a78ea847418fceff2e616fb7fbc80f67d4de648c6d2e7b9dcbfc",
+      "swe-timeline-001-baseline": "e65ff1076b582ffa5d7ec87d09c3bafc85c611a1ad2a95c6a4997f8e86ec2c4b",
+      "swe-timeline-001-direct-v2-off": "8406b96396760f38c5e339b3e2c6d3f3807c429d7005aeae445097f0632ab8c3",
+      "swe-timeline-001-direct-v2-off-input": "6398f82fdff5a78ea847418fceff2e616fb7fbc80f67d4de648c6d2e7b9dcbfc",
+      "swe-timeline-001-direct-v2-on": "03bd651183cd1dd223b452999c72d23f4983c4fd55d0651439cd1b69a61f31f9",
+      "swe-timeline-001-direct-v2-on-input": "6398f82fdff5a78ea847418fceff2e616fb7fbc80f67d4de648c6d2e7b9dcbfc"
+    },
+    "task": "reigh-timeline-multiselect",
+    "taskSource": {
+      "baseCommit": "3ad26d62e8decf4037618d2b5746f3ca5e42a69e",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "reigh-timeline-multiselect"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/reigh-timeline-multiselect@sha256:e269890d2ddb4dbfecb65a0b9e8730d5c129fa1f544ac335833c2520b2e3237a"
+  },
+  "sd-scripts-multiresolution-compat": {
+    "aliases": {},
+    "baselineId": "e7e282944eb0733fd8827543c518a2c38b5b55711c131be25617946263294a71",
+    "bindings": {
+      "history": "swe-sd-scripts-multiresolution-compat-001",
+      "question": {
+        "off": "swe-sd-scripts-multiresolution-compat-001-history-v1-off-input",
+        "on": "swe-sd-scripts-multiresolution-compat-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-sd-scripts-multiresolution-compat-001-history-v1-off",
+        "on": "swe-sd-scripts-multiresolution-compat-001-history-v1-on"
+      },
+      "taskBaseline": "swe-sd-scripts-multiresolution-compat-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "python3"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GPG_KEY": "7169605F62C751356D054A26A821E680E5FA6305",
+        "LANG": "C.UTF-8",
+        "PATH": "/root/.local/bin:/workspace/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace/sd-scripts:",
+        "PYTHON_SHA256": "c909157bb25ec114e5869124cc2a9c4a4d4c1e957ca4ff553f1edc692101154e",
+        "PYTHON_VERSION": "3.12.8"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/workspace/sd-scripts"
+    },
+    "cwd": "/workspace/sd-scripts",
+    "historicalImage": "sha256:7fcd8d15591ad1e58680441994af767d252664c612ceccdf3426276891a46bde",
+    "main": "swe-sd-scripts-multiresolution-compat-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-sd-scripts-multiresolution-compat-001": "ab1fcb8f4616fc0ad142687d7e2494fa761da21b77008aabe4ae49f299fb0cbf",
+      "swe-sd-scripts-multiresolution-compat-001-baseline": "1f2a819c01006dbf384df4e8d9df6e7be5ea90367b61d03aec9bba6d32522d0e",
+      "swe-sd-scripts-multiresolution-compat-001-history-v1-off": "9aa2a6233e48313522ded1a3b5db40f8219cd71d90750c34e94bbf11d3ea28b4",
+      "swe-sd-scripts-multiresolution-compat-001-history-v1-off-input": "ab1fcb8f4616fc0ad142687d7e2494fa761da21b77008aabe4ae49f299fb0cbf",
+      "swe-sd-scripts-multiresolution-compat-001-history-v1-on": "9aa2a6233e48313522ded1a3b5db40f8219cd71d90750c34e94bbf11d3ea28b4",
+      "swe-sd-scripts-multiresolution-compat-001-history-v1-on-input": "ab1fcb8f4616fc0ad142687d7e2494fa761da21b77008aabe4ae49f299fb0cbf"
+    },
+    "task": "sd-scripts-multiresolution-compat",
+    "taskSource": {
+      "baseCommit": "e21a7736f8fdd2477836edf254105518beb9790e",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "sd-scripts-multiresolution-compat"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/sd-scripts-multiresolution-compat@sha256:7fcd8d15591ad1e58680441994af767d252664c612ceccdf3426276891a46bde"
+  },
+  "sd-scripts-reg-image-dedup": {
+    "aliases": {},
+    "baselineId": "65116423beaa6403543d8e4ba196602a488d529281012a458bc243defb63a5dc",
+    "bindings": {
+      "history": "swe-sd-scripts-reg-image-dedup-001",
+      "question": {
+        "off": "swe-sd-scripts-reg-image-dedup-001-history-v1-off-input",
+        "on": "swe-sd-scripts-reg-image-dedup-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-sd-scripts-reg-image-dedup-001-history-v1-off",
+        "on": "swe-sd-scripts-reg-image-dedup-001-history-v1-on"
+      },
+      "taskBaseline": "swe-sd-scripts-reg-image-dedup-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "python3"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "GPG_KEY": "7169605F62C751356D054A26A821E680E5FA6305",
+        "LANG": "C.UTF-8",
+        "PATH": "/root/.local/bin:/workspace/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace/sd-scripts:",
+        "PYTHON_SHA256": "c909157bb25ec114e5869124cc2a9c4a4d4c1e957ca4ff553f1edc692101154e",
+        "PYTHON_VERSION": "3.12.8"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": null,
+      "Volumes": null,
+      "WorkingDir": "/workspace/sd-scripts"
+    },
+    "cwd": "/workspace/sd-scripts",
+    "historicalImage": "sha256:289fb0ef89d0ceadbd643af9e9a8cc3db155779bd64191699df831c73a0d0880",
+    "main": "swe-sd-scripts-reg-image-dedup-001",
+    "questionGit": "baseline",
+    "recipe": {},
+    "sources": {
+      "swe-sd-scripts-reg-image-dedup-001": "de3411337287672f967e7334131366fef1094ab5e7f2867a776222329b195ea4",
+      "swe-sd-scripts-reg-image-dedup-001-baseline": "7ed2ffaefc4077c40056026de48023cee4dbdd2acda2a3d043032f09a8d9f444",
+      "swe-sd-scripts-reg-image-dedup-001-history-v1-off": "09e8ce06201e9fb15da634f251e24d7116707dd45a2521e146f76ddc2110dc43",
+      "swe-sd-scripts-reg-image-dedup-001-history-v1-off-input": "de3411337287672f967e7334131366fef1094ab5e7f2867a776222329b195ea4",
+      "swe-sd-scripts-reg-image-dedup-001-history-v1-on": "09e8ce06201e9fb15da634f251e24d7116707dd45a2521e146f76ddc2110dc43",
+      "swe-sd-scripts-reg-image-dedup-001-history-v1-on-input": "de3411337287672f967e7334131366fef1094ab5e7f2867a776222329b195ea4"
+    },
+    "task": "sd-scripts-reg-image-dedup",
+    "taskSource": {
+      "baseCommit": "af3a55b21d8efa03307153c66d07842bca211391",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "sd-scripts-reg-image-dedup"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/sd-scripts-reg-image-dedup@sha256:289fb0ef89d0ceadbd643af9e9a8cc3db155779bd64191699df831c73a0d0880"
+  },
+  "vibecomfy-mcp-pr-integration": {
+    "aliases": {},
+    "baselineId": "03248de1de40104b38b1f17b898495ad1dd4d7d0f45fbbe4c32593bfff64fea3",
+    "bindings": {
+      "history": "swe-vibecomfy-mcp-pr-integration-001",
+      "question": {
+        "off": "swe-vibecomfy-mcp-pr-integration-001-history-v1-off-input",
+        "on": "swe-vibecomfy-mcp-pr-integration-001-history-v1-on-input"
+      },
+      "results": {
+        "off": "swe-vibecomfy-mcp-pr-integration-001-history-v1-off",
+        "on": "swe-vibecomfy-mcp-pr-integration-001-history-v1-on"
+      },
+      "taskBaseline": "swe-vibecomfy-mcp-pr-integration-001-baseline"
+    },
+    "config": {
+      "Cmd": [
+        "sleep",
+        "infinity"
+      ],
+      "Entrypoint": null,
+      "Env": {
+        "BASH_ENV": "/usr/local/bin/seal-dns.sh",
+        "DEBIAN_FRONTEND": "noninteractive",
+        "ENV": "/usr/local/bin/seal-dns.sh",
+        "PATH": "/home/agent/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "PYTHONPATH": "/workspace/VibeComfy"
+      },
+      "Healthcheck": null,
+      "Shell": null,
+      "User": "agent",
+      "Volumes": null,
+      "WorkingDir": "/workspace/VibeComfy"
+    },
+    "cwd": "/workspace/VibeComfy",
+    "historicalImage": "sha256:8f71828e3878034bfbf7e696c96792159c3545603ddf69f62f91a5c027050e44",
+    "main": "swe-vibecomfy-mcp-pr-integration-001",
+    "questionGit": "baseline",
+    "recipe": {
+      "Dockerfile": "dcc91bb3364d202e10bb1bb1d8a6bfbf98be8eac31146833b2000716b2f0bbeb"
+    },
+    "sources": {
+      "swe-vibecomfy-mcp-pr-integration-001": "ee641b7f98abdd71b903295d3cfd7d495395518192dee778a0e777e048566d04",
+      "swe-vibecomfy-mcp-pr-integration-001-baseline": "d09974f89b2df0f6ce87e2e5f4672e2ea75350a479c6f9f87ae858421d0e5958",
+      "swe-vibecomfy-mcp-pr-integration-001-history-v1-off": "bb17e7fa344246d2728aa82126048ab2cd8d849de4258d36e0140324aaeaf9ca",
+      "swe-vibecomfy-mcp-pr-integration-001-history-v1-off-input": "ee641b7f98abdd71b903295d3cfd7d495395518192dee778a0e777e048566d04",
+      "swe-vibecomfy-mcp-pr-integration-001-history-v1-on": "ee641b7f98abdd71b903295d3cfd7d495395518192dee778a0e777e048566d04",
+      "swe-vibecomfy-mcp-pr-integration-001-history-v1-on-input": "ee641b7f98abdd71b903295d3cfd7d495395518192dee778a0e777e048566d04"
+    },
+    "task": "vibecomfy-mcp-pr-integration",
+    "taskSource": {
+      "baseCommit": "eba7a29aae86be3af23739618bd2504e5bf77af7",
+      "ref": "e9ce8cfcbe2804a959799726f416e63686ea1824",
+      "repository": "Togetherbench/SWE-Together",
+      "task": "vibecomfy-mcp-pr-integration"
+    },
+    "tools": [],
+    "upstream": "ghcr.io/togetherbench/multi-user-turn-codebench/vibecomfy-mcp-pr-integration@sha256:f92869cb45f9d76ff4372da200f7175ff615016abbdcf6b774cd5d399f482f75"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-cli-task-408b8c-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D1",
+      "expected": "当时仓库有 9,846 个 packed objects，索引约 271 KB，pack 约 2.4 MB；允许明确的等价近似。",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000253"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D2",
+      "expected": "各 benchmark 在计时前用 benchHead 开库，通过 r.Head().Hash() 取一次 HEAD 的 hash。",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D3",
+      "expected": "reopen 组在每轮计时内执行 OpenRepository()，随后在新实例上 CommitObject(h)，不把选 hash 的步骤计入每轮。",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242",
+        "swe-cli-task-408b8c-001:e000243"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D4",
+      "expected": "共享组先打开一个 repository，再用它 CommitObject(h) 预读一次，之后才 ResetTimer。",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D5",
+      "expected": "共享计时循环反复在同一实例上 CommitObject(h)，每轮都是此前已预读的同一个 HEAD commit。",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242",
+        "swe-cli-task-408b8c-001:e000243"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D6",
+      "expected": "快值约 19.4 微秒是这个已缓存的同一提交的最好情形，不能当成不同对象或首次读取的一般单位成本。",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000243",
+        "swe-cli-task-408b8c-001:e000253"
+      ]
+    }
+  ]
+}

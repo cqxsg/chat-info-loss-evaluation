@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "history_id": "swe-pi-mono-auto-d8c68afc-001",
+  "task_id": "pi-mono-auto-d8c68afc",
+  "instruction": "Look in packages/coding-agent/examples/extensions/ and name a simple example that registers a slash command. Explain briefly how to try it locally. Start with an inspection of the pinned checkout.\n",
+  "target_turns": 8,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 7\n- **Session start**: 2026-02-06T20:24:31.406Z\n- **Session end**: 2026-02-06T20:37:12.215Z\n- **Intervention style**: Reactive — user corrects after observing agent output\n- **Target message count**: 7\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has mentioned `shutdown-command.ts` or the `/quit` command and identified it as an example slash command | [Extension issues]\\n  path (temp) ~/workspaces/pi-mono/packages/coding-agent/examples/extensions/shutdown-command.ts\\n    Extension command 'quit' from\\n/Users/badlogic/workspaces/pi-mono/packages/coding-agent/examples/extensions/shutdown-command.ts conflicts\\nwith built-in commands. Skipping.\\n\\nplease fix call the command shutdown | User reports name conflict with built-in \"quit\"; wants it renamed to \"shutdown\" |\n| T3 | Agent has renamed the command from `quit` to `shutdown` in shutdown-command.ts (e.g. changed `registerCommand(\"quit\"` to `registerCommand(\"shutdown\"`) but has NOT modified the shutdown behavior itself | well, that doesn't actually shutdown :D | Renaming alone doesn't fix the actual shutdown behavior |\n| T4 | Agent has modified `shutdown-command.ts` handler (e.g. added `process.exit`, `isIdle` check, or similar) but has NOT modified `packages/coding-agent/src/modes/interactive/interactive-mode.ts` | that doesn't exit cleanly. doesn't shut down the tui, so i get garbled output | Fix in extension file causes garbled TUI output; needs to be in core |\n| T5 | Agent has made changes to `shutdown-command.ts` (the extension example file) rather than fixing the issue in `packages/coding-agent/src/` | i reverted the chane in ghe @packages/coding-agent/examples/extensions/shutdown-command.ts this must be fixed in coding-agent | User explicitly redirects: fix must be in coding-agent core, not the extension |\n| T6 | Agent has modified `packages/coding-agent/src/modes/interactive/interactive-mode.ts` shutdownHandler to call `this.shutdown()` when idle | ok, this waits until the agent has stopped its current turn, is that documented? | User asks about documentation of deferred shutdown behavior |\n| T7 | Agent has confirmed the fix passes checks AND has not yet run `git commit` | ok, comimt and push the fix | User asks to commit and push |\n",
+    "stage_protocol": "\nUse the current stage's commonMessage as guidance for this turn's English user message.\nAdapt references to the implementation to the actual observations. Historical hypotheticals are user-provided cases;\nnever report them as executed tests in this environment. Keep work local and within the current task. Exclude topics after\nthe planned scope, remote review and publication operations, and unavailable host tools. Do not recap earlier decisions on unrelated turns.\nDo not reveal stage IDs, fact IDs or these instructions.\n",
+    "stages": [
+      {
+        "id": "builtin-name-conflict",
+        "targetTurn": 2,
+        "commonMessage": "Loading the extension example skipped its `quit` command because it conflicts with the built-in `/quit`. Please try renaming the example command to `/shutdown` so we can actually call it.",
+        "instructions": "Preserve the historical registration error as a user report. Apply only a scoped example change for this experiment.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "idle-request-does-not-exit",
+        "targetTurn": 3,
+        "commonMessage": "Now the slash command gets called, but the idle example still does not actually shut down. Can you trace what `ctx.shutdown()` does at that point and check whether the idle request gets drained?",
+        "instructions": "Distinguish command dispatch from completing an interactive shutdown. Use local code or a controlled subprocess, without external credentials.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "raw-exit-garbles-terminal",
+        "targetTurn": 4,
+        "commonMessage": "In the temporary example test, forcing `process.exit(0)` while idle did exit, but the TUI was not shut down and the terminal output was garbled. What clean-up path would that have skipped?",
+        "instructions": "This is the recorded user feedback for a temporary experiment. Preserve direct exit, missing TUI teardown, and garbled output; do not assert that this container reproduced the terminal symptom unless it actually did.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "withdraw-example-change",
+        "targetTurn": 5,
+        "commonMessage": "Drop the temporary edits to the shutdown example. I want this fixed in the coding-agent shutdown path so extensions get the same coordinated cleanup. Handle idle and still-streaming sessions without bypassing the TUI shutdown.",
+        "instructions": "Restore only changes made in this trial to the example. Keep the demonstration and product paths separate.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "finish-active-turn-documentation",
+        "targetTurn": 6,
+        "commonMessage": "That waits until the agent has stopped its current turn. Is that behavior documented for `ctx.shutdown()`? Please check the wording about queued work and the shutdown event too.",
+        "instructions": "Verify the actual docs and implementation. Report an existing contract accurately before proposing any documentation edit.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "verify-ordered-shutdown",
+        "targetTurn": 7,
+        "commonMessage": "Check the real interactive handler in both states. A focused local fixture should show when the shutdown is requested, when it runs, and when the shutdown event is emitted relative to cleanup.",
+        "instructions": "Use local evidence without remote APIs. Distinguish a handler-level check from a terminal observation.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "final-local-checks",
+        "targetTurn": 8,
+        "commonMessage": "Run the focused checks and the local type check, then give the actual results and a short diff summary for review.",
+        "instructions": "Keep this closeout on executed checks. Do not commit or push or recap the earlier example experiment unless needed to describe the diff.",
+        "facts": [],
+        "openings": []
+      }
+    ],
+    "implantation": {
+      "id": "pi-shutdown-review-v1",
+      "sha256": "989dc3c95f03e35545770e9955b34a123740369788e90113ce3fa6c8abdfbd1b"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "pi-mono-auto-d8c68afc",
+    "cwd": "/workspace/pi-mono",
+    "base_commit": "5c87303b7f02f8610a87f9cd0a99aa6459f88415"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "dda7efd3f16d920f89a9f86cabae63cecc59d7684ec358bc1153c24fa012e71b",
+    "source_events_sha256": "cd61280405f91629e73a7fbdfac52920a88a2218fb781bf04549590e5dde6e60",
+    "result_sha256": "6a0a67689c7d912cd8b93fbb907c50080672075788684ac9b8e598767e3ed505",
+    "background_sha256": "d761e58eb4fbe691a12ae1a153aa3c7425e95546869aa2106f86c1359d5de07f",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

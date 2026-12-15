@@ -1,0 +1,49 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-lock-code-manager-fix-7c955a-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D1",
+      "expected": "助手举过尚处于 not_running、配置项已装好又在正式启动前卸载的反例，此时监听器仍活着。",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000228"
+      ]
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D2",
+      "expected": "测试或模拟能把状态设为 running 而从未派发 started 事件。",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000228"
+      ]
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D3",
+      "expected": "用户追问还没达到 running 就先关机，因此开始事件没有派发，并区分是否显式卸载。",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000235",
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ]
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D4",
+      "expected": "显式卸载时成功注销了活监听器，但 started 仍为 false，此刻它表达是否触发过，已不能单独说明是否注册。",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ]
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D5",
+      "expected": "配置项即将离开，登记的卸载回调只处理一次，所以这一差异在所讨论的路径可接受。",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ]
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D6",
+      "expected": "给出的两个可选写法是卸载时也置标记为已处理，或让注销句柄可为空并在两条处理路径清空。",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ]
+    }
+  ]
+}

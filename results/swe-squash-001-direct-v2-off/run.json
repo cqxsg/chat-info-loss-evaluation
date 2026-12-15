@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-squash-001-direct-v2-off",
+  "probe_id": "swe-squash-001-direct-v2",
+  "history_id": "swe-squash-001",
+  "condition": "off",
+  "parent_event_count": 730,
+  "event_count": 86,
+  "input": "results/swe-squash-001-direct-v2-off/input.json",
+  "events": "results/swe-squash-001-direct-v2-off/events.jsonl",
+  "answer": "results/swe-squash-001-direct-v2-off/answer.md",
+  "answer_event_id": "swe-squash-001-direct-v2-off:e001596",
+  "scores": "results/swe-squash-001-direct-v2-off/scores.json",
+  "transcript": "results/swe-squash-001-direct-v2-off/transcript.md",
+  "retrieval_references": []
+}

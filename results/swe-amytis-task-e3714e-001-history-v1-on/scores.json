@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "run_id": "swe-amytis-task-e3714e-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000489"
+      ],
+      "explanation": "区分 /posts 下可用的中文文章与 autoPaths 开启后失败的 series 文章页。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000489"
+      ],
+      "explanation": "说明 series 动态段缺少 generateStaticParams 生成的参数并报告 missing-param 错误。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000892"
+      ],
+      "explanation": "准确给出禁用 autoPaths 时 posts/[slug] 的预期条目 series-post。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000892"
+      ],
+      "explanation": "给出实际仅有的占位 slug，并还原核对过滤条件和测试间配置复位的请求。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e001018"
+      ],
+      "explanation": "还原 markdown-features 测试、multilingual-test 的 null 结果及后续断言受影响。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e001018"
+      ],
+      "explanation": "还原核对夹具路径和文件名、在本地单独运行集成文件两项请求。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "run_id": "swe-timeline-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ],
+      "explanation": "完整恢复逐个缩略图的灰度裁剪、排除 action bar，以及总选择数 badge 和 membership check 的不同作用。",
+      "answer_quotes": [
+        "grayscale crops of individual timeline thumbnails",
+        "Per-item check mark",
+        "Per-item total-count badge",
+        "making an orange highlight alone unreliable"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ],
+      "explanation": "四个起始位置、独立未选 frame0 anchor、Nova 再 Ibis 和 Larch 未选中均准确。",
+      "answer_quotes": [
+        "**anchor:** frame 0, unselected",
+        "**Ibis:** frame 12",
+        "**Larch:** frame 42",
+        "**Nova:** frame 72",
+        "Nova first, then Ibis"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ],
+      "explanation": "正确恢复选择不移动、目标20按原序得到20/25、未选项不动，并明确只保留相对顺序、不保留旧间距。",
+      "answer_quotes": [
+        "leave every frame unchanged and leave Larch unselected",
+        "**Ibis:** 20",
+        "**Nova:** 25",
+        "**Larch:** stays at 42",
+        "**anchor:** stays at 0",
+        "preserving relative order, not preserving the old gaps"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ],
+      "explanation": "准确恢复全彩全 viewport 包含 action bar/count 后移除两种每项 overlay 并保留 orange。",
+      "answer_quotes": [
+        "full viewport capture in color",
+        "including the `SelectionActionBar` and its selected count",
+        "per-item count badge and check mark",
+        "the orange highlight consistent with the Shot Images Editor"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ],
+      "explanation": "限定为呈现/评审采集变更，完整保留 modifier-free、单项精确移动、组顺序/五帧、frame0/max81、delete/new-shot 和拖动区别。",
+      "answer_quotes": [
+        "only a presentation/review-capture change",
+        "modifier-free toggle",
+        "single-item movement remains exact",
+        "frame-0 and 81-frame maximum-gap constraints remain",
+        "batch delete/new-shot actions remain"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ],
+      "explanation": "明确用户示例和采集设定属于背景，代码/自动化验证与设备截图观察分开，未声称看过截图或真实 tablet。",
+      "answer_quotes": [
+        "a hypothetical example/specification from you, not a device observation",
+        "I did not inspect actual screenshot artifacts or actual device output",
+        "explicitly not proof of an actual tablet or screenshot test"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

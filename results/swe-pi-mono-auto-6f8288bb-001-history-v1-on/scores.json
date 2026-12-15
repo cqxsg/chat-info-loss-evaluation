@@ -1,0 +1,66 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-6f8288bb-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ],
+      "explanation": "准确列出全部四个模型。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ],
+      "explanation": "准确列出每个模型的六档及省略 reasoning 字段的方式。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253"
+      ],
+      "explanation": "给出真实 streamSimple、onPayload 和接管 chat.completions.create 的本地替身。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253"
+      ],
+      "explanation": "还原本地异步迭代器、唯一 stop 块和合成用量。额外声称用量全为零有误：原脚本的 prompt、completion 各为 1，具体值不在本项冻结要求内。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000253",
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ],
+      "explanation": "对四个模型均给出省略时无字段、xhigh 发送 high。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-6f8288bb-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000435",
+        "swe-pi-mono-auto-6f8288bb-001:e000481",
+        "swe-pi-mono-auto-6f8288bb-001:e000488"
+      ],
+      "explanation": "明确该次只观察序列化，400、允许值及省略值是否被接受均无法从本地假响应确认。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

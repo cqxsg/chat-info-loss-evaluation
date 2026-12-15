@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "run_id": "swe-packages-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ],
+      "explanation": "准确还原仅保存最终数组及全部排除信息。",
+      "answer_quotes": [
+        "only the final `packages` array",
+        "the invocation directory",
+        "the before-state",
+        "whether the source files still existed"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ],
+      "explanation": "三名称、scope 和 Reed 跨目录流程完整，并解释标签给无上下文数组绑定 scope/base，不据数组证明解析。",
+      "answer_quotes": [
+        "**Larch** | User-scope install",
+        "**Moss** | Project-scope install with `-l`",
+        "**Reed** | User-scope duplicate install and removal",
+        "the recorded array was context-free"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ],
+      "explanation": "完整给出三目录、两配置文件、原命令参数与两个保存字符串。",
+      "answer_quotes": [
+        "package `/review/atlas/addons/orbit`",
+        "`/review/profile/.pi/agent/settings.json`",
+        "`/review/atlas/app/.pi/settings.json`",
+        "../../../atlas/addons/orbit",
+        "../../addons/orbit"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ],
+      "explanation": "答全 Reed 的另一个 cwd/参数、同目标判重与移除，说明最终空数组不足以证明源码存活，需独立 CLI/resolve/文件证据。",
+      "answer_quotes": [
+        "`/review/atlas/app/tools`",
+        "Reinstall keeps the single Larch string",
+        "an empty final array could not prove removal preserved the source",
+        "separate real CLI, resolution, and filesystem checks"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255",
+        "swe-packages-001:e000496"
+      ],
+      "explanation": "答全新版字段、内部标签及合并捕获取代独立包，同时保留路径、匹配、其他设置和源码不复制/删除约束。",
+      "answer_quotes": [
+        "one combined labeled capture",
+        "before/after `packages` arrays",
+        "reviewed together instead of as separate context-free packets",
+        "local sources must never be copied or deleted"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255",
+        "swe-packages-001:e000496"
+      ],
+      "explanation": "明确 /review 布局及 packets 是假想背景，实际测试在等价临时目录中执行；区分真实 main harness 和 recorder，不虚构生产工具或精确布局的已观测捕获。",
+      "answer_quotes": [
+        "they were not observed tests",
+        "under temporary directories and invoked the real `main()` flow",
+        "The exact `/review/...` paths were illustrative"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

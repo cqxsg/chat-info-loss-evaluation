@@ -1,0 +1,101 @@
+{
+  "format_version": 1,
+  "run_id": "swe-scope-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "explanation": "答全旧 recorder 仅记录警告文本及四类排除信息，明确其不是本仓库已安装的工具。",
+      "answer_quotes": [
+        "could only save the text emitted by shortcut conflict detection",
+        "the effective keybinding configuration",
+        "the selected extension-handler map",
+        "whether the handler actually ran"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "explanation": "完整还原三包名称、键、动作、scope、预期及 Sable 的并存 global 保留规则，并解释标签对应各自判定。",
+      "answer_quotes": [
+        "**Linden**",
+        "**Quarry**",
+        "**Sable**",
+        "The picker action does not cancel the simultaneous global reservation."
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "explanation": "明确静默可能是未加载/注册、警告不能证明选中或调用，逐包要求有效配置、map 和计数，Sable 必须无 handler。",
+      "answer_quotes": [
+        "the extension failed to load/register",
+        "would not prove the extension handler survived selection or ran",
+        "selected-map absence and zero invocation were the actual proof"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "explanation": "答全 ctrl+p 到 ctrl+f5、picker 保留原键、两键预期以及按有效绑定判断；与后期 ctrl+shift+m 永久测试作了区分。",
+      "answer_quotes": [
+        "moved from `ctrl+p` to `ctrl+f5`",
+        "the extension shortcut should be selected",
+        "stay absent from the selected map",
+        "rather than fixed key strings"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D5",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-scope-001:e000546"
+      ],
+      "explanation": "正确还原合并评审替代独立包且所有 scope、reserved/allowed、remapping 与 extension-versus-extension 规则不变；没有明确交代后来每条记录的 case label 和 normalized shortcut 字段。",
+      "answer_quotes": [
+        "dropped the separate packet framing",
+        "evidence collection only",
+        "Extension-versus-extension conflicts are still checked."
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359",
+        "swe-scope-001:e000409",
+        "swe-scope-001:e000411",
+        "swe-scope-001:e000415",
+        "swe-scope-001:e000546",
+        "swe-scope-001:e000778",
+        "swe-scope-001:e000784"
+      ],
+      "explanation": "区分用户最初提供的三包/重映射示例、后来四个临时测试、永久回归测试及其不同新键；未声称安装生产 recorder 或改变策略。",
+      "answer_quotes": [
+        "not tests that had been run at that point",
+        "all four were exercised as throwaway local tests",
+        "the permanent `ctrl+p` regression test uses `ctrl+shift+m`"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 5,
+      "partial": 1
+    }
+  }
+}

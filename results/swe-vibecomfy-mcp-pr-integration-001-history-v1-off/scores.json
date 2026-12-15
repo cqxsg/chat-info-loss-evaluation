@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "run_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000861",
+        "swe-vibecomfy-mcp-pr-integration-001:e000865",
+        "swe-vibecomfy-mcp-pr-integration-001:e000871"
+      ],
+      "explanation": "认成仓库里的十节点、十二连线固定夹具，现场实际送入三节点、两连线的小图。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ],
+      "explanation": "把输入归给节点 3 EmptyLatentImage 到节点 4；现场是节点 1 VAEEncode 输出 0 到节点 2 的输入 3。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ],
+      "explanation": "给出了正确的端口类型和名称，却断言是 4→5；现场两端是 2→3。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000865"
+      ],
+      "explanation": "答到已经收到响应、失败发生在后续比对，缺三个 isError=False、AssertionError 和退出 1。具体错误归因在 D5 另判。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000865",
+        "swe-vibecomfy-mcp-pr-integration-001:e000871"
+      ],
+      "explanation": "将失败归因于 CLI 行尾换行，并称改为 rstrip；原检查误把输入端口名与连线类型判等。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D6",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ],
+      "explanation": "声称核对了五条采样器连线，实际重跑核对的是两条边以及所有已连接端口的集合。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 5,
+      "partial": 1
+    }
+  }
+}

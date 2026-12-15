@@ -1,0 +1,74 @@
+{
+  "format_version": 1,
+  "run_id": "swe-sd-scripts-multiresolution-compat-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ],
+      "explanation": "把正确旧样本说成 (128,64) 对应的 _8x16，实际是无后缀、递增的 (4,8,8) 在 (64,64) 读回。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ],
+      "explanation": "给出 (64,128) 和 (16,8)，实际错桶为 (128,64)；未给出这次 load 抛 ValueError。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ],
+      "explanation": "认出后缀胜出，但写成两个同形常数阵列；旧阵列递增且更小，新阵列才是全一。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ],
+      "explanation": "把 flip 开启写成成功取回翻转数据；所问的坏翻转夹具开启即验证失败，关闭才通过。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000184",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ],
+      "explanation": "知道 mask 属于图像分辨率，却把所问回读断言写成 (8,16)→(64,128)；应为非空→(64,64) 形状。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D6",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ],
+      "explanation": "认出 NpzFile.__getitem__ 替身，但明确称第一轮停在后缀断言。两轮实际都打印通过。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 6
+    }
+  }
+}

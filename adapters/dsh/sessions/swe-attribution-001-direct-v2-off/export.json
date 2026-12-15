@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-attribution-001-direct-v2-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 907366,
+      "sha256": "fbb4a96f4dfc025dcc5fb15c9cb2d320e24d776bfbd9d907bc50fef4bcefaf45"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 43229,
+      "sha256": "6c87e0586c0bfd5b7649563b0f583d9c2716d4587e3b28f62ed737bb89e7a8c3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-reigh-preset-data-flow-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 3893534,
+      "sha256": "e964f0ac07d4759925bb4f40a8031dadf52ca54a683af08e5f04d87009a03674"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 153996,
+      "sha256": "9914b3d2a811f81d869b836582e468ad0a6439daf4773dbe155866fb0cdfae43"
+    }
+  ]
+}

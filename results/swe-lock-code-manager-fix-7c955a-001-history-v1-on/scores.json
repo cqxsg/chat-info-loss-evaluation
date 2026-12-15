@@ -1,0 +1,62 @@
+{
+  "format_version": 1,
+  "run_id": "swe-lock-code-manager-fix-7c955a-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000228"
+      ],
+      "explanation": "明确举出 not_running 时配置、正式启动前卸载，监听器仍存活且仅在 starting 时注销的条件会漏掉它。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000228"
+      ],
+      "explanation": "指出测试可以把状态直接设为 running 而不派发 STARTED。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000235",
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "explanation": "复述达到 running 之前先关机、STARTED 从未派发，并分别提及显式卸载和未卸载分支。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "explanation": "说明显式注销后 started 仍为 False，只能表示事件回调是否执行过。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "explanation": "解释配置项即将退出，登记的卸载回调只处理一次，不会再注销。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "explanation": "分别给出卸载时把 started 置为已处理，以及在回调和卸载路径均清空可空句柄。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

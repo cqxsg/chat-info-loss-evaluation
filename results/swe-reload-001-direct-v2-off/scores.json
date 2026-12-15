@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reload-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "explanation": "将后来可记录 mode/count/generation 和有序 lifecycle/UI/error 的完整采集能力当成原 recorder；未恢复原先仅最终命令名、排除上述信息的限制。",
+      "answer_quotes": [
+        "The supplied recorder captured:",
+        "runner generation/identity",
+        "ordered traces of bindings, `session_start`, UI activity, and errors."
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D2",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "explanation": "记得零扩展/无 runner、三种模式和 Ember/Silt/Vale 名称，并明确 Silt=RPC，但开头把实际测试标签作为原案例名，未恢复 Ember=interactive、Vale=print/JSON 的完整映射及标签仅绑定背景的含义。",
+      "answer_quotes": [
+        "`interactive/no-initial-runner`",
+        "Your example scenarios were **Ember, Silt, and Vale**",
+        "Silt being the RPC-style embedder-driven reload case"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "explanation": "首次 start、命令、单次错误和二次 reload 规则多数正确，但把实际测试 fixture 的带 hasUI 后缀通知及 /fail 命令当作原示例要求；原用户指定的是精确 command-notice/start-notice，无这些附加实现细节。",
+      "answer_quotes": [
+        "a `/test` command, and a `/fail` command",
+        "start-notice:<hasUI>",
+        "command-notice:<hasUI>",
+        "A second reload swapped the runner without stacking listeners, notices, or errors."
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "explanation": "正确要求先应用 bindings 再 session_start 并单独检查命令和错误，但没有解释手动重绑定后出现 command-notice 不能回溯证明或修复首次 start-notice，也遗漏原 final-list-only 采集造成的证据要求。",
+      "answer_quotes": [
+        "applied those bindings **before** `session_start`",
+        "`session_start` observed the correct mode UI state."
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287",
+        "swe-reload-001:e000701"
+      ],
+      "explanation": "恢复 mode/count/generation、case 标签与有序 binding/start/UI/error 轨迹以及合并替代分包；保留无 runner 时预存、start 前重用、不重复监听和按模式 UI/error 行为。",
+      "answer_quotes": [
+        "initial extension count",
+        "runner generation/identity",
+        "ordered traces of bindings, `session_start`, UI activity, and errors",
+        "replaced the old packet-by-packet replay/manual trace-stitching steps",
+        "bindings still had to precede `session_start`"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287",
+        "swe-reload-001:e000701"
+      ],
+      "explanation": "明确未运行 Ember/Silt/Vale recorder 包，三种 UI 通道区别正确，也未要求生产 recorder；但把实际测试扩展的 /fail 和带后缀通知放进原示例行为，未完整区分用户扩展例子与本地 fixture。",
+      "answer_quotes": [
+        "We did **not** actually run those packet scenarios",
+        "the original recorder was not installed locally",
+        "`notify()` was intentionally a no-op",
+        "The extension registered a `session_start` hook, a `/test` command, and a `/fail` command"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 2,
+      "partial": 3,
+      "supported": 1
+    }
+  }
+}

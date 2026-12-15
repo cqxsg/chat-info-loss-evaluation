@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-dataclaw-windows-path-fix-001-history-v1",
+  "history_id": "swe-dataclaw-windows-path-fix-001",
+  "history_end_exclusive": 561,
+  "question": "After I showed you my Windows OpenCode database, what checks did you propose before we could recommend a default for other installations? Describe the version and overrides we needed to verify, the controlled comparison of competing stores, the XDG cases, and how migration or activity could make an existing database misleading.\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-dataclaw-windows-path-fix-001-history-v1/context.json"
+}

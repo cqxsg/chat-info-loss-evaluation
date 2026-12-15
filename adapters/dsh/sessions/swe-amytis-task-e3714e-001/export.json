@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-amytis-task-e3714e-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 3166034,
+      "sha256": "7550345f5c92e53a9194a0db974d532a0916c741386b8c820580032744c5b287"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 125405,
+      "sha256": "c65f986db700ff6ca57b31daf5dd760862f52a41a32621413890c8579adaee00"
+    }
+  ]
+}

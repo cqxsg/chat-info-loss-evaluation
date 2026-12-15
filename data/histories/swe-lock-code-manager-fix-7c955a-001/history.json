@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-lock-code-manager-fix-7c955a-001",
+  "event_count": 316,
+  "events": "data/histories/swe-lock-code-manager-fix-7c955a-001/events.jsonl",
+  "transcript": "views/swe-lock-code-manager-fix-7c955a-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

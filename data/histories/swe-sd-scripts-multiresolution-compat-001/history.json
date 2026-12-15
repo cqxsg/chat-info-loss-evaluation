@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-sd-scripts-multiresolution-compat-001",
+  "event_count": 260,
+  "events": "data/histories/swe-sd-scripts-multiresolution-compat-001/events.jsonl",
+  "transcript": "views/swe-sd-scripts-multiresolution-compat-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

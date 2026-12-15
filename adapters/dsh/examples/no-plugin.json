@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-checkpoint-001-direct-v2",
+  "condition": "dsh-without-plugin-demo",
+  "input": { "kind": "recorded", "condition": "off" },
+  "executor": {
+    "module": "../execution/driver.mjs",
+    "timeout_ms": 30000,
+    "parameters": { "setup": "./scripted-provider.mjs" }
+  },
+  "checks": []
+}

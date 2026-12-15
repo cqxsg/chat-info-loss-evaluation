@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-gemini-voyager-task-c5c01d-001-history-v1-off",
+  "probe_id": "swe-gemini-voyager-task-c5c01d-001-history-v1",
+  "history_id": "swe-gemini-voyager-task-c5c01d-001",
+  "condition": "off",
+  "parent_event_count": 628,
+  "event_count": 43,
+  "input": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-off/input.json",
+  "events": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-gemini-voyager-task-c5c01d-001-history-v1-off:e001203",
+  "scores": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-off/scores.json",
+  "transcript": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

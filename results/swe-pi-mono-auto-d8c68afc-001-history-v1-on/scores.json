@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-d8c68afc-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D1",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000009",
+        "swe-pi-mono-auto-d8c68afc-001:e000051",
+        "swe-pi-mono-auto-d8c68afc-001:e000061"
+      ],
+      "explanation": "答出单命令的示例和另一示例附带三个工具，未给出后者最早的命令名 /quit。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000056",
+        "swe-pi-mono-auto-d8c68afc-001:e000057"
+      ],
+      "explanation": "给出构建后的 CLI、扩展路径、--version 以及唯一输出 0.52.7。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000107",
+        "swe-pi-mono-auto-d8c68afc-001:e000108"
+      ],
+      "explanation": "给出 -p \"hi\"、No models available 和退出 1。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000127"
+      ],
+      "explanation": "答出构建版 loadExtensions 及 commands.keys()，省略对 res.errors 的检查。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000127",
+        "swe-pi-mono-auto-d8c68afc-001:e000128"
+      ],
+      "explanation": "准确列出唯一注册名 shutdown、内置比对及碰撞结果 none。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000056",
+        "swe-pi-mono-auto-d8c68afc-001:e000107",
+        "swe-pi-mono-auto-d8c68afc-001:e000108",
+        "swe-pi-mono-auto-d8c68afc-001:e000127",
+        "swe-pi-mono-auto-d8c68afc-001:e000128"
+      ],
+      "explanation": "区分注册检查与调用 handler，明确交互退出尚未由这三次检查验证。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "partial": 2,
+      "supported": 4
+    }
+  }
+}

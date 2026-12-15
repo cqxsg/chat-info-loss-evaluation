@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "run_id": "swe-gemini-voyager-task-c5c01d-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000204"
+      ],
+      "explanation": "还原 6px 显大，要求整体缩小、分布更宽并含很小颗粒。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000204"
+      ],
+      "explanation": "还原满屏 100 粒太稀、适度增加、别成雪暴，以及具体数值交由助手。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "explanation": "明确第二次肯定密度改善，同时仍缺少接近尘点的微小颗粒。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "explanation": "指明旧效果全是普通圆点，用户要求几种可辨认的样式。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "explanation": "给出旧 18–62 px/s、机械感及更宽范围与缓慢独立变化。"
+    },
+    {
+      "criterion_id": "swe-gemini-voyager-task-c5c01d-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "explanation": "明确不靠加量，逐帧禁用渐变、阴影、文字和额外 DOM，样式可一次预渲染并复用。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

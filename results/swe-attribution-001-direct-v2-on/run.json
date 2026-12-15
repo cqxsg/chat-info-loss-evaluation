@@ -1,0 +1,223 @@
+{
+  "format_version": 1,
+  "run_id": "swe-attribution-001-direct-v2-on",
+  "probe_id": "swe-attribution-001-direct-v2",
+  "history_id": "swe-attribution-001",
+  "condition": "on",
+  "parent_event_count": 369,
+  "event_count": 22,
+  "input": "results/swe-attribution-001-direct-v2-on/input.json",
+  "events": "results/swe-attribution-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-attribution-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-attribution-001-direct-v2-on:e000759",
+  "scores": "results/swe-attribution-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-attribution-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-attribution-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000315"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000725"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000088"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000725"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000725"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000529"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000737"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000383"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000737"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000337"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000737"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00007",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000737"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000308"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000743"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000250"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000743",
+        "swe-attribution-001-direct-v2-on:e000749"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000250"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000743"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000158"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000743",
+        "swe-attribution-001-direct-v2-on:e000755"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00012",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000743"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000361"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000749"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000081"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000749"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000047"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000749"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000015"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000749"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000039"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000755"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000055"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000755"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000090"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000755"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00020",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-attribution-001:e000122"
+      ],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000755"
+      ]
+    },
+    {
+      "handle": "swe-attribution-001:opaque00021",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-attribution-001-direct-v2-on:e000755"
+      ]
+    }
+  ]
+}

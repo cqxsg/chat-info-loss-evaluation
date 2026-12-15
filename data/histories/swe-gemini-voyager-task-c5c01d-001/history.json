@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-gemini-voyager-task-c5c01d-001",
+  "event_count": 628,
+  "events": "data/histories/swe-gemini-voyager-task-c5c01d-001/events.jsonl",
+  "transcript": "views/swe-gemini-voyager-task-c5c01d-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

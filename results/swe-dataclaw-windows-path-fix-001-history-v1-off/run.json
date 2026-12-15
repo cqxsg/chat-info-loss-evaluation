@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-dataclaw-windows-path-fix-001-history-v1-off",
+  "probe_id": "swe-dataclaw-windows-path-fix-001-history-v1",
+  "history_id": "swe-dataclaw-windows-path-fix-001",
+  "condition": "off",
+  "parent_event_count": 561,
+  "event_count": 11,
+  "input": "results/swe-dataclaw-windows-path-fix-001-history-v1-off/input.json",
+  "events": "results/swe-dataclaw-windows-path-fix-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-dataclaw-windows-path-fix-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-dataclaw-windows-path-fix-001-history-v1-off:e001135",
+  "scores": "results/swe-dataclaw-windows-path-fix-001-history-v1-off/scores.json",
+  "transcript": "results/swe-dataclaw-windows-path-fix-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

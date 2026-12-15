@@ -1,0 +1,358 @@
+{
+  "format_version": 1,
+  "run_id": "swe-amytis-task-e3714e-001-history-v1-on",
+  "probe_id": "swe-amytis-task-e3714e-001-history-v1",
+  "history_id": "swe-amytis-task-e3714e-001",
+  "condition": "on",
+  "parent_event_count": 1022,
+  "event_count": 61,
+  "input": "results/swe-amytis-task-e3714e-001-history-v1-on/input.json",
+  "events": "results/swe-amytis-task-e3714e-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-amytis-task-e3714e-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-amytis-task-e3714e-001-history-v1-on:e002066",
+  "scores": "results/swe-amytis-task-e3714e-001-history-v1-on/scores.json",
+  "transcript": "results/swe-amytis-task-e3714e-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000065"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001955"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000065"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001955"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000497"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001955",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002028",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002029"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000557"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001955"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000563"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001955"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000581"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001955"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00007",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001955"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000892"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001961",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001967"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e001018"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001961"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e001099"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001961",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001967"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000489"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001967",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001971",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001972",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001973"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000695"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001967"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e001248"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001967"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e001531"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001967"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e001564"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001967"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00016",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001971"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00017",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001973",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001977",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001978",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001983",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001984"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000491"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001985",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002030"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00019",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001985"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00020",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000482"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001991",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001997"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00021",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000688"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001991",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001997",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002001",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002002",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002003"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00022",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000885"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001991",
+        "swe-amytis-task-e3714e-001-history-v1-on:e001997",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002016",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002017",
+        "swe-amytis-task-e3714e-001-history-v1-on:e002018"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e001011"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001997"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00024",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e001997"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00025",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002001"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00026",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000047"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002024"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00027",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000151"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002024"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000209"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002024"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00029",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000266"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002024"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00030",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-amytis-task-e3714e-001:e000296"
+      ],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002024"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00031",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002024"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00032",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002028"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00033",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002030"
+      ]
+    },
+    {
+      "handle": "swe-amytis-task-e3714e-001:opaque00034",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-amytis-task-e3714e-001-history-v1-on:e002066"
+      ]
+    }
+  ]
+}

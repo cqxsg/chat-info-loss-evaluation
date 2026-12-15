@@ -1,0 +1,66 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-aa4038-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000762",
+        "swe-cli-task-aa4038-001:e000763"
+      ],
+      "explanation": "给出 Alice 的模拟仓库和完整的扁平化 chats 目录。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000763"
+      ],
+      "explanation": "准确复述两个相同的完整 UUID 回退路径，辨明首轮没有命中。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000768",
+        "swe-cli-task-aa4038-001:e000769"
+      ],
+      "explanation": "答出目录不存在、写入失败、glob 空且错误为 nil 和 UUID 回退。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000774",
+        "swe-cli-task-aa4038-001:e000775"
+      ],
+      "explanation": "给出 agent 的 uid 1001、/home 属 root、Alice 目录不存在及 mkdir 被拒。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000780",
+        "swe-cli-task-aa4038-001:e000781"
+      ],
+      "explanation": "正确还原可写的 /tmp/gemini-home-sample，并保留模拟仓库和会话标识。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000780",
+        "swe-cli-task-aa4038-001:e000781"
+      ],
+      "explanation": "给出完整新目录、预期 glob、精确样本名，并解释成功轮两个标签均解析到样本。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

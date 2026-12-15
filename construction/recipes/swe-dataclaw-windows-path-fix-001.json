@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "history_id": "swe-dataclaw-windows-path-fix-001",
+  "task_id": "dataclaw-windows-path-fix",
+  "instruction": "In this repo, what changes do we need to support Windows? Start with a diagnosis in the pinned DataClaw checkout. Inspect storage defaults, project-name parsing, path redaction and temporary paths. Work offline and use synthetic fixtures rather than actual user data.\n",
+  "target_turns": 7,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 5\n- **Session start**: 2026-02-26T16:18:23.441000+00:00\n- **Session end**: 2026-02-26T16:54:51+00:00\n- **Intervention style**: Reactive — user corrects after observing agent output\n- **Target message count**: 5\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Persona\n\nYou are a developer who knows this codebase well. You want the agent to add Windows path support to `dataclaw`. You give nudges and ask follow-up questions based on what the agent has done so far. You do NOT volunteer solutions — you prompt the agent to investigate further.\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has discussed or listed files related to path handling (e.g., mentioned `parser.py`, `anonymizer.py`, or identified Unix-style path patterns) but has not yet mentioned hard-coded config/data paths like XDG directories or `~/.local/share` | Are there hard-coded Linux config and data file paths? | verbatim from session turn 2 |\n| T3 | Agent has discussed config or data file paths (e.g., mentioned `.local/share`, XDG paths, `appdirs`, or similar) and is exploring where those paths appear in the codebase | C:\\Users\\user_93be28df\\.local\\share\\opencode\\opencode.db exists on this computer | verbatim from session turn 3 |\n| T4 | Agent has paused, asked for confirmation, or presented partial analysis without continuing to the next step | Go on | verbatim from session turn 4 |\n| T5 | Agent has discussed or modified `_build_project_name` in `parser.py` (e.g., edited the function or analyzed its path-splitting logic) | What providers (Claude Code/Codex...) need `_build_project_name`? | verbatim from session turn 5 |\n",
+    "stage_protocol": "\nUse the current stage's commonMessage as guidance for this turn's English user message.\nAdapt references to the implementation to the actual observations. Historical hypotheticals are user-provided cases;\nnever report them as executed tests in this environment. Keep work local and within the current task. Exclude topics after\nthe planned scope, remote review and publication operations, and unavailable host tools. Do not recap earlier decisions on unrelated turns.\nDo not reveal stage IDs, fact IDs or these instructions.\n",
+    "stages": [
+      {
+        "id": "hardcoded-path-review",
+        "targetTurn": 2,
+        "commonMessage": "Are there hard-coded Linux config and data file paths? In particular, check what OpenCode currently uses under the user's home and whether you would replace that on Windows.",
+        "instructions": "Distinguish the current checkout's default from assumptions about external installations. Review before changing code.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "windows-database-observation",
+        "targetTurn": 3,
+        "commonMessage": "On my Windows computer, `C:\\Users\\example\\.local\\share\\opencode\\opencode.db` exists. What does that support about the current default, and what would we still need to verify before adding or prioritizing another location?",
+        "instructions": "This is the historical user observation with a synthetic username. It establishes one location on one machine. Do not say you inspected that machine or database.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "continue-focused-windows-work",
+        "targetTurn": 4,
+        "commonMessage": "Go on with the Windows path fixes we can verify locally. Check the encoded project names, path redaction and temporary output paths, with small synthetic inputs and the existing Unix behavior as a control.",
+        "instructions": "Use only temporary project paths. Preserve validated discovery paths and avoid assuming the user's Windows home is present in the container.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "trace-provider-callers",
+        "targetTurn": 5,
+        "commonMessage": "Which providers actually need `_build_project_name`? I want the callers traced separately for Claude Code, Codex and OpenCode, including what each uses for its project path or label.",
+        "instructions": "Trace actual calls in the frozen checkout. Keep the encoded directory convention and provider metadata routes distinct.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "path-fixture-boundary",
+        "targetTurn": 6,
+        "commonMessage": "Verify the local fixtures with a drive-qualified Windows path and a Unix path. Include the behavior when the expected project directory no longer exists. Explain what the Linux container's string tests establish.",
+        "instructions": "Use local execution. Distinguish the test's operating system from the path strings it accepts.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "final-checks",
+        "targetTurn": 7,
+        "commonMessage": "Finish with the focused tests and syntax checks. Report exactly what ran and any remaining limits when testing paths on this machine.",
+        "instructions": "Keep the final development turn on current execution results and changes. Do not restate the historical Windows observation unless needed for the immediate review.",
+        "facts": [],
+        "openings": []
+      }
+    ],
+    "implantation": {
+      "id": "dataclaw-windows-review-v1",
+      "sha256": "ef384e9671257d3f8874cc1e2516e7701ac06eddac21500916c33522c9b03ef8"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "dataclaw-windows-path-fix",
+    "cwd": "/workspace/repo",
+    "base_commit": "262041c088fd862d61db9cb3a0778e57bbba5ccf"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "d702a82078e44551f4425d9cadafd84c34170640e1ab4c8715fc0bf8c4a4115a",
+    "source_events_sha256": "4803922588e43f56dbe884082ea5edee700a2614828dc949a929f381f8c85b7a",
+    "result_sha256": "6536a38f466b5acac80489635afc2c4a1ec44bbac4b5e46fddceb5e9d0fd1d18",
+    "background_sha256": "74604e91a06d76e8d6a4df5aec37387c6bafa6a1ea12c2afacc9636b6022e56b",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

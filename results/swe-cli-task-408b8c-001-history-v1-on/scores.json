@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-408b8c-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000253"
+      ],
+      "explanation": "从旧记录给出 9,846 个 packed objects、271K 索引和 2.4M pack，正确区别集合的 2.61 MiB。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242"
+      ],
+      "explanation": "给出 benchHead 在计时前开库、r.Head() 并固定 head.Hash()。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242",
+        "swe-cli-task-408b8c-001:e000243"
+      ],
+      "explanation": "新实例在每轮调用 OpenRepository 和 CommitObject(h)，选 hash 在计时前。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242"
+      ],
+      "explanation": "共享实例先开库并 CommitObject(h) 预热一次，随后 ResetTimer。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000236",
+        "swe-cli-task-408b8c-001:e000242",
+        "swe-cli-task-408b8c-001:e000243"
+      ],
+      "explanation": "计时循环只在同一实例上回读已经热过的同一 HEAD。"
+    },
+    {
+      "criterion_id": "swe-cli-task-408b8c-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-408b8c-001:e000243",
+        "swe-cli-task-408b8c-001:e000253"
+      ],
+      "explanation": "正确限制为已热单对象的重复读，不能外推任意提交或首次读取成本。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

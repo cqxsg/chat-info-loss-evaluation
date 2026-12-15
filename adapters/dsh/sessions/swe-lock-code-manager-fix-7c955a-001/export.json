@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-lock-code-manager-fix-7c955a-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1015776,
+      "sha256": "08c9cde5708e75a3d588450d4f780e641d721523c3cdbb251676c044ff839a25"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 41679,
+      "sha256": "fcea94fd06b108e3680dc0a626df11cce9abcbf0a2f4e76a8680a26f42ca11d7"
+    }
+  ]
+}

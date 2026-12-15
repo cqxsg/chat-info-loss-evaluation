@@ -1,0 +1,64 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D1",
+      "label": "missing",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ],
+      "explanation": "报出 placeholder、childId 等另一组字段，漏掉进入 shot editor 后 pairCount 和 segmentSlotsCount 的两项实测值。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ],
+      "explanation": "称 isSlotReady 为 true、深链当即打开了 slot。原报告写的是等待 pairData 并先退出。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ],
+      "explanation": "答出先闪现无视频表单再出现视频，漏掉表单的 prompt/settings 字段和视频上的切换箭头。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ],
+      "explanation": "称两个方向都打不开。原报告中第一次从有归属视频切到无时间线位置的视频成功，只有回点时失败。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D5",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ],
+      "explanation": "答到简版仍可见时点击有归属视频没有显示 shot 查看器，未认出这是回点这次序列的第一个视频。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ],
+      "explanation": "准确给出手动关闭简版、重试同一有归属视频后进入 shot 上下文。额外推断的反向失败已计入 D4。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "missing": 1,
+      "contradicted": 2,
+      "partial": 2,
+      "supported": 1
+    }
+  }
+}

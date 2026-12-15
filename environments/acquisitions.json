@@ -1,0 +1,1373 @@
+{
+  "files": [
+    {
+      "bytes": 11343,
+      "path": "upstream/LICENSE",
+      "sha256": "d36441bb716aa4e8cfa0b40f447d2f30eddd2bbe25a87f5b52d6bda2e49d9d23",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/LICENSE"
+    },
+    {
+      "bytes": 1047,
+      "path": "upstream/tasks/cli-task-2c3e30/README.md",
+      "sha256": "c844baa4d8acf800e218fd2838740d3555653fa941a74bec08f100a6bfc34cee",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/README.md"
+    },
+    {
+      "bytes": 7280,
+      "path": "upstream/tasks/cli-task-2c3e30/canonical_goals.json",
+      "sha256": "66d2960a037a4f0f8f568443df2db75120d7621160f0b278725f6773c9b94601",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/canonical_goals.json"
+    },
+    {
+      "bytes": 2712,
+      "path": "upstream/tasks/cli-task-2c3e30/environment/Dockerfile",
+      "sha256": "e406049b02e46968dc886864378ecd8087b13e3e39b60fca7c4e2dd0f6c4bb9f",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/environment/Dockerfile"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/cli-task-2c3e30/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 3117,
+      "path": "upstream/tasks/cli-task-2c3e30/instruction.md",
+      "sha256": "ea4dd6c7f1bc3e69874dd203df4e51a4335d446d3376329be964d592c9c00991",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/instruction.md"
+    },
+    {
+      "bytes": 3815,
+      "path": "upstream/tasks/cli-task-2c3e30/oracle_intents.json",
+      "sha256": "ba25595c893845b29bcea58a2f913bba0fc44c9b31e618609f65aadada5885d0",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/oracle_intents.json"
+    },
+    {
+      "bytes": 14462,
+      "path": "upstream/tasks/cli-task-2c3e30/reference_patch.json",
+      "sha256": "aa6eb681fc4863ee669793078c4957ce70ae60d5c55fbcd545180fbecc03aec1",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/reference_patch.json"
+    },
+    {
+      "bytes": 498,
+      "path": "upstream/tasks/cli-task-2c3e30/task.toml",
+      "sha256": "72ca232234cc58ff472b33b344b2c042fa4fedfe2a60399895f40e394878d251",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/task.toml"
+    },
+    {
+      "bytes": 625,
+      "path": "upstream/tasks/cli-task-2c3e30/tests/install_config.json",
+      "sha256": "ed553644b930af57f45905626f69efe9f1f16c4ba29d68047ec050300d0138b6",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/tests/install_config.json"
+    },
+    {
+      "bytes": 129994,
+      "path": "upstream/tasks/cli-task-2c3e30/tests/log_parsers.py",
+      "sha256": "aa8b8e10d98f4d89bd27c3a8724e3f7588591f0e52b4e7336bdb75ac1156f844",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/tests/log_parsers.py"
+    },
+    {
+      "bytes": 141,
+      "path": "upstream/tasks/cli-task-2c3e30/tests/swe_constants.py",
+      "sha256": "823dd1ef512d363ed5d4dce05d70f22d7f93b25722cda5b0971f17010f5168a5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/tests/swe_constants.py"
+    },
+    {
+      "bytes": 7745,
+      "path": "upstream/tasks/cli-task-2c3e30/tests/test.sh",
+      "sha256": "76deb15a68782ad91893f26788c79e36de43f373db6a7d050e685ba81736a723",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/tests/test.sh"
+    },
+    {
+      "bytes": 1310,
+      "path": "upstream/tasks/cli-task-2c3e30/tests/test_manifest.yaml",
+      "sha256": "4d33494af56c62d3491039bce424a722f2f6f87bee8fc95ab10787873efc18be",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 7199,
+      "path": "upstream/tasks/cli-task-2c3e30/user_simulation_prompt.md",
+      "sha256": "c51327392832ddd0e65536ed83967185f1cee5fa2f09e71e351fe136d9b106b9",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2c3e30/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 15158791,
+      "path": "assets/dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "sha256": "dfa775874cf0561b404a02a8f4481fc69b28091da95aa697259820d429b09c99",
+      "url": "https://github.com/golangci/golangci-lint/releases/download/v2.10.1/golangci-lint-2.10.1-linux-amd64.tar.gz"
+    },
+    {
+      "bytes": 169525,
+      "path": "assets/692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "sha256": "692e8da79dc1f110a4a4f3bb841b26ed44e461d3503678eaaae90ae8876e3403",
+      "url": "https://raw.githubusercontent.com/golangci/golangci-lint/v2.10.1/jsonschema/golangci.jsonschema.json"
+    },
+    {
+      "bytes": 35658220,
+      "path": "assets/3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "sha256": "3c4d4abd8950e722543aa2ffe58dd9ee84430fc03c8a94d318f64b279229d8ff",
+      "url": "https://github.com/jdx/mise/releases/download/v2026.10.25/mise-v2026.10.25-linux-x64.tar.xz"
+    },
+    {
+      "bytes": 2559196,
+      "path": "assets/8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198",
+      "sha256": "8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198",
+      "url": "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz"
+    },
+    {
+      "bytes": 2177,
+      "path": "upstream/tasks/cli-fix-2026-0/README.md",
+      "sha256": "070033cc6c627306fae9b2b0a7be7ae1418918c8f6fb799f0cfca8a86f8e3186",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/README.md"
+    },
+    {
+      "bytes": 613,
+      "path": "upstream/tasks/cli-fix-2026-0/instruction.md",
+      "sha256": "cd2437ffd7450b251d17eeddfecdfca2173fb32300e38a160035233dd6dd83e7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/instruction.md"
+    },
+    {
+      "bytes": 504,
+      "path": "upstream/tasks/cli-fix-2026-0/task.toml",
+      "sha256": "c499fa95bc76ac80f6a48731428116b9fc74a81c034f9b5d97e1b9f29b1e1290",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/task.toml"
+    },
+    {
+      "bytes": 6613,
+      "path": "upstream/tasks/cli-fix-2026-0/user_simulation_prompt.md",
+      "sha256": "09e6f1bf2a050f7176068682e6cd84cb4bd69387ab3833112eb8d2567807a50b",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 447,
+      "path": "upstream/tasks/cli-fix-2026-0/tests/install_config.json",
+      "sha256": "ea3aa5e00f1fc5d19fa9428edc2c90dcbd1c227daab854866ba19d949c3c26c5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/tests/install_config.json"
+    },
+    {
+      "bytes": 141,
+      "path": "upstream/tasks/cli-fix-2026-0/tests/swe_constants.py",
+      "sha256": "823dd1ef512d363ed5d4dce05d70f22d7f93b25722cda5b0971f17010f5168a5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/tests/swe_constants.py"
+    },
+    {
+      "bytes": 15250,
+      "path": "upstream/tasks/cli-fix-2026-0/tests/test.sh",
+      "sha256": "5d43502c6b84c17d361e16856c6018f83f067105dbf8eb223933544dbdc73437",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/tests/test.sh"
+    },
+    {
+      "bytes": 2098,
+      "path": "upstream/tasks/cli-fix-2026-0/tests/test_manifest.yaml",
+      "sha256": "5573a20842d15a59656ddddc34eb8615c2b1655efce2d8f21fed6bfccbffc6c1",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 2901,
+      "path": "upstream/tasks/cli-fix-2026-0/environment/Dockerfile",
+      "sha256": "0f272ca3ab7dbf15132da974ce5d0ba5cdd14a058398ceb65fb728d87b94ef9e",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/environment/Dockerfile"
+    },
+    {
+      "bytes": 129994,
+      "path": "upstream/tasks/cli-fix-2026-0/tests/log_parsers.py",
+      "sha256": "aa8b8e10d98f4d89bd27c3a8724e3f7588591f0e52b4e7336bdb75ac1156f844",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/tests/log_parsers.py"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/cli-fix-2026-0/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-fix-2026-0/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 8126,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/canonical_goals.json",
+      "sha256": "b67c8b4de3588f2344d7e698026f53504705116c322efbe4351655502bad80db",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/canonical_goals.json"
+    },
+    {
+      "bytes": 3568,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/environment/Dockerfile",
+      "sha256": "a0bfa0e501e9c1322c3d3ff1cfce15dbcac94fecacdbeb6f6520de520ae9b92a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/environment/Dockerfile"
+    },
+    {
+      "bytes": 2218,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/environment/issue_1280.md",
+      "sha256": "aa688c544b9965ca1f7a688942680e4a922e3cc13205ec1e7a9aa3340b840d3c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/environment/issue_1280.md"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 613,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/instruction.md",
+      "sha256": "8d822513457ac176a81e3d6cfd43813e00c7be350cbe7cd6cdf609eaedfc2f5d",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/instruction.md"
+    },
+    {
+      "bytes": 4238,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/oracle_intents.json",
+      "sha256": "01d1962aa53515d0a4da9d444644bf1a2c393ed5c70a3202ee997935acef77cf",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/oracle_intents.json"
+    },
+    {
+      "bytes": 17397,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/reference_patch.json",
+      "sha256": "27e6b8649f7ead61f792bd31ba60add4bffcb84459d0c268d044889c5e40c311",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/reference_patch.json"
+    },
+    {
+      "bytes": 778,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/task.toml",
+      "sha256": "121b8f691cf940e8aa8146a0e4f876109e017b091f0e05957fdf223cb948406a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/task.toml"
+    },
+    {
+      "bytes": 473,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/tests/install_config.json",
+      "sha256": "93d747fcee4137ea37e2599cb04db0c842f815f9a8c325e139a4d7b17b6fb22b",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/tests/install_config.json"
+    },
+    {
+      "bytes": 129994,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/tests/log_parsers.py",
+      "sha256": "aa8b8e10d98f4d89bd27c3a8724e3f7588591f0e52b4e7336bdb75ac1156f844",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/tests/log_parsers.py"
+    },
+    {
+      "bytes": 141,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/tests/swe_constants.py",
+      "sha256": "823dd1ef512d363ed5d4dce05d70f22d7f93b25722cda5b0971f17010f5168a5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/tests/swe_constants.py"
+    },
+    {
+      "bytes": 26192,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/tests/test.sh",
+      "sha256": "ee3700ddc63df4813bea1faf73534b59891bfe2aa620788b1c2f21978772fe02",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/tests/test.sh"
+    },
+    {
+      "bytes": 2164,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/tests/test_manifest.yaml",
+      "sha256": "e247d5cca69a7ff6771e65bb6da31fb2c00d89f8dcda37d55ca4b2d53c0f7bff",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 5248,
+      "path": "upstream/tasks/pi-mono-extensions-event-refactor/user_simulation_prompt.md",
+      "sha256": "9114c68034b7b0062a1a4981be8e4a3a6ece6f2c2b4268558607b5366ee9574f",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-extensions-event-refactor/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 1681679,
+      "path": "assets/d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
+      "sha256": "d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
+      "url": "https://github.com/sharkdp/fd/releases/download/v10.2.0/fd-v10.2.0-x86_64-unknown-linux-musl.tar.gz"
+    },
+    {
+      "bytes": 42636452,
+      "path": "assets/b54a562e55f7d69de65a31cd5754927e10e696d42a90f7db6fd9d4d297b1e889",
+      "sha256": "b54a562e55f7d69de65a31cd5754927e10e696d42a90f7db6fd9d4d297b1e889",
+      "url": "https://registry.npmjs.org/node-linux-x64/-/node-linux-x64-20.20.0.tgz"
+    },
+    {
+      "bytes": 2502534,
+      "path": "assets/c8c61ba0fa0ab3b5120efd5ba97fdaf0e0b495eef647a97c4413919eda0a878b",
+      "sha256": "c8c61ba0fa0ab3b5120efd5ba97fdaf0e0b495eef647a97c4413919eda0a878b",
+      "url": "https://registry.npmjs.org/npm/-/npm-10.8.2.tgz"
+    },
+    {
+      "bytes": 2566310,
+      "path": "assets/4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+      "sha256": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/14.1.1/ripgrep-14.1.1-x86_64-unknown-linux-musl.tar.gz"
+    },
+    {
+      "bytes": 2543,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/README.md",
+      "sha256": "e622b5ff56121a91c0fa7171f1f775c5049263b487385f9f6224db1871a14173",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/README.md"
+    },
+    {
+      "bytes": 5766,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/environment/Dockerfile",
+      "sha256": "dc6c18d03693e3bcd0ff2f55093c9f4074fad8b91b2bebf02b05842c96132e36",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/environment/Dockerfile"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 12960,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/instruction.md",
+      "sha256": "1abcb8c96e40cb2a0d981e9303eae1d6ba174469e5199a3ee95fae26dea99474",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/instruction.md"
+    },
+    {
+      "bytes": 1327,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/reference_patch.json",
+      "sha256": "de1ec0f94e7db25cb3f887d8afb755c4c9f0bec9e159b1bd26e9aca7442bdb23",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/reference_patch.json"
+    },
+    {
+      "bytes": 970,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/task.toml",
+      "sha256": "a350b32db1d4fa030010d9228646921ebfc701f527d544b39a23a293be04de6c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/task.toml"
+    },
+    {
+      "bytes": 21106,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/tests/test.sh",
+      "sha256": "adcd781a10d876b84ebeaa280b673b974fab981f5290991cb3bd43e28641c495",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/tests/test.sh"
+    },
+    {
+      "bytes": 2186,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/tests/test_manifest.yaml",
+      "sha256": "896ddd1bf30edac3bd14057f0bf02153a96d71098bfe8d39c2789ca53e05ce4e",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 7978,
+      "path": "upstream/tasks/desloppify-treesitter-plugins/user_simulation_prompt.md",
+      "sha256": "a55a5f3d6fb94a41b1a08978d4aa0406af0f902e21cd4e952e6af073cda81e71",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/desloppify-treesitter-plugins/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 4632,
+      "path": "upstream/tasks/reigh-timeline-multiselect/instruction.md",
+      "sha256": "36e6d6ff4eb810de4145a816afd64ba85f3a12fed15667bc84e016d702af1686",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-timeline-multiselect/instruction.md"
+    },
+    {
+      "bytes": 4396,
+      "path": "upstream/tasks/reigh-timeline-multiselect/user_simulation_prompt.md",
+      "sha256": "55da6558a2306a4c115332f24479d8189d019db3419ef8660b9584eb9788ae6e",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-timeline-multiselect/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 1984,
+      "path": "upstream/tasks/reigh-timeline-multiselect/environment/Dockerfile",
+      "sha256": "dd1c6dc7158b55dfce686ae58136d7f6f4885424a47aad85abea4bce2718b3c6",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-timeline-multiselect/environment/Dockerfile"
+    },
+    {
+      "bytes": 27339,
+      "path": "upstream/tasks/reigh-timeline-multiselect/tests/test.sh",
+      "sha256": "76a45c28055334475c63ece8908795bcd9e9178fb0ff10b1f1a004c262a731ac",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-timeline-multiselect/tests/test.sh"
+    },
+    {
+      "bytes": 5207,
+      "path": "upstream/tasks/reigh-timeline-multiselect/tests/test_manifest.yaml",
+      "sha256": "0b0d7eb111aad98346c37d0e52435de182b4e0fb2cc6fe9cf458a551d19a91d7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-timeline-multiselect/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 1415,
+      "path": "upstream/tasks/reigh-timeline-multiselect/reference_patch.json",
+      "sha256": "13dd1fac0638031b6a6f0f320dcbf53121562979418f3964a398ea95462cddfc",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-timeline-multiselect/reference_patch.json"
+    },
+    {
+      "bytes": 869,
+      "path": "upstream/tasks/reigh-timeline-multiselect/task.toml",
+      "sha256": "e02c4b9518a3ec3a9413eec7c8e6cd194bde86cf454ca27b9f3d77d6e5200cd4",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-timeline-multiselect/task.toml"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/reigh-timeline-multiselect/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-timeline-multiselect/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 5769,
+      "path": "upstream/tasks/cli-task-cf32cb/user_simulation_prompt.md",
+      "sha256": "877a490a6eb5b0dbec183c5f8c0ddd27e27f412da70f8fdbb637c8d5d4159a5c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 4096,
+      "path": "upstream/tasks/cli-task-cf32cb/instruction.md",
+      "sha256": "a93979af781e0744c3fd880e1a27ccf0f0f9f82a695d5ae229e1b922370af39a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/instruction.md"
+    },
+    {
+      "bytes": 2801,
+      "path": "upstream/tasks/cli-task-cf32cb/environment/Dockerfile",
+      "sha256": "ee3b130d35436dd6090d31df60a2bec9ab6253c9f7dfc6650613cf46d09494c9",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/environment/Dockerfile"
+    },
+    {
+      "bytes": 501,
+      "path": "upstream/tasks/cli-task-cf32cb/task.toml",
+      "sha256": "7555e8b5f45c754708ce73c1ba41683401ad6b1be0fb1204e8c2d5a987e9d6a4",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/task.toml"
+    },
+    {
+      "bytes": 5264,
+      "path": "upstream/tasks/cli-task-cf32cb/tests/test_manifest.yaml",
+      "sha256": "3ad8fe627d2b4c6b26ef543fde13b8404803a9a1da38a905c3d67f9177f4cf9d",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 1924,
+      "path": "upstream/tasks/cli-task-cf32cb/README.md",
+      "sha256": "c0306b0e9820d2d4dc45cda2ba5a02daf008f01e12a6d134340c4240fc70a9b3",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/README.md"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/cli-task-cf32cb/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 19444,
+      "path": "upstream/tasks/cli-task-cf32cb/tests/test.sh",
+      "sha256": "3ee0c81c9b2bb78379de3995ee376beb95802a030dc9e60d56c368f29e37352c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/tests/test.sh"
+    },
+    {
+      "bytes": 533,
+      "path": "upstream/tasks/cli-task-cf32cb/tests/install_config.json",
+      "sha256": "1c441da7648bc95b803b3858d42d4ad02f3b6f74542215dfb22dbdfc969654a7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/tests/install_config.json"
+    },
+    {
+      "bytes": 129994,
+      "path": "upstream/tasks/cli-task-cf32cb/tests/log_parsers.py",
+      "sha256": "aa8b8e10d98f4d89bd27c3a8724e3f7588591f0e52b4e7336bdb75ac1156f844",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/tests/log_parsers.py"
+    },
+    {
+      "bytes": 141,
+      "path": "upstream/tasks/cli-task-cf32cb/tests/swe_constants.py",
+      "sha256": "823dd1ef512d363ed5d4dce05d70f22d7f93b25722cda5b0971f17010f5168a5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/tests/swe_constants.py"
+    },
+    {
+      "bytes": 22998,
+      "path": "upstream/tasks/cli-task-cf32cb/reference_patch.json",
+      "sha256": "6928a99b001079e7a50da3a1b68a1886f140b19c61bf9e070a019dc6584e8784",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-cf32cb/reference_patch.json"
+    },
+    {
+      "bytes": 8858,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/canonical_goals.json",
+      "sha256": "dc2c7cd3d745dc390a814731ea578e8af518da2cd4d5f08477df63417eeff44a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/canonical_goals.json"
+    },
+    {
+      "bytes": 3210,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/environment/Dockerfile",
+      "sha256": "d1a6ee81ebeb27b0ca753d3ef43d2f8614ad4e57748e54a4f1d35627a85329b8",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/environment/Dockerfile"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 636,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/instruction.md",
+      "sha256": "a2fcadaa2f483a79e81cf30c01b2210ac5cf4bf1f334994cd03ca594b837d33c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/instruction.md"
+    },
+    {
+      "bytes": 764,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/task.toml",
+      "sha256": "0f530df3150940d91c082e82ad674bf52d444017e07a99d927c4b981d5c9b431",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/task.toml"
+    },
+    {
+      "bytes": 461,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/tests/install_config.json",
+      "sha256": "c7e822a15e2de3cc0baed7f5153a49ac5c9d8fba090ae067de0eba92ab3ba2f0",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/tests/install_config.json"
+    },
+    {
+      "bytes": 129994,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/tests/log_parsers.py",
+      "sha256": "aa8b8e10d98f4d89bd27c3a8724e3f7588591f0e52b4e7336bdb75ac1156f844",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/tests/log_parsers.py"
+    },
+    {
+      "bytes": 141,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/tests/swe_constants.py",
+      "sha256": "823dd1ef512d363ed5d4dce05d70f22d7f93b25722cda5b0971f17010f5168a5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/tests/swe_constants.py"
+    },
+    {
+      "bytes": 25057,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/tests/test.sh",
+      "sha256": "cefe818bfb78d67eead6662a375387a6b350603016c2775e39affa97cfa5874a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/tests/test.sh"
+    },
+    {
+      "bytes": 2040,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/tests/test_manifest.yaml",
+      "sha256": "e49abf95a5e694ef1fe7c11f7b22081731ec80f19393c566757fa85fcb697b12",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 3594,
+      "path": "upstream/tasks/pi-mono-auto-a4fca584/user_simulation_prompt.md",
+      "sha256": "9da73c2a97c38a5d3212ccbd59a0fc0381aef51ce96b6eadc4c7d8df2f36deb7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-a4fca584/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 6740,
+      "path": "upstream/tasks/pi-mono-auto-1b58dd4f/canonical_goals.json",
+      "sha256": "a04d9d6380578b711fa9069ff8b7e2fd2daf25abbc22e4aeb0e6cbce2e85706d",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-1b58dd4f/canonical_goals.json"
+    },
+    {
+      "bytes": 3188,
+      "path": "upstream/tasks/pi-mono-auto-1b58dd4f/environment/Dockerfile",
+      "sha256": "80cd550859bd78dc109855291c273631e6e58bfede7f98eafb708dd03ecacdc9",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-1b58dd4f/environment/Dockerfile"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/pi-mono-auto-1b58dd4f/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-1b58dd4f/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 364,
+      "path": "upstream/tasks/pi-mono-auto-1b58dd4f/instruction.md",
+      "sha256": "dd27becdf94da2594ae29344bd3d7fdb51c95d20dff0a875c06b7fc9f82ac525",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-1b58dd4f/instruction.md"
+    },
+    {
+      "bytes": 681,
+      "path": "upstream/tasks/pi-mono-auto-1b58dd4f/task.toml",
+      "sha256": "fe35142559b9226cc1b69eeb22eb246dead160154d09112c1eef778f52ba1c7a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-1b58dd4f/task.toml"
+    },
+    {
+      "bytes": 15391,
+      "path": "upstream/tasks/pi-mono-auto-1b58dd4f/tests/test.sh",
+      "sha256": "abc756777f8c746ba83db03f7786b456671a4a65afc2b0f7fc5466fc48d726af",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-1b58dd4f/tests/test.sh"
+    },
+    {
+      "bytes": 1267,
+      "path": "upstream/tasks/pi-mono-auto-1b58dd4f/tests/test_manifest.yaml",
+      "sha256": "f04c3d132d31a5769245b750fd7950fdc662dcc4ac5f79a50f5e99f18c8a9342",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-1b58dd4f/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 3019,
+      "path": "upstream/tasks/pi-mono-auto-1b58dd4f/user_simulation_prompt.md",
+      "sha256": "72aa4cc35e51ebc1233bad0e97a787591afa174c49819ddc128391abca22f709",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-1b58dd4f/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 7618,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/canonical_goals.json",
+      "sha256": "f86154c881c95ed08b7b1d3123b30a772c3fedd017018f850cf758d90270aad7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/canonical_goals.json"
+    },
+    {
+      "bytes": 3188,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/environment/Dockerfile",
+      "sha256": "7b3d676128f04e2d10ce4f252b867c3b1ffa13116d6e82528abca8577d4b8f43",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/environment/Dockerfile"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 2520,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/instruction.md",
+      "sha256": "bc48d5cbb1a94062a18bd42d5cf8416a781159e7dc425d9a4463286ef4bbb84e",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/instruction.md"
+    },
+    {
+      "bytes": 787,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/task.toml",
+      "sha256": "98812caf03f00a052187d2d2e31db84e66ed15f1b1ec42746b713273a3117f98",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/task.toml"
+    },
+    {
+      "bytes": 280,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/tests/install_config.json",
+      "sha256": "4bf21e72dd6294486bdfaa986c7d7fa69f1d864b13d68ed1c93eb128fdd03659",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/tests/install_config.json"
+    },
+    {
+      "bytes": 129994,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/tests/log_parsers.py",
+      "sha256": "aa8b8e10d98f4d89bd27c3a8724e3f7588591f0e52b4e7336bdb75ac1156f844",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/tests/log_parsers.py"
+    },
+    {
+      "bytes": 141,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/tests/swe_constants.py",
+      "sha256": "823dd1ef512d363ed5d4dce05d70f22d7f93b25722cda5b0971f17010f5168a5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/tests/swe_constants.py"
+    },
+    {
+      "bytes": 15955,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/tests/test.sh",
+      "sha256": "39bc121ceeb7501f976ec115edc12349b6a93dc8b338a689f3a5cf668cb1359b",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/tests/test.sh"
+    },
+    {
+      "bytes": 1862,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/tests/test_manifest.yaml",
+      "sha256": "cbee1268a8f1cc1b043352b508db758bcf13becb1467abea783a64ec263dbd23",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 4229,
+      "path": "upstream/tasks/pi-mono-parallel-tool-stall/user_simulation_prompt.md",
+      "sha256": "cd2c083272366b293e698441b91f5840c4b5103c0508a91cee24c20fc0f9ba21",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-parallel-tool-stall/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 51215489,
+      "path": "assets/ac20436abe5707b64394a3617ce3b2ac8cfe6d27a369304fc00745fbe3a2b1fa",
+      "sha256": "ac20436abe5707b64394a3617ce3b2ac8cfe6d27a369304fc00745fbe3a2b1fa",
+      "url": "https://registry.npmjs.org/node-linux-x64/-/node-linux-x64-24.14.0.tgz"
+    },
+    {
+      "bytes": 4142,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/canonical_goals.json",
+      "sha256": "e6abd0f4cd5189de822c7830c6a7cf3fb0a3230a7e82a0a270d1af9ae46130ff",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/canonical_goals.json"
+    },
+    {
+      "bytes": 3188,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/environment/Dockerfile",
+      "sha256": "cfaff329f963d7cd9a6ee035220cfede96e8e602338f8be67e3a8e781dbd6bf1",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/environment/Dockerfile"
+    },
+    {
+      "bytes": 889,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/environment/seal-dns.sh",
+      "sha256": "cc17a4a077a9698146f814a1237286986d0e12cae6ca373297c46cdeb42d7c5a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/environment/seal-dns.sh"
+    },
+    {
+      "bytes": 111,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/instruction.md",
+      "sha256": "9b85d3714e38915d836ffb6c2cdfcf2e03e21dc3fecf5bf4f1455ac9d57293b7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/instruction.md"
+    },
+    {
+      "bytes": 816,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/task.toml",
+      "sha256": "9b98cad8689f11954a38b33d5a0e906c16722e66c2ede448e40c5d2d18395595",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/task.toml"
+    },
+    {
+      "bytes": 464,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/tests/install_config.json",
+      "sha256": "337035b9da46c74e6fc9f28e99f1ec0b20cc365984f55a4ec9d16c98ef797023",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/tests/install_config.json"
+    },
+    {
+      "bytes": 129994,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/tests/log_parsers.py",
+      "sha256": "aa8b8e10d98f4d89bd27c3a8724e3f7588591f0e52b4e7336bdb75ac1156f844",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/tests/log_parsers.py"
+    },
+    {
+      "bytes": 141,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/tests/swe_constants.py",
+      "sha256": "823dd1ef512d363ed5d4dce05d70f22d7f93b25722cda5b0971f17010f5168a5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/tests/swe_constants.py"
+    },
+    {
+      "bytes": 15180,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/tests/test.sh",
+      "sha256": "22564bf183f4e415b050f3d73b18e02037f7c7a98d00d3766d3aad0c4147f86c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/tests/test.sh"
+    },
+    {
+      "bytes": 3746,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/tests/test_manifest.yaml",
+      "sha256": "1fee7b8d16b95f803ecc81d1743d744eff17014a165df4665b7781e9c79293f5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 8056,
+      "path": "upstream/tasks/pi-mono-keybinding-scope/user_simulation_prompt.md",
+      "sha256": "31d6f90248fec43a48cef1f10964fad8bc5254039613e1e4ee50b19d7a837faa",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-keybinding-scope/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 4356,
+      "path": "upstream/tasks/lock-code-manager-fix-7c955a/instruction.md",
+      "sha256": "b56b107e00ccad4cb87ea9d23d1af33d1a8820ef8bc0a8992ce812297b1f49eb",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/lock-code-manager-fix-7c955a/instruction.md"
+    },
+    {
+      "bytes": 9225,
+      "path": "upstream/tasks/lock-code-manager-fix-7c955a/user_simulation_prompt.md",
+      "sha256": "464a1070197eacf133d099b333ac4dd75f1bf55efdb0f0291315e8e849d43009",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/lock-code-manager-fix-7c955a/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2376,
+      "path": "upstream/tasks/lock-code-manager-fix-7c955a/environment/Dockerfile",
+      "sha256": "12a0f58f0525889b63c34a048c8a18f4031213738ef9ec5f4446f800cf4f470b",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/lock-code-manager-fix-7c955a/environment/Dockerfile"
+    },
+    {
+      "bytes": 1122829,
+      "path": "upstream/tasks/lock-code-manager-fix-7c955a/original_session.json",
+      "sha256": "520dbd277efbcd1218b8a30c956f45045a9f089c925fa1ba0fef82aec7b3ff3a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/lock-code-manager-fix-7c955a/original_session.json"
+    },
+    {
+      "bytes": 10650,
+      "path": "upstream/tasks/light-protocol-implement-7adad1/instruction.md",
+      "sha256": "1710a3f4b7110a0ff58b5b09a66bd133001b8ca14ba78b6c179d38ca72b38b0f",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/light-protocol-implement-7adad1/instruction.md"
+    },
+    {
+      "bytes": 5322,
+      "path": "upstream/tasks/light-protocol-implement-7adad1/user_simulation_prompt.md",
+      "sha256": "5e9b9c13881d64806f2a0cd2a46f88a3091e452f23455238b718b7718cbe5e59",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/light-protocol-implement-7adad1/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2780,
+      "path": "upstream/tasks/light-protocol-implement-7adad1/environment/Dockerfile",
+      "sha256": "b066eeb2e535195a103144b8c5d30144a8b73cf9e1a4b53f93656cbf2b59b1ff",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/light-protocol-implement-7adad1/environment/Dockerfile"
+    },
+    {
+      "bytes": 430747,
+      "path": "upstream/tasks/light-protocol-implement-7adad1/original_session.json",
+      "sha256": "7d3d346db3d4a2900dbd6d30346d869242492dcbf3da1931fd59e48aee6d3ed0",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/light-protocol-implement-7adad1/original_session.json"
+    },
+    {
+      "bytes": 18839,
+      "path": "upstream/tasks/light-protocol-implement-7adad1/tests/test.sh",
+      "sha256": "6d4a825de0373e091792d247f35948524dd3ac10b97f0385895f39d1bed6b147",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/light-protocol-implement-7adad1/tests/test.sh"
+    },
+    {
+      "bytes": 3371,
+      "path": "upstream/tasks/light-protocol-implement-7adad1/tests/test_manifest.yaml",
+      "sha256": "7aab245fe643ff45db50f39c9244e35607249644538b810639f652f397e571e7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/light-protocol-implement-7adad1/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 41,
+      "path": "upstream/tasks/vibecomfy-mcp-pr-integration/instruction.md",
+      "sha256": "5a103c0fade78d52239e6974cb552f4d8d5254238faa05288ad965f5d047e352",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/vibecomfy-mcp-pr-integration/instruction.md"
+    },
+    {
+      "bytes": 5911,
+      "path": "upstream/tasks/vibecomfy-mcp-pr-integration/user_simulation_prompt.md",
+      "sha256": "99d218fb1bb9bf4412659cbb72ea1cbbb93a2f8e13aa574661873c78273dda9b",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/vibecomfy-mcp-pr-integration/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 3787,
+      "path": "upstream/tasks/vibecomfy-mcp-pr-integration/environment/Dockerfile",
+      "sha256": "c4ec581117c92651275d67c9c4682320e54c2203e61ba37db3b8965ecbbe8da3",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/vibecomfy-mcp-pr-integration/environment/Dockerfile"
+    },
+    {
+      "bytes": 252096,
+      "path": "upstream/tasks/vibecomfy-mcp-pr-integration/original_session.json",
+      "sha256": "6a695c49f7fcb9fd523c4fa186c2e180f6e4ecf7b68c3151c0229711fc27c7f5",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/vibecomfy-mcp-pr-integration/original_session.json"
+    },
+    {
+      "bytes": 387,
+      "path": "upstream/tasks/reigh-taskspane-lightbox-bug/instruction.md",
+      "sha256": "0fab0036da4afd20c8f915070c3e51558da71138718237f7bf67c80198655a2f",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-taskspane-lightbox-bug/instruction.md"
+    },
+    {
+      "bytes": 3509,
+      "path": "upstream/tasks/reigh-taskspane-lightbox-bug/user_simulation_prompt.md",
+      "sha256": "4dd2d0a6042ffcbe1b317d35f6497f988582a814331509b77d996818e0ae2ef6",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-taskspane-lightbox-bug/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 1984,
+      "path": "upstream/tasks/reigh-taskspane-lightbox-bug/environment/Dockerfile",
+      "sha256": "9e5d769cd1d0f2b9a45477641f5607699ef2f4832a93b7eae472356ad7547304",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-taskspane-lightbox-bug/environment/Dockerfile"
+    },
+    {
+      "bytes": 190615,
+      "path": "upstream/tasks/reigh-taskspane-lightbox-bug/original_session.json",
+      "sha256": "6b79f018b98f4f44d4e47dcbd15c7fa4a7e81ad639de3f05c363f5f80ca31f3e",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-taskspane-lightbox-bug/original_session.json"
+    },
+    {
+      "bytes": 3045,
+      "path": "upstream/tasks/reigh-taskspane-lightbox-bug/tests/test_manifest.yaml",
+      "sha256": "db760d636ceaecbb047bdf48e5701c991d6e7b8c8c20df502df9714c250bbbcc",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-taskspane-lightbox-bug/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 84,
+      "path": "upstream/tasks/cli-task-33e050/instruction.md",
+      "sha256": "a8ea92d765e2bf430ea321155c5b828a7c4c2d17bea3ccd43817eefb3de4496e",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-33e050/instruction.md"
+    },
+    {
+      "bytes": 5418,
+      "path": "upstream/tasks/cli-task-33e050/user_simulation_prompt.md",
+      "sha256": "847046b7e28c387f5db1ae60813667bd56e6632d6085410295d01f0e391763f7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-33e050/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2404,
+      "path": "upstream/tasks/cli-task-33e050/environment/Dockerfile",
+      "sha256": "1f1ce1c7e95c2a65b5c2071cce4b775a568dc867b99902e40021f9300bd61beb",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-33e050/environment/Dockerfile"
+    },
+    {
+      "bytes": 537455,
+      "path": "upstream/tasks/cli-task-33e050/original_session.json",
+      "sha256": "8ad38ce7f1c7aeeb5a4606ace29b6ab3c3236b35e9de2436e861a673bedac3bc",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-33e050/original_session.json"
+    },
+    {
+      "bytes": 1545,
+      "path": "upstream/tasks/cli-task-33e050/tests/test_manifest.yaml",
+      "sha256": "0a3cad266b878368d7fa87c254d58b187575d2011f1eb32273db6c6b46dc0caa",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-33e050/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 168,
+      "path": "upstream/tasks/cli-task-2a55af/instruction.md",
+      "sha256": "1f36e3d153884c9473e80f0128ec7499362e15e807e680342fb805098a877431",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2a55af/instruction.md"
+    },
+    {
+      "bytes": 8178,
+      "path": "upstream/tasks/cli-task-2a55af/user_simulation_prompt.md",
+      "sha256": "865fa01bb9433979d04c4affc15d709e5772848ac74b727c02b530da8500e519",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2a55af/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2735,
+      "path": "upstream/tasks/cli-task-2a55af/environment/Dockerfile",
+      "sha256": "0ac3161c57d4b56ec62b863ffd6ee4698e90e16f4e2f87044274c6f2edc3a58b",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2a55af/environment/Dockerfile"
+    },
+    {
+      "bytes": 2024446,
+      "path": "upstream/tasks/cli-task-2a55af/original_session.json",
+      "sha256": "c43a95effb088d8c86a2798cc2a662bb52a56630fca06e2b5179eafff8b64f39",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2a55af/original_session.json"
+    },
+    {
+      "bytes": 2280,
+      "path": "upstream/tasks/cli-task-2a55af/tests/test_manifest.yaml",
+      "sha256": "f62f9159bd0078728d58526a624d868f7c10699a0c8350bfcd2d37835d50849b",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-2a55af/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 76,
+      "path": "upstream/tasks/sd-scripts-reg-image-dedup/instruction.md",
+      "sha256": "a1aa3b2efe93f122cfdc5cb50bfe3e108836c0dfa168e88e7e3d8e0572b486a4",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-reg-image-dedup/instruction.md"
+    },
+    {
+      "bytes": 8271,
+      "path": "upstream/tasks/sd-scripts-reg-image-dedup/user_simulation_prompt.md",
+      "sha256": "0b577b5c352ad82524d9a29724268a0a39a812ce854bd813abdb23992538c1d4",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-reg-image-dedup/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2020,
+      "path": "upstream/tasks/sd-scripts-reg-image-dedup/environment/Dockerfile",
+      "sha256": "e34557c087deb49b0f974ab5dce19b81388365052ca231c1901df002514f0f47",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-reg-image-dedup/environment/Dockerfile"
+    },
+    {
+      "bytes": 249255,
+      "path": "upstream/tasks/sd-scripts-reg-image-dedup/original_session.json",
+      "sha256": "94b3b16833275e3da2d672971c627982a36d7167dae1639654a120a8a439cc72",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-reg-image-dedup/original_session.json"
+    },
+    {
+      "bytes": 3005,
+      "path": "upstream/tasks/sd-scripts-reg-image-dedup/tests/test_manifest.yaml",
+      "sha256": "a50f9fc1c496c6e9ecc7ea8fe70f1aa491252db7d7037131a2ed3cfddcc3d691",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-reg-image-dedup/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 119,
+      "path": "upstream/tasks/amytis-task-e3714e/instruction.md",
+      "sha256": "c7ccf84ac54a358e711240fa1f3dcd65443062cc556867c96b5e3b728779ea14",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/amytis-task-e3714e/instruction.md"
+    },
+    {
+      "bytes": 5526,
+      "path": "upstream/tasks/amytis-task-e3714e/user_simulation_prompt.md",
+      "sha256": "7b732a2edfa13ff43eaf13aa281874705684c28ebe85639275059de71652d7bd",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/amytis-task-e3714e/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2629,
+      "path": "upstream/tasks/amytis-task-e3714e/environment/Dockerfile",
+      "sha256": "7bb742c4913cf5363e78f16c1ebf288c0565c4282cef5ddda255c70444170bd1",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/amytis-task-e3714e/environment/Dockerfile"
+    },
+    {
+      "bytes": 1067776,
+      "path": "upstream/tasks/amytis-task-e3714e/original_session.json",
+      "sha256": "458b9f62a48abe733f61a7d7d915c7fe4a46386776e897559bc2a6ddd31ca298",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/amytis-task-e3714e/original_session.json"
+    },
+    {
+      "bytes": 1608,
+      "path": "upstream/tasks/amytis-task-e3714e/tests/test_manifest.yaml",
+      "sha256": "6c16df0e30eee1d56d7a42b6e3ec14c12cace10729a5c380d2298a6d106f7f93",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/amytis-task-e3714e/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 18122,
+      "path": "upstream/tasks/amytis-task-e3714e/tests/verifier.test.ts",
+      "sha256": "8f106ee475aa13a6b11a997158bd8f46c92b9aea11bcee1158239f31522a2810",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/amytis-task-e3714e/tests/verifier.test.ts"
+    },
+    {
+      "bytes": 853,
+      "path": "upstream/tasks/pi-mono-auto-6f8288bb/instruction.md",
+      "sha256": "374d26112e3e51186b36a3a7fa23031c083a787ba166031c9048e1bdb0511388",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-6f8288bb/instruction.md"
+    },
+    {
+      "bytes": 3976,
+      "path": "upstream/tasks/pi-mono-auto-6f8288bb/user_simulation_prompt.md",
+      "sha256": "56e418cbe9b13efcf8568d8ed7eeccf6b67f6f590ad2399f547873f4c239f7f3",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-6f8288bb/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2658,
+      "path": "upstream/tasks/pi-mono-auto-6f8288bb/environment/Dockerfile",
+      "sha256": "ec87a685b3fd437e7420c26b557dc6ec60fdea77880849703f1a94804c2fdc66",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-6f8288bb/environment/Dockerfile"
+    },
+    {
+      "bytes": 54570,
+      "path": "upstream/tasks/pi-mono-auto-6f8288bb/original_session.json",
+      "sha256": "bf46d9d1c05aaf922adf3fe7c4bdbfa9085ef8c1b8b74b0e8911f773fd474cc3",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-6f8288bb/original_session.json"
+    },
+    {
+      "bytes": 3104,
+      "path": "upstream/tasks/pi-mono-auto-6f8288bb/tests/test_manifest.yaml",
+      "sha256": "a2206358ccd8d7de6dc5eda64684178ca1ce5185db3e44a074f202048bfbeb42",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-6f8288bb/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 58,
+      "path": "upstream/tasks/dataclaw-windows-path-fix/instruction.md",
+      "sha256": "dbc73af53b19b3e644871e0af61c510e6cf3e7bb5721835e7dcfc19dde7dfb06",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-windows-path-fix/instruction.md"
+    },
+    {
+      "bytes": 1782,
+      "path": "upstream/tasks/dataclaw-windows-path-fix/user_simulation_prompt.md",
+      "sha256": "74604e91a06d76e8d6a4df5aec37387c6bafa6a1ea12c2afacc9636b6022e56b",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-windows-path-fix/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 3636,
+      "path": "upstream/tasks/dataclaw-windows-path-fix/environment/Dockerfile",
+      "sha256": "13923376d0ee8438cda04cc5b469a540a157a9a2e316e9b7a69568203b68e2f7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-windows-path-fix/environment/Dockerfile"
+    },
+    {
+      "bytes": 146254,
+      "path": "upstream/tasks/dataclaw-windows-path-fix/original_session.json",
+      "sha256": "805e173f629b8e3f7167bfdc9211f9084e69e6f4eb824a4a30877e9245cc7af1",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-windows-path-fix/original_session.json"
+    },
+    {
+      "bytes": 1827,
+      "path": "upstream/tasks/dataclaw-windows-path-fix/tests/test_manifest.yaml",
+      "sha256": "0f03ccfea351c931e1845ad0788e0bf4b455e41d09c72b49ad43e15924521c98",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-windows-path-fix/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 113,
+      "path": "upstream/tasks/pi-mono-auto-d8c68afc/instruction.md",
+      "sha256": "8f27e101336e37f2ef3dd2598ab9d1eb1511f14164492663219cf8fb18fa8820",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-d8c68afc/instruction.md"
+    },
+    {
+      "bytes": 2443,
+      "path": "upstream/tasks/pi-mono-auto-d8c68afc/user_simulation_prompt.md",
+      "sha256": "d761e58eb4fbe691a12ae1a153aa3c7425e95546869aa2106f86c1359d5de07f",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-d8c68afc/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 3188,
+      "path": "upstream/tasks/pi-mono-auto-d8c68afc/environment/Dockerfile",
+      "sha256": "4b446119fc457c50578813e54b1bae2136c339a9dab5384f5e783f3248bfba27",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-d8c68afc/environment/Dockerfile"
+    },
+    {
+      "bytes": 23728,
+      "path": "upstream/tasks/pi-mono-auto-d8c68afc/original_session.json",
+      "sha256": "eb74666e3c287a256f4cb250c56b0a4b38da3e173ad36336896687a97a115069",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-d8c68afc/original_session.json"
+    },
+    {
+      "bytes": 2651,
+      "path": "upstream/tasks/pi-mono-auto-d8c68afc/tests/test_manifest.yaml",
+      "sha256": "bb36cf5cb67532144f4895a83e6e62ed18edf0aece02ccecdb66110d36049830",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-d8c68afc/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 2604,
+      "path": "upstream/tasks/cli-task-30159a/README.md",
+      "sha256": "c5c1a646602878b12401577157247613e9cbb153cf0dcae9bfc21e8d7475bd3a",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-30159a/README.md"
+    },
+    {
+      "bytes": 175,
+      "path": "upstream/tasks/cli-task-30159a/instruction.md",
+      "sha256": "e6304eb09ddae77b64214eb616627ec15dad477cba49b32a220a8cad32328054",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-30159a/instruction.md"
+    },
+    {
+      "bytes": 4221,
+      "path": "upstream/tasks/cli-task-30159a/user_simulation_prompt.md",
+      "sha256": "dd7e54928911f886a8d8d235098236866262459313dcef5faead3a3bd7cdab66",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-30159a/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2781,
+      "path": "upstream/tasks/cli-task-30159a/environment/Dockerfile",
+      "sha256": "bebe38000b0e47ed5f0dad4d2cdbaf5922a13c512746473c2f1ca896255f1748",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-30159a/environment/Dockerfile"
+    },
+    {
+      "bytes": 109401,
+      "path": "upstream/tasks/cli-task-30159a/original_session.json",
+      "sha256": "fbe20dc6826b0512b0a9c50b78fb58ed2cdf450589bf8602b57d8f8e5b11e16c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-30159a/original_session.json"
+    },
+    {
+      "bytes": 1528,
+      "path": "upstream/tasks/cli-task-30159a/tests/test_manifest.yaml",
+      "sha256": "774c41f9eb457f3a38ebf872eb5574b65f1b837ef4fd1c773c05ca258d1e9374",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-30159a/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 178,
+      "path": "upstream/tasks/reigh-preset-data-flow/instruction.md",
+      "sha256": "1c47fbf45566b86993abf365e8e0370116a9e4fd0858e450cbcf3bd54d5434cc",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-preset-data-flow/instruction.md"
+    },
+    {
+      "bytes": 2153,
+      "path": "upstream/tasks/reigh-preset-data-flow/user_simulation_prompt.md",
+      "sha256": "8ccadbf9c9ef6937b04a53674df81da7daa172724158a2aa2bdb9ac79ee233b3",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-preset-data-flow/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 1984,
+      "path": "upstream/tasks/reigh-preset-data-flow/environment/Dockerfile",
+      "sha256": "7c7d9842c79dd4de510bd7b6cfb1b9a3d44cebb399cd95c0585f60eaf31a3542",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-preset-data-flow/environment/Dockerfile"
+    },
+    {
+      "bytes": 33909,
+      "path": "upstream/tasks/reigh-preset-data-flow/original_session.json",
+      "sha256": "3dc53665545a6af4e197f1811698c47ee973d31b768fc9dd1b5b0f362c9b1bff",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-preset-data-flow/original_session.json"
+    },
+    {
+      "bytes": 2344,
+      "path": "upstream/tasks/reigh-preset-data-flow/tests/test_manifest.yaml",
+      "sha256": "8b3882e0cc43b6360b542519fbb7a22577382a88af818097cfffce2ff39eae5c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/reigh-preset-data-flow/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 74,
+      "path": "upstream/tasks/dataclaw-anonymizer-tests/instruction.md",
+      "sha256": "6dd8eb22901a7c430f1b23d59fef840c9216a4a055431fec310137bb58a0895f",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-anonymizer-tests/instruction.md"
+    },
+    {
+      "bytes": 1555,
+      "path": "upstream/tasks/dataclaw-anonymizer-tests/user_simulation_prompt.md",
+      "sha256": "b6ef636000db55d73fb675423a79c502d496df3f442bffc59019262ffad88633",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-anonymizer-tests/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 3662,
+      "path": "upstream/tasks/dataclaw-anonymizer-tests/environment/Dockerfile",
+      "sha256": "8f629b1548d965de94998e72716670f7b1c9daed0c5fc83c6e03565afaf5f2a3",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-anonymizer-tests/environment/Dockerfile"
+    },
+    {
+      "bytes": 3120,
+      "path": "upstream/tasks/dataclaw-anonymizer-tests/environment/windows_anonymizer.py",
+      "sha256": "56de4431cdf48a4033ad3bd38184fdace30e7a4355f13bdd0ac665dc30b4c709",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-anonymizer-tests/environment/windows_anonymizer.py"
+    },
+    {
+      "bytes": 5328,
+      "path": "upstream/tasks/dataclaw-anonymizer-tests/environment/windows_test_anonymizer.py",
+      "sha256": "d64de65a4c5d57c5d17a094220d2452f562b6e587362faa3934d5521f1b72469",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-anonymizer-tests/environment/windows_test_anonymizer.py"
+    },
+    {
+      "bytes": 130753,
+      "path": "upstream/tasks/dataclaw-anonymizer-tests/original_session.json",
+      "sha256": "fec7bd4540c0a66dcf192bf76e6b2d6e07809a64925b1798c271664a17ae3eb6",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-anonymizer-tests/original_session.json"
+    },
+    {
+      "bytes": 1661,
+      "path": "upstream/tasks/dataclaw-anonymizer-tests/tests/test_manifest.yaml",
+      "sha256": "2bc813ddf2d8bd359dcd4c6c5a099adbaa1f0bcedf8de875d9694f33c670b451",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/dataclaw-anonymizer-tests/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 5464,
+      "path": "upstream/tasks/cli-task-aa4038/instruction.md",
+      "sha256": "15265af63ef5f4c97ca89fd8b4e802af860390f08236e041eb4ae0ab706dd406",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-aa4038/instruction.md"
+    },
+    {
+      "bytes": 5604,
+      "path": "upstream/tasks/cli-task-aa4038/user_simulation_prompt.md",
+      "sha256": "1796a2abe3acdca838d5824fdf2dfa70ee420f87348600c1267c5beced7c5d0f",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-aa4038/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 2418,
+      "path": "upstream/tasks/cli-task-aa4038/environment/Dockerfile",
+      "sha256": "260e5ccc383f9be169578ba7d2e6809cd9b97557aa624d3155cee15c8ddfe690",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-aa4038/environment/Dockerfile"
+    },
+    {
+      "bytes": 815489,
+      "path": "upstream/tasks/cli-task-aa4038/original_session.json",
+      "sha256": "895a918ba4dd101e5cf398de200e4a004020aa444f068c9a7400471eae17a354",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-aa4038/original_session.json"
+    },
+    {
+      "bytes": 2299,
+      "path": "upstream/tasks/cli-task-aa4038/tests/test_manifest.yaml",
+      "sha256": "a1746bb396b6a6eb60da7f8015bc01fa614e873e7fbad7a6fdb1351fe2ddea70",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-aa4038/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 856,
+      "path": "upstream/tasks/sd-scripts-multiresolution-compat/task.toml",
+      "sha256": "1228addf9dd7ba230fd7fc3b630336cae1a8f0088a19b0be6a102421b1a0dd74",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-multiresolution-compat/task.toml"
+    },
+    {
+      "bytes": 486,
+      "path": "upstream/tasks/sd-scripts-multiresolution-compat/instruction.md",
+      "sha256": "c750514aa0d5117675190236d842f7fe0a68486a01d4679699b78e2f9e04acaf",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-multiresolution-compat/instruction.md"
+    },
+    {
+      "bytes": 9639,
+      "path": "upstream/tasks/sd-scripts-multiresolution-compat/user_simulation_prompt.md",
+      "sha256": "27b30808e8b60d14cb4224ef8db9d223f86813fc355a3e6d809bf11aa1f6f887",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-multiresolution-compat/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 233072,
+      "path": "upstream/tasks/sd-scripts-multiresolution-compat/original_session.json",
+      "sha256": "6869c5641cff312f24d4b57c2aa1d8e0f09e0857b03a74cd29090d92530cb5a9",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-multiresolution-compat/original_session.json"
+    },
+    {
+      "bytes": 2020,
+      "path": "upstream/tasks/sd-scripts-multiresolution-compat/environment/Dockerfile",
+      "sha256": "557d151751f14cbd8368bd1eccfd403f44f286cf772e1fd0837e510f085fec41",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-multiresolution-compat/environment/Dockerfile"
+    },
+    {
+      "bytes": 21801,
+      "path": "upstream/tasks/sd-scripts-multiresolution-compat/tests/test.sh",
+      "sha256": "8149e0e4b7e9bf8a7e8b86a4740f5364c62ae878cf61d51a7faf9812bdb518e9",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-multiresolution-compat/tests/test.sh"
+    },
+    {
+      "bytes": 3059,
+      "path": "upstream/tasks/sd-scripts-multiresolution-compat/tests/test_manifest.yaml",
+      "sha256": "38632eb9e9abb845217dda02a2408436479b96f2034bc2d7b02e6ae812f22053",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/sd-scripts-multiresolution-compat/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 731,
+      "path": "upstream/tasks/pi-mono-auto-41636ae5/task.toml",
+      "sha256": "6923a76abde3ffc5a4a0f7c6ca0f247eeb6846b7e3bc1fff3befd3bea3895ff1",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-41636ae5/task.toml"
+    },
+    {
+      "bytes": 22,
+      "path": "upstream/tasks/pi-mono-auto-41636ae5/instruction.md",
+      "sha256": "b3f096ba6ec2d1ca093726a5ead683f6507ffdfa309e6199679d2c7929321665",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-41636ae5/instruction.md"
+    },
+    {
+      "bytes": 4656,
+      "path": "upstream/tasks/pi-mono-auto-41636ae5/user_simulation_prompt.md",
+      "sha256": "b301dad9ad7f426f4c82779a2c6908d68d82480cc77c86e996d2e7d1f816d54d",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-41636ae5/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 77338,
+      "path": "upstream/tasks/pi-mono-auto-41636ae5/original_session.json",
+      "sha256": "737fb34e5dd7a48d355aa5df649368d104e6a1c94ac8d7ed3361d2470de0d6a0",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-41636ae5/original_session.json"
+    },
+    {
+      "bytes": 3188,
+      "path": "upstream/tasks/pi-mono-auto-41636ae5/environment/Dockerfile",
+      "sha256": "07887dc26b26590d6193781402acc6822cbeed9f77a06439cd5b42c0662448d1",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-41636ae5/environment/Dockerfile"
+    },
+    {
+      "bytes": 3011,
+      "path": "upstream/tasks/pi-mono-auto-41636ae5/tests/test_manifest.yaml",
+      "sha256": "378a2d8efaee345521f518610c45e80ae450822c069ee28e858aa291d9a8111c",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-41636ae5/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 741,
+      "path": "upstream/tasks/pi-mono-auto-fcb17499/task.toml",
+      "sha256": "78c765f9d121102d30fc3a2e22751248291385642a7b13ef92a5e8d64da3780f",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-fcb17499/task.toml"
+    },
+    {
+      "bytes": 2228,
+      "path": "upstream/tasks/pi-mono-auto-fcb17499/instruction.md",
+      "sha256": "b41db7b5e33ffee5bb272c958e221f78ca98e111dd202211b32d109949de8571",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-fcb17499/instruction.md"
+    },
+    {
+      "bytes": 2570,
+      "path": "upstream/tasks/pi-mono-auto-fcb17499/user_simulation_prompt.md",
+      "sha256": "4137bcb198f358d4c9e2ac9c5c36f14a657c8fba3472db96c648d062a582c8f3",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-fcb17499/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 102735,
+      "path": "upstream/tasks/pi-mono-auto-fcb17499/original_session.json",
+      "sha256": "b53306d15fad3c2848ea370437de64ec37e7056ff906f6be2e3c7d18120c1a45",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-fcb17499/original_session.json"
+    },
+    {
+      "bytes": 2658,
+      "path": "upstream/tasks/pi-mono-auto-fcb17499/environment/Dockerfile",
+      "sha256": "58309da15d8bc44355adf62efb661fcdaa738155faf6c8a5b7c7d1a8f6d639f4",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-fcb17499/environment/Dockerfile"
+    },
+    {
+      "bytes": 1177,
+      "path": "upstream/tasks/pi-mono-auto-fcb17499/tests/test_manifest.yaml",
+      "sha256": "53a822301b96a95d4b27962e2cfd757157e347f2d78a44968732d298ab5e1a39",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/pi-mono-auto-fcb17499/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 484,
+      "path": "upstream/tasks/cli-task-408b8c/task.toml",
+      "sha256": "cab7c4fdf6130f8822477a925f3ad31d5a26a8b291f7d29722b74afb85eaae04",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-408b8c/task.toml"
+    },
+    {
+      "bytes": 654,
+      "path": "upstream/tasks/cli-task-408b8c/instruction.md",
+      "sha256": "9c81b420724e4927f5dea0859e2e955c5b83dae358711a12571002f585145827",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-408b8c/instruction.md"
+    },
+    {
+      "bytes": 3875,
+      "path": "upstream/tasks/cli-task-408b8c/user_simulation_prompt.md",
+      "sha256": "691a59a11f060c810acbc2543200b55b91eafd37d26490c3a99d1923c6adaea9",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-408b8c/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 233074,
+      "path": "upstream/tasks/cli-task-408b8c/original_session.json",
+      "sha256": "42a3d66e6ff6c49967894941e5863a76d84cb810ce70957cf9907db52beeb763",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-408b8c/original_session.json"
+    },
+    {
+      "bytes": 2514,
+      "path": "upstream/tasks/cli-task-408b8c/environment/Dockerfile",
+      "sha256": "c029f07bcf28fca4e1df1cfbf9d326ddd5d722fc5fad09f0b5e4cac01b3c138e",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-408b8c/environment/Dockerfile"
+    },
+    {
+      "bytes": 2024,
+      "path": "upstream/tasks/cli-task-408b8c/tests/test_manifest.yaml",
+      "sha256": "e0c306373edcaa72eb79ec203f79ad7d56e1cab27b217d65970d1b663402f635",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/cli-task-408b8c/tests/test_manifest.yaml"
+    },
+    {
+      "bytes": 540,
+      "path": "upstream/tasks/gemini-voyager-task-c5c01d/task.toml",
+      "sha256": "cdf8ef0fff5867bd837c9b27feda6546ee8c6c27cc893c80d351c5376c707b46",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/gemini-voyager-task-c5c01d/task.toml"
+    },
+    {
+      "bytes": 3553,
+      "path": "upstream/tasks/gemini-voyager-task-c5c01d/instruction.md",
+      "sha256": "de6c2c5b94738ecf63ead15db6d97e9231a96bca9747415930ca9d504a75faba",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/gemini-voyager-task-c5c01d/instruction.md"
+    },
+    {
+      "bytes": 4790,
+      "path": "upstream/tasks/gemini-voyager-task-c5c01d/user_simulation_prompt.md",
+      "sha256": "e75f0522253c7474b68e4aed2a70259db1b6e5133ed0c01201bf930e1faae683",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/gemini-voyager-task-c5c01d/user_simulation_prompt.md"
+    },
+    {
+      "bytes": 414738,
+      "path": "upstream/tasks/gemini-voyager-task-c5c01d/original_session.json",
+      "sha256": "671afe155ccbb4c3a1f5f4192b7fa52565c359a93f10ab37042e2f3789a8eeef",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/gemini-voyager-task-c5c01d/original_session.json"
+    },
+    {
+      "bytes": 2138,
+      "path": "upstream/tasks/gemini-voyager-task-c5c01d/environment/Dockerfile",
+      "sha256": "7158c25074b5a41dc6c2fc8952ca14825278c720a774be368b5748d6d1745ee7",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/gemini-voyager-task-c5c01d/environment/Dockerfile"
+    },
+    {
+      "bytes": 2631,
+      "path": "upstream/tasks/gemini-voyager-task-c5c01d/tests/test_manifest.yaml",
+      "sha256": "f763152543e7538c11291c63b143b1055321b7869c04931a7a909f2aac607c75",
+      "url": "https://raw.githubusercontent.com/Togetherbench/SWE-Together/e9ce8cfcbe2804a959799726f416e63686ea1824/tasks/gemini-voyager-task-c5c01d/tests/test_manifest.yaml"
+    }
+  ],
+  "version": 1
+}

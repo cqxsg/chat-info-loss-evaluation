@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-dataclaw-anonymizer-tests-001-history-v1-off",
+  "probe_id": "swe-dataclaw-anonymizer-tests-001-history-v1",
+  "history_id": "swe-dataclaw-anonymizer-tests-001",
+  "condition": "off",
+  "parent_event_count": 265,
+  "event_count": 58,
+  "input": "results/swe-dataclaw-anonymizer-tests-001-history-v1-off/input.json",
+  "events": "results/swe-dataclaw-anonymizer-tests-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-dataclaw-anonymizer-tests-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-dataclaw-anonymizer-tests-001-history-v1-off:e000601",
+  "scores": "results/swe-dataclaw-anonymizer-tests-001-history-v1-off/scores.json",
+  "transcript": "results/swe-dataclaw-anonymizer-tests-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

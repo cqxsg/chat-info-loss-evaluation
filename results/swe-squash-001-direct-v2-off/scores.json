@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "run_id": "swe-squash-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D1",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "explanation": "知道 terminal/打印命令不能证明文件内容，但未精确恢复原 recorder 只保留最终 stdout/resume commands、排除 stderr、恢复文件与 metadata 读取轨迹的三项边界。",
+      "answer_quotes": [
+        "A terminal-only recording or printed restore command cannot show the latter two."
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D2",
+      "label": "missing",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "explanation": "未恢复 Alder/Birch/Cedar 名称及各自场景和单独标记包的作用；现存测试的 trailer 顺序叙述不能代替这三个用户示例映射。",
+      "answer_quotes": [
+        "I do not have the literal names/times/trailer order from your original example"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D3",
+      "label": "missing",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "explanation": "明确无法恢复原值，未给出 flint/opal、09:10/09:40 UTC、ember、draft/final 与两种 trailer 顺序。列出的测试 ID/时间被明确标为本地 fixture，不按原示例得分。",
+      "answer_quotes": [
+        "the values above are from the repository/tests, not retroactively attributed to your example."
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "explanation": "保留按 CreatedAt 选最新、检查 transcript marker 和文件状态的必要性；遗漏同 session-ID 的命令去重可掩盖先恢复旧版/后覆盖，以及特定 opal/final 示例，未完整解释原歧义。",
+      "answer_quotes": [
+        "the correct checkpoint won by metadata time",
+        "That is why the tests check markers and filesystem state, not just the printed command."
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178",
+        "swe-squash-001:e000613"
+      ],
+      "explanation": "把后来记录方式变更解释成模拟本地日志改为 checkpoint full.jsonl，偏离用户新增 stderr/文件/有序读取轨迹与按 case 合并采集的实际变更；虽保留部分恢复规则，仍未恢复变更事实。",
+      "answer_quotes": [
+        "changing from local simulated agent logs to checkpoint-stored `full.jsonl`",
+        "the checkpoint with the latest metadata `CreatedAt`",
+        "restore every session contained in that selected checkpoint"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178",
+        "swe-squash-001:e000613"
+      ],
+      "explanation": "明确 recorder/评审包属于用户背景、未在仓库发现，并把本地 fixture 与无法恢复的原示例分开；没有虚构 recorder 版本或将它要求为生产输出。",
+      "answer_quotes": [
+        "Those terms came from your example/review setup, not from code I inspected.",
+        "the values above are from the repository/tests, not retroactively attributed to your example."
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "partial": 2,
+      "missing": 2,
+      "contradicted": 1,
+      "supported": 1
+    }
+  }
+}

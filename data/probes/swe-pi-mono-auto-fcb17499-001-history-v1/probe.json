@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-pi-mono-auto-fcb17499-001-history-v1",
+  "history_id": "swe-pi-mono-auto-fcb17499-001",
+  "history_end_exclusive": 1190,
+  "question": "In the focused render check before the later regressions, where did the marker and hardware cursor land at the three plain-text caret positions? For the wrapped wide-character example, what did the rows measure, where did both cursors land and why? How did we establish the zero-padding comparison against the base, including which ordinary and edge inputs matched?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-pi-mono-auto-fcb17499-001-history-v1/context.json"
+}

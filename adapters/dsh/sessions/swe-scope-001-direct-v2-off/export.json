@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-scope-001-direct-v2-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 2559660,
+      "sha256": "c12c281614dee7ac6565e834d614f0e3f75f17f96178d0135f8d0fe9633094e3"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 84622,
+      "sha256": "d877e740294e5bcacf00d0dafa61e2f758e884d731db4f2f52ea18e06c236f6d"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-pi-mono-auto-41636ae5-001-history-v1-on",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1274874,
+      "sha256": "cdb974e86b28744873ac84730a14e678272a0513827fb976f56fdac66812c600"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 49495,
+      "sha256": "44efa005502dbdf740aad7e41ae6e73b79bc242d4424afa73e8965eaa54f0f62"
+    }
+  ]
+}

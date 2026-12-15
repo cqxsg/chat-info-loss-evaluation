@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-reload-001-direct-v2",
+  "history_id": "swe-reload-001",
+  "history_end_exclusive": 615,
+  "question": "When we first reviewed extension reloads, what were the cases called, which mode did each run in, and what state did each start from? How was the example extension supposed to behave in each case? What could the original recorder capture? To tell whether the whole reload had worked, what else did we need to check, and in what order?\n\nWhich review steps did the later change in recording replace? What requirements still applied in each mode? Which scenarios did I give as examples, and which did we actually run?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-reload-001-direct-v2/context.json"
+}

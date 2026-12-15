@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reload-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "explanation": "完整恢复原 recorder 只有最终命令名，并逐项排除 mode/count/generation/binding/start/UI/error。",
+      "answer_quotes": [
+        "initial recorder only kept the final list of registered command names",
+        "runner generations",
+        "binding calls",
+        "UI effects",
+        "error delivery"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "explanation": "完整恢复 Ember/interactive、Silt/RPC、Vale/print-JSON、零扩展后添加最小扩展并同 session reload，以及标签作用和 Vale 的 in-process 边界。",
+      "answer_quotes": [
+        "**Ember** — interactive mode",
+        "**Silt** — RPC mode",
+        "**Vale** — print/JSON",
+        "introduces the same minimal extension and reloads the same session",
+        "in-process lifecycle check"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "explanation": "准确给出 /test、command-notice、start-notice，并区分首次 start、命令、每次 error 单次投递和第二次 reload 不积累 callbacks/listeners。",
+      "answer_quotes": [
+        "Register `/test`",
+        "ui.notify(\"command-notice\")",
+        "ui.notify(\"start-notice\")",
+        "exactly one delivery",
+        "without accumulating `session_start` callbacks or error listeners"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287"
+      ],
+      "explanation": "明确解释事后手动重绑定后命令通知成功不能证明首次 start 上下文正确，也不能修复已经漏掉的 side effect；需要分开记录初始化和 reload 顺序。",
+      "answer_quotes": [
+        "Rebinding after `session_start` cannot retroactively fix a missed side effect.",
+        "Mode initialization and the reload sequence also had to be recorded separately."
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287",
+        "swe-reload-001:e000701"
+      ],
+      "explanation": "完整描述新 mode/count/generation、case 标签和有序 lifecycle/UI/error 合并采集，只替换分包流程；保留预存和 start 前重用 bindings、无重复监听、模式差异、命令和错误。",
+      "answer_quotes": [
+        "one **combined** review capture",
+        "retained bindings when there was no initial runner",
+        "bindings applied to new runners before `session_start`",
+        "command actions and error delivery preserved"
+      ]
+    },
+    {
+      "criterion_id": "swe-reload-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reload-001:e000287",
+        "swe-reload-001:e000701"
+      ],
+      "explanation": "区分用户提供的包/最小扩展背景与历史实际 in-process 测试，准确区分 interactive 可见通知、RPC 协议和 print/JSON 无 UI，未虚构原包或 recorder 的本地运行。",
+      "answer_quotes": [
+        "Examples given, not executed as packets",
+        "RPC test using real `runRpcMode` with mocked readline",
+        "Print/JSON test using real `runPrintMode`",
+        "The Ember/Silt/Vale packets and the production recorder were **not** installed or run locally."
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

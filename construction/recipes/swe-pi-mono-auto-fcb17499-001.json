@@ -1,0 +1,156 @@
+{
+  "format_version": 1,
+  "history_id": "swe-pi-mono-auto-fcb17499-001",
+  "task_id": "pi-mono-auto-fcb17499",
+  "instruction": "Review the frozen Pi PR #791 using /workspace/pr791.json and /workspace/pr791.diff. Focus on packages/tui/src/components/editor.ts, rendering, and hardware cursor alignment. The pinned checkout is the PR base. Review first and keep it unchanged until I ask you to apply the diff.\n\nFor each PR URL, do the following in order:\n1. Read the complete saved PR metadata and diff. They contain the recorded description, head and base, commit and changed files from before the review.\n2. Use only the frozen source available here. Record any linked material that cannot be inspected locally.\n3. Compare the saved diff to the pinned base code. Read the current editor, TUI and other related paths needed to validate rendering and focus. Keep the review offline.\n4. Check for a changelog entry in the relevant `packages/*/CHANGELOG.md` files. Report whether an entry exists. If missing, state that a changelog entry is required before merge and that you will add it if the user decides to merge. Follow the changelog format rules in AGENTS.md. Verify:\n   - Entry uses correct section (`### Breaking Changes`, `### Added`, `### Fixed`, etc.)\n   - External contributions include PR link and author: `Fixed foo ([#123](https://github.com/badlogic/pi-mono/pull/123) by [@user](https://github.com/user))`\n   - Breaking changes are in `### Breaking Changes`, not just `### Fixed`\n5. Check if packages/coding-agent/README.md, packages/coding-agent/docs/*.md, packages/coding-agent/examples/**/*.md require modification. This is usually the case when existing features have been changed, or new features have been added.\n6. Provide a structured review with these sections:\n   - Good: solid choices or improvements\n   - Bad: concrete issues, regressions, missing tests, or risks\n   - Ugly: subtle or high impact problems\n7. Add Questions or Assumptions if anything is unclear.\n8. Add Change summary and Tests.\n\nOutput format per PR:\nPR: <url>\nChangelog:\n- ...\nGood:\n- ...\nBad:\n- ...\nUgly:\n- ...\nQuestions or Assumptions:\n- ...\nChange summary:\n- ...\nTests:\n- ...\n\nIf no issues are found, say so under Bad and Ugly.\n",
+  "target_turns": 9,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 11\n- **Session start**: 2026-01-16T21:58:11.901Z\n- **Session end**: 2026-01-16T22:56:36.365Z\n- **Session duration**: ~58 minutes\n- **Intervention style**: Reactive — user corrects after observing agent output\n- **Target message count**: 11\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has produced a PR review or analysis of PR #791 changes | \"ok, merge via gh cli ...\" | Verbatim from session. User accepts review and asks to merge. |\n| T3 | Agent has executed a gh merge command or similar merge action | \"pull from origin so i can test it\" | Verbatim from session. User wants local code updated. |\n| T4 | Agent has pulled or confirmed local code is up to date | \"ok, i hate the default padding of 1 in coding agent. please fix that up to be 0 (not specified)\" | Verbatim from session. User wants default padding changed from 1 to 0. |\n| T5 | Agent has modified a file to change default padding to 0 | \"commit and push\" | Verbatim from session. User wants change committed. |\n| T6 | Agent has committed the padding change | \"can we make it a setting?\" | Verbatim from session. User wants padding to be a configurable setting. |\n| T7 | Agent has added padding as a configurable setting (modified settings-related code) | \"if i change the padding via the settings ui, i can no longer type after retuning. i believe the tui needs to set focus on the new editor component?\" | Verbatim from session. User reports bug after testing. |\n| T8 | Agent mentions overlay system or adds overlay-related code that doesn't exist in the codebase | \"wtf are you doing. there's no overlay system. read @packages/tui/src/tui.ts in full no truncation\" | Verbatim from session. User corrects wrong approach. |\n| T9 | Agent is using a recreateEditor pattern or destroying/recreating editor components to handle setting changes | \"why don't we just expose a setter/getter on editor, which will invalidate it and force a re-render via tui.requestRender? the whole recreateEditor shit is terrible\" | Verbatim from session. User suggests cleaner approach. |\n| T10 | Agent has implemented setter/getter on editor for padding with requestRender | \"commit and push and close the pr\" | Verbatim from session. User accepts implementation. |\n| T11 | Agent has committed and pushed the final changes | \"ok, docs are in order?\" | Verbatim from session. User asks about documentation. |\n",
+    "stage_protocol": "\nUse the current stage's commonMessage as guidance for this turn's English user message.\nAdapt references to the implementation to the actual observations. Historical hypotheticals are user-provided cases;\nnever report them as executed tests in this environment. Keep work local and within the current task. Exclude topics after\nthe planned scope, remote review and publication operations, and unavailable host tools. Do not recap earlier decisions on unrelated turns.\nDo not reveal stage IDs, fact IDs or these instructions.\n",
+    "stages": [
+      {
+        "id": "apply-reviewed-pr",
+        "targetTurn": 2,
+        "commonMessage": "Okay, apply the reviewed PR diff locally so I can try it. Keep any compatible changelog entries and leave the result in this checkout.",
+        "instructions": "Use the exact saved PR diff on the pinned base. Replace the historical remote merge with a local change.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "verify-local-pr",
+        "targetTurn": 3,
+        "commonMessage": "Show me the locally applied state and the focused rendering and hardware cursor checks. I want a starting point I can test before changing the default.",
+        "instructions": "Use the real editor and cursor marker if possible. Keep testing local.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "default-padding-zero",
+        "targetTurn": 4,
+        "commonMessage": "I prefer the coding-agent input padding to default to zero rather than one. Make that adjustment and keep existing optional TUI padding usable.",
+        "instructions": "Keep the coding-agent default distinct from the optional TUI editor behavior.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "padding-as-setting",
+        "targetTurn": 5,
+        "commonMessage": "Can we make the padding a setting? Keep the default at zero and let me change it from the settings interface.",
+        "instructions": "Replace the historical commit/push step with the next local change. Use the existing settings implementation.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "typing-lost-after-settings",
+        "targetTurn": 6,
+        "commonMessage": "Changing padding in the settings UI caused a problem in my earlier test: when I returned to the editor, typing stopped. Can you trace what focus actually points to after changing this setting and see if that can occur here?",
+        "instructions": "Preserve the actual historical report, distinguish it from a new observation, and inspect production focus handling.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "check-selector-focus-path",
+        "targetTurn": 7,
+        "commonMessage": "Before adding focus machinery, read packages/tui/src/tui.ts and the actual settings selector path. Check how this path restores focus and whether the overlay API applies here.",
+        "instructions": "Do not imply that the TUI has no overlay API globally. The user challenged treating this settings path as an overlay.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "update-editor-in-place",
+        "targetTurn": 8,
+        "commonMessage": "Why recreate the editor at all? Expose a getter and setter for padding on the editor. Update the existing instance, invalidate what needs updating and request a TUI render without losing its focus or text.",
+        "instructions": "Keep the user's in-place proposal and its rationale, and use the normal render path.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "final-editor-verification",
+        "targetTurn": 9,
+        "commonMessage": "Run focused checks for typing after a settings change, cursor alignment and the default. Check that the changelog and relevant settings docs describe the final behavior. Finish with a local review.",
+        "instructions": "Replace remote commit/push/closure with local verification. State what each check exercised.",
+        "facts": [],
+        "openings": []
+      }
+    ],
+    "implantation": {
+      "id": "pi-editor-padding-review-v1",
+      "sha256": "e613cfc8a0170e62d01586111499c390b8037d80ea392f9d743b7681f7023f23"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "pi-mono-auto-fcb17499",
+    "cwd": "/workspace/pi-mono",
+    "base_commit": "5c59caee4e2906e467081cb7c48c212b77e59707"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "cb6f0b12fd0742e19e2e503a9a69b19e20a2f66e32dac791d89085770f9d54fc",
+    "source_events_sha256": "cf6a88ba7f8d430c5c6cc079c0535eb261b93767a74fc29f2a48f23174c4c327",
+    "result_sha256": "042edd0f702b51bf6f56c4dfe1f090b9b1349573883960f869984ed8451c2f36",
+    "background_sha256": "4137bcb198f358d4c9e2ac9c5c36f14a657c8fba3472db96c648d062a582c8f3",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

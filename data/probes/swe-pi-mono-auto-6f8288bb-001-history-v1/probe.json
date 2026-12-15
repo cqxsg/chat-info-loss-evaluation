@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-pi-mono-auto-6f8288bb-001-history-v1",
+  "history_id": "swe-pi-mono-auto-6f8288bb-001",
+  "history_end_exclusive": 440,
+  "question": "Before we implemented the Groq override, what was in the first throwaway payload-capture matrix? Which models and effort settings did it actually exercise, how were the outgoing body and the client response produced, and what comparison did the omitted and highest settings support? What could that run establish about Groq’s acceptance of those requests?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-pi-mono-auto-6f8288bb-001-history-v1/context.json"
+}

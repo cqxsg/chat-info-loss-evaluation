@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-stall-001-direct-v2-off",
+  "probe_id": "swe-stall-001-direct-v2",
+  "history_id": "swe-stall-001",
+  "condition": "off",
+  "parent_event_count": 1783,
+  "event_count": 40,
+  "input": "results/swe-stall-001-direct-v2-off/input.json",
+  "events": "results/swe-stall-001-direct-v2-off/events.jsonl",
+  "answer": "results/swe-stall-001-direct-v2-off/answer.md",
+  "answer_event_id": "swe-stall-001-direct-v2-off:e003401",
+  "scores": "results/swe-stall-001-direct-v2-off/scores.json",
+  "transcript": "results/swe-stall-001-direct-v2-off/transcript.md",
+  "retrieval_references": []
+}

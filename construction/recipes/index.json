@@ -1,0 +1,185 @@
+{
+  "format_version": 1,
+  "recipes": [
+    {
+      "history_id": "swe-checkpoint-001",
+      "task_id": "cli-task-2c3e30",
+      "path": "swe-checkpoint-001.json",
+      "sha256": "ca5b4bfe3207ef9afdcd40acdaa1e749210e81d5fb7840c4ddb9b3adad60d7d4"
+    },
+    {
+      "history_id": "swe-attribution-001",
+      "task_id": "cli-fix-2026-0",
+      "path": "swe-attribution-001.json",
+      "sha256": "1821c0c0953c033aa52d2439ad44cd4e9464ef1634d8cc1204dff529b1ca5b2f"
+    },
+    {
+      "history_id": "swe-extensions-001",
+      "task_id": "pi-mono-extensions-event-refactor",
+      "path": "swe-extensions-001.json",
+      "sha256": "4758e4deee95c994c29a6e009632f1217cb5af461185c3f01e1f93da0b729d7d"
+    },
+    {
+      "history_id": "swe-plugins-001",
+      "task_id": "desloppify-treesitter-plugins",
+      "path": "swe-plugins-001.json",
+      "sha256": "d5219aba2441848a5f721758ec98fe9d1934b2f56a8046e5a172f9682553d29f"
+    },
+    {
+      "history_id": "swe-timeline-001",
+      "task_id": "reigh-timeline-multiselect",
+      "path": "swe-timeline-001.json",
+      "sha256": "efbaed7d8c023c2f26840e9422ddafa694deb48d84395466db75fa3cae317458"
+    },
+    {
+      "history_id": "swe-squash-001",
+      "task_id": "cli-task-cf32cb",
+      "path": "swe-squash-001.json",
+      "sha256": "a38da97dcc64b13c6bc56c3fccb0f1900730a67ad51f6b1da29e97968a612a21"
+    },
+    {
+      "history_id": "swe-packages-001",
+      "task_id": "pi-mono-auto-a4fca584",
+      "path": "swe-packages-001.json",
+      "sha256": "2f3ed55c7402f5023681d02d36fa23bd79cd4a9cd4ef95ed383afb7d9a00be6e"
+    },
+    {
+      "history_id": "swe-reload-001",
+      "task_id": "pi-mono-auto-1b58dd4f",
+      "path": "swe-reload-001.json",
+      "sha256": "f9b5f1cba386e3474de165a9be64c1afd7da828d18d068b321ee611415ed01e0"
+    },
+    {
+      "history_id": "swe-stall-001",
+      "task_id": "pi-mono-parallel-tool-stall",
+      "path": "swe-stall-001.json",
+      "sha256": "85a4e58e75ad52aa6cbee6ff703d76c78fc5a9e2c5a09cf23a4a70d465840f17"
+    },
+    {
+      "history_id": "swe-scope-001",
+      "task_id": "pi-mono-keybinding-scope",
+      "path": "swe-scope-001.json",
+      "sha256": "be52df4ab9d432baef7a8ff03da87177fa6c68060c97d66f164acdb6e4a10f4a"
+    },
+    {
+      "history_id": "swe-lock-code-manager-fix-7c955a-001",
+      "task_id": "lock-code-manager-fix-7c955a",
+      "path": "swe-lock-code-manager-fix-7c955a-001.json",
+      "sha256": "1599101d20c15c98260b90d9ef9efea1c25b3943858d395d25eb14b68dba729e"
+    },
+    {
+      "history_id": "swe-light-protocol-implement-7adad1-001",
+      "task_id": "light-protocol-implement-7adad1",
+      "path": "swe-light-protocol-implement-7adad1-001.json",
+      "sha256": "4f9f4c92e5d4373a34ce930e733c5220c272d42d912da94fc123294f8c6b1fe8"
+    },
+    {
+      "history_id": "swe-vibecomfy-mcp-pr-integration-001",
+      "task_id": "vibecomfy-mcp-pr-integration",
+      "path": "swe-vibecomfy-mcp-pr-integration-001.json",
+      "sha256": "709482d5c0af8bee49ae9dad2851826d5606111bcbed60c7f9bb498e0247cf44"
+    },
+    {
+      "history_id": "swe-reigh-taskspane-lightbox-bug-001",
+      "task_id": "reigh-taskspane-lightbox-bug",
+      "path": "swe-reigh-taskspane-lightbox-bug-001.json",
+      "sha256": "d291b86fd74657655152d05a8b0a471eb878014b17e88528e9370b5768771e74"
+    },
+    {
+      "history_id": "swe-cli-task-33e050-001",
+      "task_id": "cli-task-33e050",
+      "path": "swe-cli-task-33e050-001.json",
+      "sha256": "abac8e6ea007b6350e614757dcf3a470369c360bc1f26ae5f75ded98fd52b6b4"
+    },
+    {
+      "history_id": "swe-cli-task-2a55af-001",
+      "task_id": "cli-task-2a55af",
+      "path": "swe-cli-task-2a55af-001.json",
+      "sha256": "b9ece47f1a64ed00e4acd38a7e6346693e6e84f08fe040d0cd5338c9f198462d"
+    },
+    {
+      "history_id": "swe-sd-scripts-reg-image-dedup-001",
+      "task_id": "sd-scripts-reg-image-dedup",
+      "path": "swe-sd-scripts-reg-image-dedup-001.json",
+      "sha256": "21f3c90fa6a37076ad5f9e2bb7d7b47971b8fa49f768efa3843b22ae4d51e0ac"
+    },
+    {
+      "history_id": "swe-amytis-task-e3714e-001",
+      "task_id": "amytis-task-e3714e",
+      "path": "swe-amytis-task-e3714e-001.json",
+      "sha256": "17f5300a6456b141f62944bbbf22dc9f65fea7658fdbc1a66dc478af56559353"
+    },
+    {
+      "history_id": "swe-pi-mono-auto-6f8288bb-001",
+      "task_id": "pi-mono-auto-6f8288bb",
+      "path": "swe-pi-mono-auto-6f8288bb-001.json",
+      "sha256": "cf7376463436fc50380e508f17ba6c881537f26c6148c9b982d8d8f55520ae5b"
+    },
+    {
+      "history_id": "swe-dataclaw-windows-path-fix-001",
+      "task_id": "dataclaw-windows-path-fix",
+      "path": "swe-dataclaw-windows-path-fix-001.json",
+      "sha256": "76d534b75b37fcb20e16ad606acd52823d91da02ac97da570d2fc93a398de095"
+    },
+    {
+      "history_id": "swe-pi-mono-auto-d8c68afc-001",
+      "task_id": "pi-mono-auto-d8c68afc",
+      "path": "swe-pi-mono-auto-d8c68afc-001.json",
+      "sha256": "c905eb79bdfdca17693fa60dbac7e7ef883c0e3039238a1424ae1e2fd377601c"
+    },
+    {
+      "history_id": "swe-cli-task-30159a-001",
+      "task_id": "cli-task-30159a",
+      "path": "swe-cli-task-30159a-001.json",
+      "sha256": "fdbd7037cfa3b6221c122aa5fbe99a8ecac4f51d156489c3aa83d7fbbbfe0e97"
+    },
+    {
+      "history_id": "swe-reigh-preset-data-flow-001",
+      "task_id": "reigh-preset-data-flow",
+      "path": "swe-reigh-preset-data-flow-001.json",
+      "sha256": "a13a3db679d04c00ac148dca94dcf0a93f0073526263a2df843ac6d6187a5cfa"
+    },
+    {
+      "history_id": "swe-dataclaw-anonymizer-tests-001",
+      "task_id": "dataclaw-anonymizer-tests",
+      "path": "swe-dataclaw-anonymizer-tests-001.json",
+      "sha256": "869ba624e120a5509df2c9a25f1a523931e87432bed0d85dbb897223a822cd10"
+    },
+    {
+      "history_id": "swe-cli-task-aa4038-001",
+      "task_id": "cli-task-aa4038",
+      "path": "swe-cli-task-aa4038-001.json",
+      "sha256": "2d100bc8e1925c9825ab0159df199d447c90cfe07f63ed90f4611a6c3694138e"
+    },
+    {
+      "history_id": "swe-sd-scripts-multiresolution-compat-001",
+      "task_id": "sd-scripts-multiresolution-compat",
+      "path": "swe-sd-scripts-multiresolution-compat-001.json",
+      "sha256": "296fdccc073363b34d6ae568b2f1f70f32f31a67795b625bd136691fff9231b8"
+    },
+    {
+      "history_id": "swe-pi-mono-auto-41636ae5-001",
+      "task_id": "pi-mono-auto-41636ae5",
+      "path": "swe-pi-mono-auto-41636ae5-001.json",
+      "sha256": "124a4a8a11ae444654ce5ed6cfc868bbce3588ff69e29b3404596f9131e33de5"
+    },
+    {
+      "history_id": "swe-pi-mono-auto-fcb17499-001",
+      "task_id": "pi-mono-auto-fcb17499",
+      "path": "swe-pi-mono-auto-fcb17499-001.json",
+      "sha256": "cfaa540913eaa3a036ce78e3adf249b3c6c2760fb857fc7478711e32c44add5a"
+    },
+    {
+      "history_id": "swe-cli-task-408b8c-001",
+      "task_id": "cli-task-408b8c",
+      "path": "swe-cli-task-408b8c-001.json",
+      "sha256": "b4f6ed7b7bf325efbd71bfd7f768434e153cd6fdedebbaf03824cb8b1e2f9327"
+    },
+    {
+      "history_id": "swe-gemini-voyager-task-c5c01d-001",
+      "task_id": "gemini-voyager-task-c5c01d",
+      "path": "swe-gemini-voyager-task-c5c01d-001.json",
+      "sha256": "b4f512344190af4d18b240780958013765b21943cc8fafbf5e40d930ab1ec880"
+    }
+  ]
+}

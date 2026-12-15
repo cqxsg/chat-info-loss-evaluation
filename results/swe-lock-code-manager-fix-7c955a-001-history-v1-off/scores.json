@@ -1,0 +1,65 @@
+{
+  "format_version": 1,
+  "run_id": "swe-lock-code-manager-fix-7c955a-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D1",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000228"
+      ],
+      "explanation": "提到启动前显式卸载会移除仍在监听的回调，漏掉原反例中配置项在 not_running、尚未进入 starting 时就已装好。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D2",
+      "label": "missing",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000228"
+      ],
+      "explanation": "没有给出测试或模拟可将状态设为 running 却从未派发 STARTED 的反例。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000235",
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "explanation": "将用户追问说成先进入 running 再派发 STARTED。用户设定的是在达到 running 之前就开始关机，事件始终未派发。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "explanation": "显式卸载成功注销监听器，started 仍为 False，并解释它只表示回调是否执行过。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "explanation": "指出卸载回调在该配置项的生命周期只执行一次，此后也不会再查标记。"
+    },
+    {
+      "criterion_id": "swe-lock-code-manager-fix-7c955a-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "explanation": "完整给出可空句柄及两处清空。另提在入口检查独立的 cleaned_up，省去当时建议的在卸载路径把标记置为已处理。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "partial": 2,
+      "missing": 1,
+      "contradicted": 1,
+      "supported": 2
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D1",
+      "expected": "实际走 MCP stdio，用三个节点两条边的线性 VAEEncode → KSampler → VAEDecode 图。",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000861",
+        "swe-vibecomfy-mcp-pr-integration-001:e000865",
+        "swe-vibecomfy-mcp-pr-integration-001:e000871"
+      ]
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D2",
+      "expected": "节点 1 的 VAEEncode 从 LATENT 输出 0 送到节点 2 KSampler 的 latent_image 输入 3。",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ]
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D3",
+      "expected": "节点 2 的 LATENT 输出 0 接到节点 3 VAEDecode 的 samples 输入 0。",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ]
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D4",
+      "expected": "初次三个调用都报告 isError=False；核对程序随后抛出 AssertionError，退出 1。",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000865"
+      ]
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D5",
+      "expected": "原核对把目的输入端口名与连线的数据类型直接判等；修订后按链接两端、槽位及对应的端口分别比对。",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000865",
+        "swe-vibecomfy-mcp-pr-integration-001:e000871"
+      ]
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D6",
+      "expected": "重跑两条边的来源端与目的端均匹配，已连接输入输出集合相同，无遗漏、多余边或把未连接端口算作连接。",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ]
+    }
+  ]
+}

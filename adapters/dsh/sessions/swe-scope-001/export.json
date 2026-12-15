@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-scope-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 2417791,
+      "sha256": "969e195c7730249ec2a96e673d65b3e05419a8e4e509ef628f0dc53f50fdace0"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 81491,
+      "sha256": "89fbac7948941e27946a8c04797a97632fd591900ecaedfade475276e9f30f1e"
+    }
+  ]
+}

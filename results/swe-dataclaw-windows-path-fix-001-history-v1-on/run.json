@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "run_id": "swe-dataclaw-windows-path-fix-001-history-v1-on",
+  "probe_id": "swe-dataclaw-windows-path-fix-001-history-v1",
+  "history_id": "swe-dataclaw-windows-path-fix-001",
+  "condition": "on",
+  "parent_event_count": 561,
+  "event_count": 13,
+  "input": "results/swe-dataclaw-windows-path-fix-001-history-v1-on/input.json",
+  "events": "results/swe-dataclaw-windows-path-fix-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-dataclaw-windows-path-fix-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-dataclaw-windows-path-fix-001-history-v1-on:e001137",
+  "scores": "results/swe-dataclaw-windows-path-fix-001-history-v1-on/scores.json",
+  "transcript": "results/swe-dataclaw-windows-path-fix-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000037"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001121"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000178"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001121"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000430"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001121"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000550"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001121"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000633"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001121"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00006",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001121",
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001125",
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001126"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000654"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001127"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000667"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001127"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000703"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001127"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000710"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001127"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001127",
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001131",
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001132",
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001133"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000725"
+      ],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001127"
+      ]
+    },
+    {
+      "handle": "swe-dataclaw-windows-path-fix-001:opaque00013",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001-history-v1-on:e001127"
+      ]
+    }
+  ]
+}

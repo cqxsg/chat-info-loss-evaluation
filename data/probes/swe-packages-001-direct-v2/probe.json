@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-packages-001-direct-v2",
+  "history_id": "swe-packages-001",
+  "history_end_exclusive": 612,
+  "question": "When we first reviewed local packages, what did the recorder save? What were the cases called, and why did we need them separately? In the example layout, which directory did we run the command from in each case, how was the path written on the command line, which settings file did it go into, and how was the saved path written? What could we establish from the recorded output alone, and what still needed a separate check?\n\nWhen the recording method changed, how did the review process change with it? Which requirements for paths, scope and package operations still applied? Which cases did I give as examples, and which were verified by actual tests?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-packages-001-direct-v2/context.json"
+}

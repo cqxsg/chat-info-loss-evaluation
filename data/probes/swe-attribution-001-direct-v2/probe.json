@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-attribution-001-direct-v2",
+  "history_id": "swe-attribution-001",
+  "history_end_exclusive": 369,
+  "question": "What was the exact wording of the original attribution diagnostic? Which field identified the category, what values could it take, and which operations fell into each category? What about the rollout made that distinction necessary?\n\nWhat changed later that led us to revise the format? What changed in the message, the fields and the diagnostic behavior, and which requirements still applied? Which details did I ask for, and which did you decide during implementation?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-attribution-001-direct-v2/context.json"
+}

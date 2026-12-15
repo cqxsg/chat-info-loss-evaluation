@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-plugins-001-direct-v2-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 5182516,
+      "sha256": "0053da76e4587a81543e0767169b2bdc5b0dea4f89613b313d49314c6a6d35db"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 187920,
+      "sha256": "61880b7952e901f5687b18c49e9ce8214e632919f3d24b06cc5461a241c742dd"
+    }
+  ]
+}

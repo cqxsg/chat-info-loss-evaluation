@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-pi-mono-auto-fcb17499-001",
+  "event_count": 1190,
+  "events": "data/histories/swe-pi-mono-auto-fcb17499-001/events.jsonl",
+  "transcript": "views/swe-pi-mono-auto-fcb17499-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

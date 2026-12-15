@@ -1,0 +1,615 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-2a55af-001-history-v1-on",
+  "probe_id": "swe-cli-task-2a55af-001-history-v1",
+  "history_id": "swe-cli-task-2a55af-001",
+  "condition": "on",
+  "parent_event_count": 2464,
+  "event_count": 65,
+  "input": "results/swe-cli-task-2a55af-001-history-v1-on/input.json",
+  "events": "results/swe-cli-task-2a55af-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-cli-task-2a55af-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-cli-task-2a55af-001-history-v1-on:e004760",
+  "scores": "results/swe-cli-task-2a55af-001-history-v1-on/scores.json",
+  "transcript": "results/swe-cli-task-2a55af-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000025"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004644"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000035"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004644"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000037"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004644"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000057"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004644"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00005",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004644",
+        "swe-cli-task-2a55af-001-history-v1-on:e004721",
+        "swe-cli-task-2a55af-001-history-v1-on:e004722"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000630"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004650",
+        "swe-cli-task-2a55af-001-history-v1-on:e004654",
+        "swe-cli-task-2a55af-001-history-v1-on:e004655",
+        "swe-cli-task-2a55af-001-history-v1-on:e004668",
+        "swe-cli-task-2a55af-001-history-v1-on:e004686"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000632"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004650",
+        "swe-cli-task-2a55af-001-history-v1-on:e004660",
+        "swe-cli-task-2a55af-001-history-v1-on:e004661",
+        "swe-cli-task-2a55af-001-history-v1-on:e004668"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e001192"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004650",
+        "swe-cli-task-2a55af-001-history-v1-on:e004740",
+        "swe-cli-task-2a55af-001-history-v1-on:e004741"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e002665"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004650"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00010",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004650"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004656"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000010"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004656"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000015"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004656"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000015"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004656"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000017"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004656"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000019"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004656",
+        "swe-cli-task-2a55af-001-history-v1-on:e004704"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00017",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004656"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000624"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004662"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000626"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004662"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00020",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004662",
+        "swe-cli-task-2a55af-001-history-v1-on:e004666",
+        "swe-cli-task-2a55af-001-history-v1-on:e004667"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00021",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004668"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00022",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000059"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004674",
+        "swe-cli-task-2a55af-001-history-v1-on:e004680"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000085"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004674",
+        "swe-cli-task-2a55af-001-history-v1-on:e004680"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000154"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004674",
+        "swe-cli-task-2a55af-001-history-v1-on:e004680"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000348"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004674",
+        "swe-cli-task-2a55af-001-history-v1-on:e004680"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00026",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004674"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00027",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004680"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000636"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004686",
+        "swe-cli-task-2a55af-001-history-v1-on:e004692"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00029",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000638"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004686",
+        "swe-cli-task-2a55af-001-history-v1-on:e004690",
+        "swe-cli-task-2a55af-001-history-v1-on:e004691",
+        "swe-cli-task-2a55af-001-history-v1-on:e004692"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00030",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000693"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004686"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00031",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000948"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004686",
+        "swe-cli-task-2a55af-001-history-v1-on:e004696",
+        "swe-cli-task-2a55af-001-history-v1-on:e004697",
+        "swe-cli-task-2a55af-001-history-v1-on:e004698"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00032",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004686",
+        "swe-cli-task-2a55af-001-history-v1-on:e004728",
+        "swe-cli-task-2a55af-001-history-v1-on:e004729"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00033",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000942"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004698"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00034",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000944"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004698"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00035",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000950"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004698",
+        "swe-cli-task-2a55af-001-history-v1-on:e004730"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00036",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000954"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004698"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00037",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000956"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004698"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00038",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000027"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004704"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00039",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000033"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004704"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00040",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000047"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004704"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00041",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000049"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004704"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00042",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004704",
+        "swe-cli-task-2a55af-001-history-v1-on:e004715",
+        "swe-cli-task-2a55af-001-history-v1-on:e004716"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00043",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004715"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00044",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004715"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00045",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000095"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004717"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00046",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000142"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004717"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00047",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000243"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004717"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00048",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e000293"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004717"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00049",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004717"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00050",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004728"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00051",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e001669"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004730"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00052",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e001681"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004730"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00053",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e003504"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004730"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00054",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004730"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00055",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004740"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00056",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004740"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00057",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004740"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00058",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e001186"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004742"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00059",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-2a55af-001:e001188"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004742"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-2a55af-001:opaque00060",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-2a55af-001-history-v1-on:e004742",
+        "swe-cli-task-2a55af-001-history-v1-on:e004748",
+        "swe-cli-task-2a55af-001-history-v1-on:e004749",
+        "swe-cli-task-2a55af-001-history-v1-on:e004754",
+        "swe-cli-task-2a55af-001-history-v1-on:e004755"
+      ]
+    }
+  ]
+}

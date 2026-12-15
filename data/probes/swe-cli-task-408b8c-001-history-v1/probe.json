@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-cli-task-408b8c-001-history-v1",
+  "history_id": "swe-cli-task-408b8c-001",
+  "history_end_exclusive": 324,
+  "question": "For the temporary go-git benchmark, how large was the local packed repository, and how did we choose the commit to read? Walk me through what ran inside the reopen timer, what the shared-repository version did before resetting the timer, and what its timed loop repeatedly read. Given that setup, what would be an invalid use of the fast result?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-cli-task-408b8c-001-history-v1/context.json"
+}

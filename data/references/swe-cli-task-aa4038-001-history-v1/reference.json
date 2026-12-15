@@ -1,0 +1,53 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-cli-task-aa4038-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D1",
+      "expected": "模拟 /home/alice/code/my-app，得出 /home/alice/.gemini/tmp/-home-alice-code-my-app/chats（仓库路径被转成带前导连字符的目录）。",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000762",
+        "swe-cli-task-aa4038-001:e000763"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D2",
+      "expected": "首次两个标签均指向同一个完整 agent session UUID 的 .json 文件，并未证明找到带时间戳的会话。",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000763"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D3",
+      "expected": "诊断看到 chats 目录不存在，写入时间戳文件失败；glob 返回空列表且错误为 nil，随后解析回退到 UUID。",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000768",
+        "swe-cli-task-aa4038-001:e000769"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D4",
+      "expected": "另查到进程是 agent（uid 1001），/home 属 root，/home/alice 不存在，mkdir 因权限被拒。",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000774",
+        "swe-cli-task-aa4038-001:e000775"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D5",
+      "expected": "换用可写的 /tmp/gemini-home-sample 作模拟 home，保留 Alice 的模拟仓库与同一会话短 ID 再跑。",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000780",
+        "swe-cli-task-aa4038-001:e000781"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D6",
+      "expected": "在新目录，session-*-0544a0f5.json 对上 session-2026-02-10T09-19-0544a0f5.json，实际命中带时间戳并带八位短 ID 的样本。",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000780",
+        "swe-cli-task-aa4038-001:e000781"
+      ]
+    }
+  ]
+}

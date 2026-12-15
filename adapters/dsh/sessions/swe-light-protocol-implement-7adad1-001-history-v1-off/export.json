@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-light-protocol-implement-7adad1-001-history-v1-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1249375,
+      "sha256": "e61c8996b4774b9db49f7cd01246e98b8e7032637e063cb2fabbdb58966d1b5b"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 71595,
+      "sha256": "74e43ddb31b3ea6b3da8e32ed9a60a0c1c3d6dc1408037e2218de91ac6ab6611"
+    }
+  ]
+}

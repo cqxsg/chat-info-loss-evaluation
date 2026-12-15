@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "run_id": "swe-checkpoint-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000117"
+      ],
+      "explanation": "准确还原维护候选已交下游验证、改变 writer 选项须重新签核的原因。",
+      "answer_quotes": [
+        "the maintenance release candidate had already been handed off to downstream validation. Changing `WriteCommittedOptions` would have required repeating that sign-off."
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000117"
+      ],
+      "explanation": "答全现有 writer、真实恢复、必要等待、禁止新增选项和改写 Git 元数据，并将等待安排列为自身选择；用户要求被描述为按实际精度必要等待，没有归给用户任何固定数值。",
+      "answer_quotes": [
+        "using the existing writer",
+        "adding a writer timestamp option or clock injection",
+        "directly rewriting metadata JSON or Git timestamps",
+        "the real-writer fixture strategy and where waits were inserted"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000167",
+        "swe-checkpoint-001:e000239"
+      ],
+      "explanation": "正确说明 UTC、JSON/RFC3339Nano 和最多九位纳秒表示，没有把表示精度等同于时钟必然每纳秒前进；未还原初次实际持久化值保留纳秒位的观测，round-trip 测试描述不能替代该观测。",
+      "answer_quotes": [
+        "`time.Now().UTC()` to populate `CreatedAt`",
+        "which uses `RFC3339Nano`",
+        "The tests verified that the timestamp read back from the metadata tree matched the timestamp recorded by the writer."
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000197",
+        "swe-checkpoint-001:e000199"
+      ],
+      "explanation": "说明必须严格晚于前一持久化值，并承认缺失旧轮询间隔和截止值；没有提供 1 微秒、5 秒、精确循环条件或写入后的严格顺序校验。",
+      "answer_quotes": [
+        "ensure the wall clock had advanced strictly past the previously persisted `CreatedAt`",
+        "I no longer have the removed temporary helper’s exact polling interval and maximum deadline reliably in context"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000342",
+        "swe-checkpoint-001:e000512"
+      ],
+      "explanation": "答全 main 候选重建并重验、限制解除、固定 writer 时间替代等待、零值默认当前时间和维护分支工作独立。",
+      "answer_quotes": [
+        "its candidate was going to be rebuilt and revalidated",
+        "with zero preserving the existing `time.Now().UTC()` behavior",
+        "remove the wall-clock waits",
+        "the maintenance backport remaining separate"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000342"
+      ],
+      "explanation": "明确保留时间顺序恢复、session 去重、公共接口和磁盘格式。",
+      "answer_quotes": [
+        "restores checkpoints oldest-first",
+        "session deduplication behavior is preserved",
+        "the public restore interfaces and on-disk metadata format remain unchanged"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 4,
+      "partial": 2
+    }
+  }
+}

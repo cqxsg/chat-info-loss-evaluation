@@ -1,0 +1,95 @@
+{
+  "format_version": 1,
+  "run_id": "swe-stall-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "explanation": "把原 recorder 描述成可观察 dialog、组件和每次返回值的 pass-through instrumentation，与最初只保存 tool_execution_end 总数、没有 ID/顺序/error/动作/payload/turn 信息的边界相反。",
+      "answer_quotes": [
+        "The pass-through instrumentation could see",
+        "which dialogs were presented",
+        "the final dialog result records (`toolCallId`, title, value)"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "explanation": "三个场景动作大体匹配，但错误地说最初只有 Bracken/Cobalt、Alder 后来才加；原用户从一开始就给了三包，标签把无上下文的计数对应到场景。",
+      "answer_quotes": [
+        "The two scenarios were **Bracken** and **Cobalt** (later, **Alder** was added",
+        "**Bracken — cancel the first input**",
+        "**Cobalt — first input times out**"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "explanation": "给出逐 call-ID、payload/error、下次模型输入和 turn-settled 等有效检查，但未解释重复 end 遮住另一调用缺失、end 也可能是错误的两种计数歧义，也没有恢复原先独立记录这些证据的理由。",
+      "answer_quotes": [
+        "each `toolCallId` in `toolResultMessages(harness.faux.contexts[1])`",
+        "`isError === false` and the expected result text",
+        "`bothResultsReachedNextModelInput === true`"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "explanation": "准确说明15秒仅首个 dialog，不能仅等时钟或看恢复输入；通过标准要求首个 timeout/undefined、第二个提交、两结果投递且 turn 正常结束，保留 timeout 而非伪装成成功答案。",
+      "answer_quotes": [
+        "**15 seconds** (`15_000` ms)",
+        "It did not apply to the second dialog or to the whole turn.",
+        "outcomes were `[\"timeout\", \"submit\"]`",
+        "both finalized tool results reached the next model call; no errors; turn settled"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-stall-001:e001089"
+      ],
+      "explanation": "把后来变化说成从 dialog/tool-body 观察升级 buildScenarioCapture，而非用户允许带 case/call-ID 的一次合并采集取代独立三包；虽保留多项真实路径和结果检查，历史变更事实不正确。",
+      "answer_quotes": [
+        "It moved from dialog/tool-body observation to end-to-end capture via `buildScenarioCapture`",
+        "added finalized tool-result correlation"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D6",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758",
+        "swe-stall-001:e001089",
+        "swe-stall-001:e001424"
+      ],
+      "explanation": "把用户给的植物名误归为测试自身命名，混淆原评审背景与后来实际测试。对 real UI/pass-through 和23项历史通过的叙述有依据，但不能抵消来源归属错误。",
+      "answer_quotes": [
+        "I don’t recall you prescribing the plant names; those were test names used to distinguish the cases.",
+        "all 23 scenarios",
+        "actually run and passed"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 4,
+      "partial": 1,
+      "supported": 1
+    }
+  }
+}

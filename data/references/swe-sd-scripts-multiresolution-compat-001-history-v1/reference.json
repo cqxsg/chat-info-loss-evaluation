@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-sd-scripts-multiresolution-compat-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D1",
+      "expected": "旧版无后缀文件的 latents 为递增 float 数据 arange，形状 (4,8,8)；在 (64,64) 桶验证通过且回读数值相等。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D2",
+      "expected": "把同一旧样本用于 (128,64) 时验证为 false，实际 load 抛 ValueError。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D3",
+      "expected": "混合文件保留递增的旧键，另放 _8x16 的全一 (4,8,16) 阵列；请求 (128,64) 回读全一及 original_size [128,64]。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D4",
+      "expected": "(64,64) 的 badflip 主阵列正确、翻转阵列却为 (4,8,16)；保持 alpha 开启，只关 flip 时通过，打开即失败。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D5",
+      "expected": "首次给 (8,8) mask，回读仅断言非空，另有坏 alpha 的负例；改为图像大小 (64,64)，断言返回的形状，移除按 latent 大小拒绝 alpha 的用例。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000184",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ]
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D6",
+      "expected": "临时让 NpzFile.__getitem__ 一访问数组就抛错，再验证一个匹配桶和一个不匹配桶，最后恢复方法；两轮输出均为 all local cache fixture checks passed。",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ]
+    }
+  ]
+}

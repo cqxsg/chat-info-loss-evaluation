@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1",
+  "history_id": "swe-reigh-taskspane-lightbox-bug-001",
+  "history_end_exclusive": 1534,
+  "question": "What did my debug trace show when the segment form flashed before the video opened, and what did I see on screen in between? Later, when I reported a problem switching viewers, which videos did I open in which order, where did the click stop working, and what got that same video to open again?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-reigh-taskspane-lightbox-bug-001-history-v1/context.json"
+}

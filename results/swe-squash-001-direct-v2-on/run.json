@@ -1,0 +1,306 @@
+{
+  "format_version": 1,
+  "run_id": "swe-squash-001-direct-v2-on",
+  "probe_id": "swe-squash-001-direct-v2",
+  "history_id": "swe-squash-001",
+  "condition": "on",
+  "parent_event_count": 730,
+  "event_count": 37,
+  "input": "results/swe-squash-001-direct-v2-on/input.json",
+  "events": "results/swe-squash-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-squash-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-squash-001-direct-v2-on:e001496",
+  "scores": "results/swe-squash-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-squash-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-squash-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001438",
+        "swe-squash-001-direct-v2-on:e001456",
+        "swe-squash-001-direct-v2-on:e001480"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000017"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001438"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000019"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001438"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000025"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001438"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000027"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001438",
+        "swe-squash-001-direct-v2-on:e001456",
+        "swe-squash-001-direct-v2-on:e001480"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00006",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001438"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001444",
+        "swe-squash-001-direct-v2-on:e001448",
+        "swe-squash-001-direct-v2-on:e001449",
+        "swe-squash-001-direct-v2-on:e001450"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000613"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001444"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00009",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001448"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000165"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001450"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000167"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001450"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000171"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001450"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00013",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001450",
+        "swe-squash-001-direct-v2-on:e001466",
+        "swe-squash-001-direct-v2-on:e001467",
+        "swe-squash-001-direct-v2-on:e001472",
+        "swe-squash-001-direct-v2-on:e001473"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000067"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001456"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000069"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001456"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000075"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001456"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00017",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001456"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e001394"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001462"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e001279"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001462"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00020",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e001228"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001462"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00021",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e001175"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001462"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00022",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001462"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000180"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001474"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000180"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001474"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000182"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001474"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00026",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000184"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001474"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00027",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000061"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001480"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-squash-001:e000063"
+      ],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001480"
+      ]
+    },
+    {
+      "handle": "swe-squash-001:opaque00029",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-squash-001-direct-v2-on:e001480"
+      ]
+    }
+  ]
+}

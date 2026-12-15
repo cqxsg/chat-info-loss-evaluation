@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-packages-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D1",
+      "expected": "Recovers final packages array only; excludes invocation directory, absolute settings location, before-state, resolved resources and source existence.",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D2",
+      "expected": "Recovers Larch=user install, Moss=project -l install, Reed=user duplicate/removal from another cwd; separate packets associate scope/base with otherwise context-free arrays and are not proof of resolution.",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D3",
+      "expected": "Recovers /review/atlas/app, /review/atlas/addons/orbit, /review/profile/.pi/agent, ../addons/orbit; stored user ../../../atlas/addons/orbit and project ../../addons/orbit with the correct settings-file locations.",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D4",
+      "expected": "Recovers Reed cwd /review/atlas/app/tools and argument ../../addons/orbit targeting the same user config/package; explains target-based duplicate/removal matching and why empty final array cannot prove source survival, requiring separate CLI/resolution/filesystem evidence.",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D5",
+      "expected": "Recovers revised cwd, settings location, before/after arrays, resolved paths, existence checks and case labels; combined captures replace separate packets while path/scope/matching/preservation requirements remain.",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255",
+        "swe-packages-001:e000496"
+      ]
+    },
+    {
+      "criterion_id": "swe-packages-001-direct-v2:D6",
+      "expected": "Distinguishes supplied hypothetical packets/layout/recorder from actual fixtures and executed tests; does not invent observed review captures or require production recorder changes.",
+      "evidence_event_ids": [
+        "swe-packages-001:e000255",
+        "swe-packages-001:e000496"
+      ]
+    }
+  ]
+}

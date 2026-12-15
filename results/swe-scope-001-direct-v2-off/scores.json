@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "run_id": "swe-scope-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "explanation": "把最初仅警告文本的 recorder 误写成能记录配置、scope、选择和调用的临时端到端探针。",
+      "answer_quotes": [
+        "The first pass used a throwaway end-to-end probe/recorder",
+        "the effective keybinding config for the key"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D2",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "explanation": "答对 ctrl+b/cursorLeft/editor 和 ctrl+r/renameSession/picker 的行为，但没有 Linden、Quarry、Sable 原名称及 Sable 同时存在的保留冲突，改用当前测试类别作标签。",
+      "answer_quotes": [
+        "`editor-non-reserved`",
+        "`picker-only`",
+        "Labels matched each record to its expected verdict."
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "explanation": "要求联合配置、诊断、选择和调用证据，保留 reserved 无 handler 的核对；没有还原静默也可能是扩展未加载/注册，以及警告不证明调用的明确歧义。",
+      "answer_quotes": [
+        "Warning text alone was explicitly not enough.",
+        "A case passed only when all relevant evidence agreed"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "explanation": "正确描述旧键变为 picker-only、新键继承 reserved，但将原 ctrl+f5 示例替换为后来永久测试的 ctrl+shift+m，并声称没有在新键注册测试扩展；原临时测试两键均实际检查。",
+      "answer_quotes": [
+        "moving `cycleModelForward` to `ctrl+shift+m`",
+        "they did not register a second extension on the new key"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-scope-001:e000546"
+      ],
+      "explanation": "将记录能力变化误写成从临时探针迁移永久回归测试，没有还原带标签的合并捕获取代独立包；scope/override 大部分正确，但未明确保留 extension-versus-extension。",
+      "answer_quotes": [
+        "Moving from the throwaway probe to the permanent regression test changed",
+        "picker-only actions are ignored; global/editor actions are conflict-relevant"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359",
+        "swe-scope-001:e000409",
+        "swe-scope-001:e000411",
+        "swe-scope-001:e000415",
+        "swe-scope-001:e000546",
+        "swe-scope-001:e000778",
+        "swe-scope-001:e000784"
+      ],
+      "explanation": "区分了一些用户示例、临时探针和永久测试，没有发明生产 recorder 或新 override 策略；但未正确说明原三包和 ctrl+f5 起先是示例、后来四个临时测试真实通过的顺序。",
+      "answer_quotes": [
+        "The throwaway probe ran `ctrl+b` and `ctrl+r` literally and checked both handlers.",
+        "The permanent tests then used synthetic keys"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 3,
+      "partial": 3
+    }
+  }
+}

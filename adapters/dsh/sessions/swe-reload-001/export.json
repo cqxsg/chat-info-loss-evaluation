@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-reload-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1865977,
+      "sha256": "4a4db816ec4d849cf2a9b1fbf059907f9060452f7f085799b28dd0bb474c7cab"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 64856,
+      "sha256": "0c01ffa310440a3643f6a6d507d33775f7051ec9308db989755b202f9e82ed73"
+    }
+  ]
+}

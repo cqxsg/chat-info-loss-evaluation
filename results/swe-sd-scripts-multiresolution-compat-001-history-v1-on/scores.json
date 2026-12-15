@@ -1,0 +1,74 @@
+{
+  "format_version": 1,
+  "run_id": "swe-sd-scripts-multiresolution-compat-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ],
+      "explanation": "给出旧 NPZ 的 arange、(4,8,8)、64×64 桶及相等读回。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ],
+      "explanation": "同一旧文件在 (128,64) 验证 false，直接 load 为 ValueError。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ],
+      "explanation": "区分旧递增/新全一、(4,8,16)、_8x16 和回读的 [128,64]。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ],
+      "explanation": "给出错翻转形状，在同一桶保持 alpha 启用，flip 关过、开败。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000184",
+        "swe-sd-scripts-multiresolution-compat-001:e000190"
+      ],
+      "explanation": "逐项给出 (8,8)／非空、坏 alpha 负例、改为 (64,64) 形状检查并去掉旧负例。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-multiresolution-compat-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-multiresolution-compat-001:e000148",
+        "swe-sd-scripts-multiresolution-compat-001:e000149",
+        "swe-sd-scripts-multiresolution-compat-001:e000190",
+        "swe-sd-scripts-multiresolution-compat-001:e000191"
+      ],
+      "explanation": "正确说明补丁、相同文件的正反桶对照和恢复，并分清更早失败与所问两次均通过。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

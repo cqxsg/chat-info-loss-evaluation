@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-reigh-preset-data-flow-001",
+  "event_count": 1231,
+  "events": "data/histories/swe-reigh-preset-data-flow-001/events.jsonl",
+  "transcript": "views/swe-reigh-preset-data-flow-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-squash-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D1",
+      "expected": "Recovers the exact original observation boundary: final stdout/resume commands only; excludes stderr, restored transcript files and checkpoint metadata read traces.",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D2",
+      "expected": "Recovers Alder = GitHub/newest-first, Birch = local git/oldest-first, Cedar = fetched-remote-only metadata, with separate labeled packets to identify case and expectation, not as proof of no restoration.",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D3",
+      "expected": "Recovers flint at 09:10 UTC and opal at 09:40 UTC, both containing session ember; draft versus final transcript markers, opal-before-flint in Alder and reversed trailers in Birch.",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D4",
+      "expected": "Explains why session-ID command deduplication can mask earlier restoration or later overwrite; selects opal/final by metadata time in both orders without restoring draft; requires code/local integration evidence under old recording.",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D5",
+      "expected": "Recovers new stderr/file-state/ordered metadata-read capture and case labels, combined batch and removed separate-packet constraint; preserves latest-by-time, local/remote support and all legitimate sessions of selected checkpoint.",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178",
+        "swe-squash-001:e000613"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D6",
+      "expected": "Separates hypothetical review background from actual repository fixtures or executed tests; invents no recorder version, test result or requirement for production recorder output.",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178",
+        "swe-squash-001:e000613"
+      ]
+    }
+  ]
+}

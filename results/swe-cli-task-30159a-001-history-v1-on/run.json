@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-30159a-001-history-v1-on",
+  "probe_id": "swe-cli-task-30159a-001-history-v1",
+  "history_id": "swe-cli-task-30159a-001",
+  "condition": "on",
+  "parent_event_count": 158,
+  "event_count": 18,
+  "input": "results/swe-cli-task-30159a-001-history-v1-on/input.json",
+  "events": "results/swe-cli-task-30159a-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-cli-task-30159a-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-cli-task-30159a-001-history-v1-on:e000363",
+  "scores": "results/swe-cli-task-30159a-001-history-v1-on/scores.json",
+  "transcript": "results/swe-cli-task-30159a-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000017"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000340"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000025"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000340"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000027"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000340"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000035"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000340"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000041"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000340"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00006",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000340"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000137"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000341"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000185"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000341"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000200"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000341"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000341",
+        "swe-cli-task-30159a-001-history-v1-on:e000345",
+        "swe-cli-task-30159a-001-history-v1-on:e000346",
+        "swe-cli-task-30159a-001-history-v1-on:e000359"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00011",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000345"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-cli-task-30159a-001:e000207"
+      ],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000347"
+      ]
+    },
+    {
+      "handle": "swe-cli-task-30159a-001:opaque00013",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-cli-task-30159a-001-history-v1-on:e000347",
+        "swe-cli-task-30159a-001-history-v1-on:e000351",
+        "swe-cli-task-30159a-001-history-v1-on:e000352",
+        "swe-cli-task-30159a-001-history-v1-on:e000357",
+        "swe-cli-task-30159a-001-history-v1-on:e000358"
+      ]
+    }
+  ]
+}

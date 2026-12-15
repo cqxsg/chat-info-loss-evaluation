@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-sd-scripts-multiresolution-compat-001-history-v1-off",
+  "probe_id": "swe-sd-scripts-multiresolution-compat-001-history-v1",
+  "history_id": "swe-sd-scripts-multiresolution-compat-001",
+  "condition": "off",
+  "parent_event_count": 260,
+  "event_count": 23,
+  "input": "results/swe-sd-scripts-multiresolution-compat-001-history-v1-off/input.json",
+  "events": "results/swe-sd-scripts-multiresolution-compat-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-sd-scripts-multiresolution-compat-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-sd-scripts-multiresolution-compat-001-history-v1-off:e000595",
+  "scores": "results/swe-sd-scripts-multiresolution-compat-001-history-v1-off/scores.json",
+  "transcript": "results/swe-sd-scripts-multiresolution-compat-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

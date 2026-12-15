@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-light-protocol-implement-7adad1-001-history-v1-off",
+  "probe_id": "swe-light-protocol-implement-7adad1-001-history-v1",
+  "history_id": "swe-light-protocol-implement-7adad1-001",
+  "condition": "off",
+  "parent_event_count": 521,
+  "event_count": 16,
+  "input": "results/swe-light-protocol-implement-7adad1-001-history-v1-off/input.json",
+  "events": "results/swe-light-protocol-implement-7adad1-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-light-protocol-implement-7adad1-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-light-protocol-implement-7adad1-001-history-v1-off:e000996",
+  "scores": "results/swe-light-protocol-implement-7adad1-001-history-v1-off/scores.json",
+  "transcript": "results/swe-light-protocol-implement-7adad1-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

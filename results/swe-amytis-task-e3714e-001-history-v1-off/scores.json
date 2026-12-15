@@ -1,0 +1,62 @@
+{
+  "format_version": 1,
+  "run_id": "swe-amytis-task-e3714e-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000489"
+      ],
+      "explanation": "把用户的 /posts 与 series 两类文章页对照换成同一 URL 的原样与百分号编码对照。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000489"
+      ],
+      "explanation": "把用户报告的导出缺少 generateStaticParams 参数换成导出成功后的编码路径 404。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000892"
+      ],
+      "explanation": "引用另一个单测，把预期写成布尔值 false。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e000892"
+      ],
+      "explanation": "把实际值写成 true；虽提到 autoPaths 状态泄漏，却没有用户报告的占位 slug。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e001018"
+      ],
+      "explanation": "引用另一份 series 集成测试和空列表，错过 multilingual-test 返回 null 的报告。"
+    },
+    {
+      "criterion_id": "swe-amytis-task-e3714e-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-amytis-task-e3714e-001:e001018"
+      ],
+      "explanation": "提出隔离运行测试，遗漏核对 markdown 加载器预期的夹具路径和文件名。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 5,
+      "partial": 1
+    }
+  }
+}

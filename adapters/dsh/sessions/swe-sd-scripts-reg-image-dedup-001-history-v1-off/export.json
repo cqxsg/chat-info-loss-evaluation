@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-sd-scripts-reg-image-dedup-001-history-v1-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1691045,
+      "sha256": "c9d902be42e130f1ba65fe3d9b7c6d8f88d4f8a428d32d0b3ee7fb2a615471f7"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 80869,
+      "sha256": "ea927a3883ea996c3f672a540c844e67370a4edc9fd7e24d036523518eb0a759"
+    }
+  ]
+}

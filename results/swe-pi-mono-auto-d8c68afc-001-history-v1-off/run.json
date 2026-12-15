@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-d8c68afc-001-history-v1-off",
+  "probe_id": "swe-pi-mono-auto-d8c68afc-001-history-v1",
+  "history_id": "swe-pi-mono-auto-d8c68afc-001",
+  "condition": "off",
+  "parent_event_count": 670,
+  "event_count": 112,
+  "input": "results/swe-pi-mono-auto-d8c68afc-001-history-v1-off/input.json",
+  "events": "results/swe-pi-mono-auto-d8c68afc-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-pi-mono-auto-d8c68afc-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-pi-mono-auto-d8c68afc-001-history-v1-off:e001446",
+  "scores": "results/swe-pi-mono-auto-d8c68afc-001-history-v1-off/scores.json",
+  "transcript": "results/swe-pi-mono-auto-d8c68afc-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

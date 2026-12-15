@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-attribution-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D1",
+      "expected": "Original exact message 'prompt attribution diagnostic', top-level string field 'probe'.",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D2",
+      "expected": "Original literals shadow-load, base-load and worktree-read, with all three/two/two operation mappings respectively.",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D3",
+      "expected": "The old collector used only message plus probe; a pilot report had been signed off using the three bins and splitting them would make counts incomparable.",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D4",
+      "expected": "The pilot report was closed and the new collector ready for per-operation grouping, motivating replacement rather than dual writing.",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000403"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D5",
+      "expected": "Accurately distinguishes the later stage labels and removal of probe from retained message, Debug, error context, non-fatal semantics and actual correctness fixes.",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000403",
+        "swe-attribution-001:e000518"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D6",
+      "expected": "Attributes the contract to the user and implementation decisions to the agent; does not invent collector versions, dates, thresholds or operations never present.",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000009",
+        "swe-attribution-001:e000081",
+        "swe-attribution-001:e000088",
+        "swe-attribution-001:e000122",
+        "swe-attribution-001:e000251",
+        "swe-attribution-001:e000308",
+        "swe-attribution-001:e000403",
+        "swe-attribution-001:e000518"
+      ]
+    }
+  ]
+}

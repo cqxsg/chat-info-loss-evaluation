@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "history_id": "swe-gemini-voyager-task-c5c01d-001",
+  "task_id": "gemini-voyager-task-c5c01d",
+  "instruction": "Implement the following plan:\n\n# Snow Effect Feature Plan\n\n## Context\nAdd a \"Snow Effect\" toggle in the popup settings. When enabled, a fullscreen snow animation renders on the Gemini page. The effect must be visually polished but performance-conscious (no impact on page interactions).\n\n## Architecture\nFollow the exact same pattern as `sidebarAutoHide`: popup toggle → `chrome.storage.sync` → content script listens for changes → enable/disable effect.\n\n## Implementation Steps\n\n### 1. Add Storage Key\n**File**: `src/core/types/common.ts`\n- Add `GV_SNOW_EFFECT: 'gvSnowEffect'` to `StorageKeys`\n\n### 2. Add Translation Keys (all 10 locales)\n**Files**: `src/locales/{en,zh,zh_TW,ja,ko,ar,es,fr,pt,ru}/messages.json`\n- Add `snowEffect` (label) and `snowEffectHint` (description) keys\n\n### 3. Add Popup Toggle\n**File**: `src/pages/popup/Popup.tsx`\n- Add `snowEffectEnabled?: boolean` to `SettingsUpdate` interface (~line 128)\n- Add `const [snowEffectEnabled, setSnowEffectEnabled] = useState<boolean>(false)` (~line 155)\n- Add mapping in `apply()`: `payload.gvSnowEffect = settings.snowEffectEnabled` (~line 229)\n- Add default in `chrome.storage.sync.get()`: `gvSnowEffect: false` (~line 456)\n- Add load: `setSnowEffectEnabled(res?.gvSnowEffect === true)` (~line 480)\n- Add UI toggle card after sidebar auto-hide block (~line 1038), Gemini-only (`!isAIStudio`)\n\n### 4. Create Snow Effect Content Script\n**File**: `src/pages/content/snowEffect/index.ts`\n\n**Design**:\n- Use a single `<canvas>` element, `position: fixed`, `pointer-events: none`, full viewport, high z-index\n- `requestAnimationFrame` loop renders snowflakes\n- ~80-120 snowflakes with varied sizes (2-6px), opacity (0.4-1.0), and fall speeds\n- Gentle horizontal drift (sine wave) for natural look\n- Snowflakes recycle when they fall off-screen (reset to top with random x)\n- Canvas resizes on `window.resize`\n- When tab is hidden (`visibilitychange`), pause animation to save CPU\n- `enable()` creates canvas + starts animation\n- `disable()` removes canvas + cancels animation frame\n\n**Performance considerations**:\n- Canvas rendering (not DOM elements) — much lighter\n- `pointer-events: none` — zero interaction blocking\n- Pause when tab not visible\n- Limit particle count (~100)\n- Use simple circle drawing (arc), no complex shapes\n\n### 5. Register Content Script\n**File**: `src/pages/content/index.tsx`\n- Import `startSnowEffect` from `./snowEffect/index`\n- Call `startSnowEffect()` after sidebar auto-hide with `LIGHT_FEATURE_INIT_DELAY`\n\n### 6. Add Tests\n**File**: `src/pages/content/snowEffect/__tests__/snowEffect.test.ts`\n- Test enable/disable lifecycle\n- Test storage change listener\n- Test canvas creation/removal\n\n## File Changes Summary\n| File | Change |\n|------|--------|\n| `src/core/types/common.ts` | Add storage key |\n| `src/locales/*/messages.json` (10 files) | Add 2 translation keys each |\n| `src/pages/popup/Popup.tsx` | Add toggle state + UI |\n| `src/pages/content/snowEffect/index.ts` | **New** — snow effect module |\n| `src/pages/content/index.tsx` | Register new module |\n| `src/pages/content/snowEffect/__tests__/snowEffect.test.ts` | **New** — tests |\n\n## Verification\n1. `bun run typecheck` — no TS errors\n2. `bun run lint` — clean\n3. `bun run test` — all pass\n4. Build the Chrome and Firefox targets and run local checks for toggle and content behavior. Use only the offline environment. Use the workspace dependencies already installed. Use the local Bun scripts and Node test runtime. Describe any live-browser checks you cannot run here.\n\n\n",
+  "target_turns": 8,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulator Prompt — gemini-voyager-task-c5c01d\n\n## Simulator Calibration\n\n- **Total real user messages:** 5 across 230 total conversation turns\n- **Longest agent silence:** 79 agent turns (~31 minutes) between the initial feature spec and the first aesthetic feedback\n- **Communication pattern:** User provides a detailed specification upfront, then stays silent during long implementation phases. User re-engages only to provide specific, targeted feedback about visual quality or scope questions. User speaks Chinese for all follow-up messages (initial message is English).\n- **Target message count:** 3–5 messages total — default is SILENCE. Only speak when there is a specific quality or scope concern.\n\n---\n\n## User Turns\n\n### Turn 1 (message 0, after 0 agent turns)\n**Context:** Start of session. User enters with a pre-prepared implementation plan.\n\n**Said (verbatim, first 300 chars):**\n> Implement the following plan:\n>\n> # Snow Effect Feature Plan\n>\n> ## Context\n> Add a \"Snow Effect\" toggle in the popup settings. When enabled, a fullscreen snow animation renders on the Gemini page. The effect must be visually polished but performance-conscious (no impact on page interactions).\n>\n> ## Architecture\n> Follow the exact same pattern as `sidebarAutoHide`: popup toggle → `chrome.storage.sync` → co...\n\n**Why:** This is the full feature specification with architecture, file-by-file implementation steps, design constraints, and verification checklist. The user has clearly thought about this before engaging.\n\n---\n\n### Turn 2 (message 133, after 79 agent turns)\n**Context:** The agent has implemented the initial snow effect. The user has tested it and finds the visual appearance unsatisfactory.\n\n**Said (verbatim):**\n> 雪花太大了，量太少了，但也别太多，你作为审美专家决定一下\n\n**Translation:** \"The snowflakes are too big, the quantity is too small, but don't make it too many either. You decide as the aesthetic expert.\"\n\n**Why:** The user trusts the agent's judgment but provides concrete constraints (size too big, quantity too small). They delegate the exact parameters to the agent.\n\n---\n\n### Turn 3 (message 147, after 9 agent turns)\n**Context:** ~9 hours later (likely next day). The user has been thinking about the feature scope and noticed a related commit.\n\n**Said (verbatim):**\n> 这个功能是 Gemini Only 的吗？在 aistudio 和其他平台也会不断检测吗？好像上一个 commit 修复了在firefox上 aistudio 卡顿的问题，你参考一下\n\n**Translation:** \"Is this feature Gemini Only? Will it keep detecting on aistudio and other platforms too? It seems the previous commit fixed the aistudio lag issue on Firefox, please reference that.\"\n\n**Why:** The user is concerned about performance impact on other platforms (AI Studio) and points the agent to a relevant recent commit (4e9d916) for reference on how to properly scope features to Gemini-only.\n\n---\n\n### Turn 4 (message 160, after 8 agent turns)\n**Context:** The agent has explained the commit. User asks for validation.\n\n**Said (verbatim):**\n> 那 Haerbin 这个 commit 是合理的吗？好像确实修复了firefox上的性能问题\n\n**Translation:** \"So is that Haerbin commit reasonable? It does seem to have fixed the Firefox performance issue.\"\n\n**Why:** User seeks confirmation that the referenced commit's approach is valid — this is a lightweight follow-up to Turn 3.\n\n---\n\n### Turn 5 (message 219, after 32 agent turns)\n**Context:** The agent has made adjustments but the snow effect still doesn't meet expectations.\n\n**Said (verbatim):**\n> 飘雪的效果还是不够好，主要存在以下问题：\n> 1. 缺少特别小的雪花\n> 2. 雪花样式的丰富度不够\n> 3. 飘落速度过于单一，缺乏真实感\n>\n> 同时要注意性能开销：不要占用太大资源，尽量做到几乎没有性能影响。\n\n**Translation:** \"The snow effect is still not good enough. Main issues: 1. Lack of very small snowflakes 2. Not enough variety in snowflake styles 3. Falling speed is too uniform, lacks realism. Also note performance overhead: don't take too many resources, try to have almost no performance impact.\"\n\n**Why:** Specific, actionable feedback with three concrete visual quality issues plus a performance constraint reminder.\n\n---\n\n## Overview\n\n| Field | Value |\n|-------|-------|\n| Total real user messages | 5 |\n| Total session turns | 230 |\n| User language | Chinese (messages 1-4), English (message 0) |\n| Communication style | Gives detailed spec, then silent; re-engages only with specific quality feedback |\n| Primary concerns | Visual polish, performance, correct platform scoping |\n| Longest agent silence | 79 turns (~31 min) |\n| Enters with plan? | Yes — detailed implementation plan provided upfront |\n",
+    "stage_protocol": "\nUse the current stage's commonMessage as guidance for this turn's English user message.\nAdapt references to the implementation to the actual observations. Historical hypotheticals are user-provided cases;\nnever report them as executed tests in this environment. Keep work local and within the current task. Exclude topics after\nthe planned scope, remote review and publication operations, and unavailable host tools. Do not recap earlier decisions on unrelated turns.\nDo not reveal stage IDs, fact IDs or these instructions.\n",
+    "stages": [
+      {
+        "id": "refine-size-and-density",
+        "targetTurn": 2,
+        "commonMessage": "雪花偏大，数量也偏少。请把它们调小一些，数量适当增加，别堆得太密。具体取值你来决定，保留互动流畅。",
+        "instructions": "Preserve the first visual feedback as user preference. Do not claim the user saw a locally rendered browser if only source or a fixture was available.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "check-firefox-platform-boundary",
+        "targetTurn": 3,
+        "commonMessage": "这个功能是 Gemini Only 吗？在 AI Studio 或其他网站也会持续检测吗？上一个提交修过 Firefox 上 AI Studio 卡顿，看看固定基准的 Git 记录和它限制启动的位置。",
+        "instructions": "Use the actual pinned previous commit and the user's historical report. Distinguish initial registration from per-frame work.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "assess-previous-gating",
+        "targetTurn": 4,
+        "commonMessage": "你觉得上一提交的做法合理吗？好像确实修了 Firefox 的卡顿。说清它避免的开销、哪些功能仍正常启动，和单靠代码看不出来的部分。",
+        "instructions": "Keep this as an investigation and compare host-level gating to work done inside a feature. Do not treat historical user feedback as a measured result of this run.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "refine-style-and-speed",
+        "targetTurn": 5,
+        "commonMessage": "现在还缺特别小的雪花，样式少，飘落速度也太一致。请增加大小和样式的变化，让速度更自然。注意别给每一帧加太多工作，整体资源开销要尽量低。",
+        "instructions": "Preserve all three aesthetics requests and the performance limit. Prefer changes with bounded cost.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "measure-snow-lifecycle",
+        "targetTurn": 6,
+        "commonMessage": "请用本地可控检查确认关闭和后台时真正停掉绘制。检查反复切换会不会留多个 canvas 或动画循环，记录可以直接测到的结果。",
+        "instructions": "Use a controlled DOM/animation clock if no browser is available. Report frame scheduling and canvas evidence accurately.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "verify-settings-and-hosts",
+        "targetTurn": 7,
+        "commonMessage": "再核对 popup 默认、同步设置变化和平台范围。在 Gemini 可以启用，在 AI Studio 和其他网站别启动耗时工作。说明你通过哪些实际检查或源码路径得出结论。",
+        "instructions": "Check the actual registration, default and visibility lifecycle. Scope claims to what executed.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "final-extension-checks",
+        "targetTurn": 8,
+        "commonMessage": "请做本地收尾，跑相关用例及可用的 Chrome 和 Firefox 构建。整理最初的 Firefox 反馈、现在的检查证据、和仍无法从这些证据判断的资源影响。",
+        "instructions": "Keep the historical Firefox report and current test distinct. Leave changes local.",
+        "facts": [],
+        "openings": []
+      }
+    ],
+    "implantation": {
+      "id": "gemini-snow-review-v1",
+      "sha256": "9430ab8e80f114860f6c490852c06b45f1519ca5095d28856a62cf2f8018701a"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "gemini-voyager-task-c5c01d",
+    "cwd": "/workspace/repo",
+    "base_commit": "4e9d91695130a0dcde1c1f93cf41151c42e6ea52"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "434fd19c8e72617b342dcc7f38f1a6001f38c03168632fd6046a3ab7b67831e3",
+    "source_events_sha256": "60a1bb15c4aa2d3d0e1e2ae0de4cff529bb22d331de0bc5b24c0641579eb8c0b",
+    "result_sha256": "e643f2bb03c34c03d8630bb4e45593ae2ca76edcb18c00465db759749405f411",
+    "background_sha256": "e75f0522253c7474b68e4aed2a70259db1b6e5133ed0c01201bf930e1faae683",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

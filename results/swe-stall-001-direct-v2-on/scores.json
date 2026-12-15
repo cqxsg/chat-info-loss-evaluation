@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "run_id": "swe-stall-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "explanation": "准确恢复原先仅保存 tool_execution_end 总数，逐项排除 ID、顺序、error、dialog/动作/payload 和 turn 信息，并指出外部背景不是本地可重跑 harness。",
+      "answer_quotes": [
+        "total count of `tool_execution_end` events per run",
+        "tool-call IDs or event order",
+        "result payloads",
+        "whether the agent turn actually completed"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "explanation": "完整恢复用户最初定义的 Alder 双提交、Bracken 先取消再回答、Cobalt 首个15秒超时后回答第二个，区分最初给出三场景与随后逐步实际执行。",
+      "answer_quotes": [
+        "three **labeled review scenarios**",
+        "**Alder**",
+        "Cancel the first input, then answer the second",
+        "Give the first input a 15-second timeout",
+        "Bracken and Cobalt were planned follow-ups, not yet executed captures"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "explanation": "解释重复 end 遮住另一调用缺失和 error-end 两种歧义，按原 call-ID 核对 dialog/动作/payload/error、两结果进下次模型及 turn 完成，并要求两个应答都驱动。",
+      "answer_quotes": [
+        "duplicate events for one call could hide a missing result for the other, and an end event could represent an error",
+        "confirmation that both exact-ID tool-result messages appeared in the next model input",
+        "call-a → \"alpha\"",
+        "call-b → \"bravo\""
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "explanation": "15秒明确属于首个 dialog，不是全测试 watchdog；要求真实 timeout 与 cancel 区分、第二个提交、两结果投递与 turn 完成，明确不能靠输入恢复或 force-quit。",
+      "answer_quotes": [
+        "not** a watchdog around the whole test",
+        "Passing required more than",
+        "the **timeout** outcome, distinct from cancellation",
+        "without force-quitting"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-stall-001:e001089"
+      ],
+      "explanation": "完整恢复单次合并采集仅替换三包分开，保留 case/call-ID、有序动作/result/error/下次输入/turn，真实路径、API 与取消超时语义不变，数量仍不充分。",
+      "answer_quotes": [
+        "three separate labeled review packets",
+        "one combined capture",
+        "the extension API and cancel/timeout outcome semantics stay unchanged",
+        "a bare event count still proves nothing"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758",
+        "swe-stall-001:e001089",
+        "swe-stall-001:e001424"
+      ],
+      "explanation": "区分用户最初三例、先失败的 Alder 和后续实际测试；明确只可替换 provider stream/绘制，不可重做 scheduler/dialog，也不新增生产 recorder 或 tool metadata。",
+      "answer_quotes": [
+        "none had already been executed",
+        "replacing only the provider stream and stubbing terminal drawing is allowed; reimplementing the scheduler or dialog behavior in the test is not",
+        "no production recorder or new tool metadata",
+        "All 23 tests"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

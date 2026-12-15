@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-dataclaw-windows-path-fix-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D1",
+      "expected": "先确定观察所用的 OpenCode 版本，核对该版本自己的存储目录实现或说明。",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000710",
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D2",
+      "expected": "确认 OPENCODE_DATA_HOME 与 OPENCODE_HOME 是否真被该版本支持，区分已有候选与上游正式约定。",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D3",
+      "expected": "建议在隔离 Windows 配置中两处各建合成库，观察上游真正打开或更新哪一份，还做仅各自单方存在的对照。",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D4",
+      "expected": "核对 Windows 是否遵守 XDG_DATA_HOME，并检验它指向不存在、相对以及已观察 home 路径时的行为。",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000710",
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D5",
+      "expected": "检查跨版本是迁移、复制还是留下两库，及不同 schema／不相交会话会否导致漏读。",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ]
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D6",
+      "expected": "区分活跃库与残留库，考虑 WAL/SHM 等活动证据，单凭最新 mtime 不足以定哪份在用。",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ]
+    }
+  ]
+}

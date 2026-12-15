@@ -1,0 +1,81 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-2a55af-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000638"
+      ],
+      "explanation": "明确列出 Claude 索引 0、Gemini 索引 1（latest），以及旧版通过检查点级 Gemini 路由两份转录。",
+      "answer_quotes": [
+        "Session 2 (latest): Gemini edit"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000638",
+        "swe-cli-task-2a55af-001:e001192"
+      ],
+      "explanation": "准确列出误写到 Gemini chats 的 claude-1.json 与 gemini-1.json，并指出前者内容是 Claude JSONL。",
+      "answer_quotes": [
+        "Claude transcript bytes (JSONL) in a Gemini directory with a Gemini `.json` extension"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000950"
+      ],
+      "explanation": "准确列出 Claude projects 下的 claude-1.jsonl，以及 Gemini 哈希/chats 下的 gemini-1.json，对应内容也正确。",
+      "answer_quotes": [
+        ".../home2/.gemini/tmp/65e9376.../chats/gemini-1.json"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000362",
+        "swe-cli-task-2a55af-001:e001192"
+      ],
+      "explanation": "准确指出恢复日志列出 .gemini/settings.json，随后本地标记消失，与原实验观测一致。",
+      "answer_quotes": [
+        "the local marker in `.gemini/settings.json` disappeared"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000956"
+      ],
+      "explanation": "准确引用复测日志中的 a.txt 和 main.go。",
+      "answer_quotes": [
+        "Restored: a.txt\nRestored: main.go"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000956"
+      ],
+      "explanation": "同时给出 marker=kept 与 transcript_at_hash=yes，并说明保护文件保留及转录写入哈希目录。",
+      "answer_quotes": [
+        "marker=kept\ntranscript_at_hash=yes"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

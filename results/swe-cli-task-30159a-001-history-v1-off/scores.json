@@ -1,0 +1,62 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-30159a-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000207"
+      ],
+      "explanation": "答出先暂停改代码，比较真实安装与用户名误判的备选办法及取舍。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "准确给出自定义数据目录没有 mise 组件造成漏判。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "明确说明项目、夹具或备份可仿出相同的组件序列；另外列举的 .local/bin 反例仅适用于更宽的单组件检查。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "给出 mise which entire、规范化或 SameFile 比对，并说明只在含混时调用及子进程、多版本的成本。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "给出安装器协作写来源标记的好处，也说明移动或复制后会过时。"
+    },
+    {
+      "criterion_id": "swe-cli-task-30159a-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-cli-task-30159a-001:e000209"
+      ],
+      "explanation": "答到自选、可配置和避免误判；未给出当时的覆盖变量或中性提示损失针对性这项取舍。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 5,
+      "partial": 1
+    }
+  }
+}

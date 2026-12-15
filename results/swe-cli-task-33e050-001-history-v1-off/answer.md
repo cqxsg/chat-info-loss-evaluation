@@ -1,0 +1,8 @@
+The attempt produced **no commit at all**. Git stopped in the `commit-msg` hook, so HEAD stayed at the previous commit and the working-tree/index change remained staged.
+
+- **What Git committed:** nothing. The only message artifact was `.git/COMMIT_EDITMSG`, which contained the intended subject but **no `Entire-Checkpoint:` trailer**. The `prepare-commit-msg` wrapper swallows failures, so it never got a chance to add one.
+- **Why the shell errored:** the hooks called bare `entire`, but the binary was only at `/tmp/entire-fixed` and `/tmp` was not on `PATH`. The shell reported `entire: not found`; because the generated `commit-msg` hook ends with `|| exit 1` ([hooks.go](cmd/entire/cli/strategy/hooks.go:182)), Git aborted the commit.
+- **Session directory / hook log:** `.git/entire-sessions/test.json` still showed the pre-attempt state—old base commit, pending `files_touched`, checkpoint count unchanged. There was **no post-commit or checkpoint entry** in the Entire log, because Git never reached `post-commit`; the failure happened before Entire could run. That absence was the diagnostic.
+- **Refresh for the retry:** we fixed the environment with the `/tmp/entire` symlink and `PATH`, then refreshed the session record’s `last_interaction_time`/phase and re-materialized the transcript at the recorded path with a fresh mtime. We did not hand-create a checkpoint; the next real commit went through the normal trailer → checkpoint path.
+
+The temporary repo and its hook log are no longer present, so I cannot quote the exact log line or hash—but the sequence above is the failure mode we established.

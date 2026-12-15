@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-cli-task-33e050-001",
+  "event_count": 952,
+  "events": "data/histories/swe-cli-task-33e050-001/events.jsonl",
+  "transcript": "views/swe-cli-task-33e050-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

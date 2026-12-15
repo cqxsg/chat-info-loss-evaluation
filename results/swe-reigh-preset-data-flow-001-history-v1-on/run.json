@@ -1,0 +1,409 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reigh-preset-data-flow-001-history-v1-on",
+  "probe_id": "swe-reigh-preset-data-flow-001-history-v1",
+  "history_id": "swe-reigh-preset-data-flow-001",
+  "condition": "on",
+  "parent_event_count": 1231,
+  "event_count": 86,
+  "input": "results/swe-reigh-preset-data-flow-001-history-v1-on/input.json",
+  "events": "results/swe-reigh-preset-data-flow-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-reigh-preset-data-flow-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-reigh-preset-data-flow-001-history-v1-on:e002448",
+  "scores": "results/swe-reigh-preset-data-flow-001-history-v1-on/scores.json",
+  "transcript": "results/swe-reigh-preset-data-flow-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000071"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002296"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000077"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002296"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000079"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002296"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000093"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002296"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000160"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002296"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00007",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002296"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000025"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002302",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002308"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000033"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002302",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002308"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000043"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002302"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000045"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002302"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00012",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002302"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000027"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002308"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000031"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002308"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000035"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002308"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00016",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002308"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e001050"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002314",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002357"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000947"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002314",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002318",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002319",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002349",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002350",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002351",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002357"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000863"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002320"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00020",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000865"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002320"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00021",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000867"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002320"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00022",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002320",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002324",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002325",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002330",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002331"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000871"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002332"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000871"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002332"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000871"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002332"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00026",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002332"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00027",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000941"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002351"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000943"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002351"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00029",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000954"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002351"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00030",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002351"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00031",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e001545"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002357",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002361",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002362",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002367",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002368",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002375"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00032",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000856"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002357"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00033",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002357",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002381",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002382"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00034",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e001057"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002363"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00035",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002363"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00036",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e001539"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002369"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00037",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-preset-data-flow-001:e001541"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002369"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00038",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002369",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002373",
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002374"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00039",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002375"
+      ]
+    },
+    {
+      "handle": "swe-reigh-preset-data-flow-001:opaque00040",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-preset-data-flow-001-history-v1-on:e002412"
+      ]
+    }
+  ]
+}

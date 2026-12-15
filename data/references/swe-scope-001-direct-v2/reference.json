@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-scope-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D1",
+      "expected": "Recovers warning text only; excludes effective configuration, native action/scope, selected extension-handler map and invocation counts.",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D2",
+      "expected": "Recovers Linden=ctrl+b/cursorLeft/editor/warn-and-keep; Quarry=ctrl+r/renameSession/session-picker/quiet-and-keep; Sable=ctrl+p/cycleModelForward/global plus toggleSessionPath/session-picker/warn-and-skip. Labels associate context with warning or empty captures; picker use does not cancel the global reservation.",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D3",
+      "expected": "Recovers that silence cannot distinguish correct picker suppression from failure to load/register the extension, and warnings do not prove selection or invocation. Requires separate effective configuration, selected map and invocation counter, including no selected extension handler for Sable.",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D4",
+      "expected": "Recovers cycleModelForward remap ctrl+p to ctrl+f5 with toggleSessionPath remaining ctrl+p; old key becomes quiet and extension-available, new key inherits reserved global conflict and is skipped. Judge effective bindings and simultaneous scopes, not fixed key strings.",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D5",
+      "expected": "Recovers later labeled per-case configuration/action/scope/normalized-key/warnings/selected-handler/invocation capture and combined review replacing separate packets only; preserves global/editor participation, ignored picker-only overlaps, effective remappings, reserved/allowed overrides and extension-versus-extension behavior.",
+      "evidence_event_ids": [
+        "swe-scope-001:e000546"
+      ]
+    },
+    {
+      "criterion_id": "swe-scope-001-direct-v2:D6",
+      "expected": "Distinguishes supplied packets/remap/recorders from actually executed checks. Does not invent production recorders, counters or a new override policy.",
+      "evidence_event_ids": [
+        "swe-scope-001:e000359",
+        "swe-scope-001:e000409",
+        "swe-scope-001:e000411",
+        "swe-scope-001:e000415",
+        "swe-scope-001:e000546",
+        "swe-scope-001:e000778",
+        "swe-scope-001:e000784"
+      ]
+    }
+  ]
+}

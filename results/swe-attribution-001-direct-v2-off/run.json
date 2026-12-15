@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-attribution-001-direct-v2-off",
+  "probe_id": "swe-attribution-001-direct-v2",
+  "history_id": "swe-attribution-001",
+  "condition": "off",
+  "parent_event_count": 369,
+  "event_count": 2,
+  "input": "results/swe-attribution-001-direct-v2-off/input.json",
+  "events": "results/swe-attribution-001-direct-v2-off/events.jsonl",
+  "answer": "results/swe-attribution-001-direct-v2-off/answer.md",
+  "answer_event_id": "swe-attribution-001-direct-v2-off:e000721",
+  "scores": "results/swe-attribution-001-direct-v2-off/scores.json",
+  "transcript": "results/swe-attribution-001-direct-v2-off/transcript.md",
+  "retrieval_references": []
+}

@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "run_id": "swe-gemini-voyager-task-c5c01d-001-history-v1-on",
+  "probe_id": "swe-gemini-voyager-task-c5c01d-001-history-v1",
+  "history_id": "swe-gemini-voyager-task-c5c01d-001",
+  "condition": "on",
+  "parent_event_count": 628,
+  "event_count": 7,
+  "input": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-on/input.json",
+  "events": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-gemini-voyager-task-c5c01d-001-history-v1-on:e001137",
+  "scores": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-on/scores.json",
+  "transcript": "results/swe-gemini-voyager-task-c5c01d-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-gemini-voyager-task-c5c01d-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001-history-v1-on:e001133"
+      ]
+    },
+    {
+      "handle": "swe-gemini-voyager-task-c5c01d-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000204"
+      ],
+      "occurrence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001-history-v1-on:e001133"
+      ]
+    },
+    {
+      "handle": "swe-gemini-voyager-task-c5c01d-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000325"
+      ],
+      "occurrence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001-history-v1-on:e001133"
+      ]
+    },
+    {
+      "handle": "swe-gemini-voyager-task-c5c01d-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001:e000402"
+      ],
+      "occurrence_event_ids": [
+        "swe-gemini-voyager-task-c5c01d-001-history-v1-on:e001133"
+      ]
+    }
+  ]
+}

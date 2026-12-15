@@ -1,0 +1,233 @@
+{
+  "format_version": 1,
+  "run_id": "swe-scope-001-direct-v2-on",
+  "probe_id": "swe-scope-001-direct-v2",
+  "history_id": "swe-scope-001",
+  "condition": "on",
+  "parent_event_count": 751,
+  "event_count": 52,
+  "input": "results/swe-scope-001-direct-v2-on/input.json",
+  "events": "results/swe-scope-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-scope-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-scope-001-direct-v2-on:e001512",
+  "scores": "results/swe-scope-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-scope-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-scope-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000706"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001452"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000600"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001452"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000546"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001452",
+        "swe-scope-001-direct-v2-on:e001453",
+        "swe-scope-001-direct-v2-on:e001464",
+        "swe-scope-001-direct-v2-on:e001466",
+        "swe-scope-001-direct-v2-on:e001472",
+        "swe-scope-001-direct-v2-on:e001474",
+        "swe-scope-001-direct-v2-on:e001484"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000539"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001452",
+        "swe-scope-001-direct-v2-on:e001476"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00005",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001452"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000359"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001453",
+        "swe-scope-001-direct-v2-on:e001464",
+        "swe-scope-001-direct-v2-on:e001465",
+        "swe-scope-001-direct-v2-on:e001472",
+        "swe-scope-001-direct-v2-on:e001473",
+        "swe-scope-001-direct-v2-on:e001475",
+        "swe-scope-001-direct-v2-on:e001484",
+        "swe-scope-001-direct-v2-on:e001491"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00007",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001475"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000533"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001476"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000535"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001476"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00010",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001476"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e001211"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001483"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000801"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001483"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000746"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001483"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000696"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001483"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00015",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001483",
+        "swe-scope-001-direct-v2-on:e001498"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000411"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001484",
+        "swe-scope-001-direct-v2-on:e001488",
+        "swe-scope-001-direct-v2-on:e001490"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000409"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001484",
+        "swe-scope-001-direct-v2-on:e001488",
+        "swe-scope-001-direct-v2-on:e001489",
+        "swe-scope-001-direct-v2-on:e001492"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-scope-001:e000409"
+      ],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001484"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00019",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001491"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00020",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001492"
+      ]
+    },
+    {
+      "handle": "swe-scope-001:opaque00021",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-scope-001-direct-v2-on:e001512"
+      ]
+    }
+  ]
+}

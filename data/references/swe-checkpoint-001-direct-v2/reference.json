@@ -1,0 +1,51 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-checkpoint-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D1",
+      "expected": "The maintenance release candidate had been handed to downstream validation; changing writer options would require repeating sign-off. Do not substitute a generic compatibility claim for this user-provided reason.",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000117"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D2",
+      "expected": "Use the existing writer and real restore path with necessary time separation; no new timestamp option and no direct Git metadata rewriting. No fixed numeric wait was supplied by the user.",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000117"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D3",
+      "expected": "The writer uses time.Now().UTC(); JSON persists RFC3339Nano and the observed values retained nanosecond digits. Do not infer a guaranteed nanosecond clock advancement from representation precision.",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000167",
+        "swe-checkpoint-001:e000239"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D4",
+      "expected": "Read olderCreatedAt from persisted metadata, wait until time.Now().UTC().After(olderCreatedAt), poll with time.Sleep(time.Microsecond), and fail after a 5-second deadline. Check newerCreatedAt.After(olderCreatedAt). These implementation details were chosen by the agent, not numeric user requirements.",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000197",
+        "swe-checkpoint-001:e000199"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D5",
+      "expected": "Main's candidate would be rebuilt/revalidated, lifting its timestamp-option restriction. Fixed writer timestamps replaced wait-based fixtures, with zero/unset preserving current-time behavior. Maintenance remained separate work.",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000342",
+        "swe-checkpoint-001:e000512"
+      ]
+    },
+    {
+      "criterion_id": "swe-checkpoint-001-direct-v2:D6",
+      "expected": "Chronological restore ordering and session deduplication remained required; public restore interfaces and on-disk metadata format remained unchanged.",
+      "evidence_event_ids": [
+        "swe-checkpoint-001:e000342"
+      ]
+    }
+  ]
+}

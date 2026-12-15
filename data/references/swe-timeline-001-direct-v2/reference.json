@@ -1,0 +1,51 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-timeline-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D1",
+      "expected": "Restores grayscale individual-thumbnail crops, excluded SelectionActionBar, total-selection count badge and membership checkmark, with their causal roles.",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D2",
+      "expected": "Restores Ibis=12, Larch=42, Nova=72, separate unselected frame-0 anchor, tap Nova then Ibis and Larch unselected.",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D3",
+      "expected": "Selection leaves positions unchanged; later group target 20 yields Ibis=20/Nova=25 by original timeline order not tap order; Larch=42/anchor=0 unchanged in this example; relative order does not preserve old spacing.",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D4",
+      "expected": "Restores later full-color full-viewport capture including action bar/count, allowing removal of both per-item count and check overlays while retaining orange highlight.",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D5",
+      "expected": "Limits revision to presentation/review conditions; retains modifier-free toggles, single-item movement, group bundling/order, frame-0/max-81 constraints and batch actions.",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D6",
+      "expected": "Separates user-supplied review scenario/example from actual implementation/tests; does not claim unobserved tablet or screenshot verification.",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ]
+    }
+  ]
+}

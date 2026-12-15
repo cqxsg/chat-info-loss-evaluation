@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "run_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000861",
+        "swe-vibecomfy-mcp-pr-integration-001:e000865",
+        "swe-vibecomfy-mcp-pr-integration-001:e000871"
+      ],
+      "explanation": "给出经真实 stdio 发送的三节点、两连线 VAEEncode → KSampler → VAEDecode 图。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ],
+      "explanation": "正确定位 1 号 VAEEncode 输出 0 LATENT 到 2 号 KSampler 的 latent_image 输入 3。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ],
+      "explanation": "正确定位 2 号 KSampler 的 LATENT 输出 0 到 3 号 VAEDecode 的 samples 输入 0。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000865"
+      ],
+      "explanation": "三次均为 isError=False、响应后比较器抛出 AssertionError 均正确。只给出重跑退出 0，漏写首轮退出 1。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000865",
+        "swe-vibecomfy-mcp-pr-integration-001:e000871"
+      ],
+      "explanation": "指出把目的端口名和连线类型判等的错误，说明修正后的类型比较，并逐条按两端与槽位核对。"
+    },
+    {
+      "criterion_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-vibecomfy-mcp-pr-integration-001:e000871",
+        "swe-vibecomfy-mcp-pr-integration-001:e000886"
+      ],
+      "explanation": "给出两条边的四次端点匹配、输入输出集合相等，且无遗漏、多算或未连接端口误报。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 5,
+      "partial": 1
+    }
+  }
+}

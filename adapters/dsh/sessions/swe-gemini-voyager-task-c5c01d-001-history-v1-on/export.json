@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-gemini-voyager-task-c5c01d-001-history-v1-on",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 2352892,
+      "sha256": "c30c2ab2adeaa3ea6f8efe663ee0e3e81dae18e7e57137a557272fa6946fbe69"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 80096,
+      "sha256": "ee20a8b0b751b1c87392f5036aca36ad0fdeaf21c5a86290137fd5cca5d3d6ce"
+    }
+  ]
+}

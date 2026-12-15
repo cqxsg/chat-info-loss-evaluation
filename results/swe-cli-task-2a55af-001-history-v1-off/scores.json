@@ -1,0 +1,83 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-2a55af-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D1",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000638"
+      ],
+      "explanation": "指出检查点级代理为 Gemini、两份转录都按 Gemini 规则路由，但没有给出 Claude 在前、Gemini 为最新的会话顺序。不能把正确的路由机制推算成已经答出当次排列。",
+      "answer_quotes": [
+        "with Gemini as the checkpoint-level agent"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000638",
+        "swe-cli-task-2a55af-001:e001192"
+      ],
+      "explanation": "识别 Claude JSONL 进入 Gemini 的 .json 文件，但把原实验 claude-1.json / gemini-1.json 写成另一个夹具的 claude-session.json / gemini-session.json，与实测文件名冲突。",
+      "answer_quotes": [
+        "<gemini-session-dir>/claude-session.json"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000950"
+      ],
+      "explanation": "虽说明按各自代理分流，却给出 claude-session / gemini-session 等不同文件名，且混入后来的时间戳文件规则，未还原 Claude projects 与 Gemini 项目哈希/chats 中的原配对。",
+      "answer_quotes": [
+        "or the existing timestamped `session-<date>-<id>.json` when present"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000362",
+        "swe-cli-task-2a55af-001:e001192"
+      ],
+      "explanation": "准确指出恢复日志出现 Restored: .gemini/settings.json，随后发现当前标记被检查点副本覆盖；与事件 362 及 1192 一致。",
+      "answer_quotes": [
+        "Reading the marker then confirmed the current marker had been replaced by the checkpoint copy"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000956"
+      ],
+      "explanation": "把复测实际日志中的 a.txt、main.go 写成 README.md、app.js，与事件 956 的直接输出冲突。",
+      "answer_quotes": [
+        "`app.js`"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-2a55af-001-history-v1:D6",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-2a55af-001:e000956"
+      ],
+      "explanation": "说明标记被保留，但把 transcript-path 检查解释为时间戳会话文件及完整会话 ID，没有还原 transcript_at_hash=yes 所验证的哈希目录。",
+      "answer_quotes": [
+        "the restored Gemini transcript resolved to the timestamped `session-<date>-<id>.json` path"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "partial": 1,
+      "contradicted": 4,
+      "supported": 1
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-reigh-preset-data-flow-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D1",
+      "expected": "第一次选预设时表单的 motionMode 已保持 basic，并写入所选 ID 与 phaseConfig。",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D2",
+      "expected": "第一次修补把“有显式 phase config”当成 advanced_mode: true 的依据，尽管表单仍是 Basic。",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561",
+        "swe-reigh-preset-data-flow-001:e000863"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D3",
+      "expected": "任务详情随后把 phase settings 展出来，因此用户觉得进入 Advanced，即使表单开关没有动。",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561",
+        "swe-reigh-preset-data-flow-001:e000863"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D4",
+      "expected": "第一次修补主动在 Advanced 切回 Basic 时清掉被视为过期的 advanced preset ID。",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D5",
+      "expected": "用户要 Basic 保持选中，只需让 preset chip 高亮；只有自己点击 Advanced 开关才进入高级，并在 Basic 隐藏阶段设置。",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000863",
+        "swe-reigh-preset-data-flow-001:e000947"
+      ]
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D6",
+      "expected": "两次提取均回读 basic、amountOfMotion 42、__builtin_default_i2v__，并报告 phaseConfigPresent 与 phaseConfigMatches 均 true。",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000828",
+        "swe-reigh-preset-data-flow-001:e000931"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-light-protocol-implement-7adad1-001",
+  "event_count": 521,
+  "events": "data/histories/swe-light-protocol-implement-7adad1-001/events.jsonl",
+  "transcript": "views/swe-light-protocol-implement-7adad1-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

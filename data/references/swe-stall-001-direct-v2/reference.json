@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-stall-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D1",
+      "expected": "Recovers total tool_execution_end count only; excludes call IDs, order, error status, dialog presentation, submissions, payloads and turn completion.",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D2",
+      "expected": "Recovers Alder=two normal input answers; Bracken=cancel first input then answer second; Cobalt=first input timeout of 15 seconds and answer second when available. Labels attach otherwise context-free counts to scenarios.",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D3",
+      "expected": "Recovers duplicate-event/missing-other-call and error-end ambiguities. Requires separate original call ID to displayed dialog, submission/cancellation, payload and error evidence, both results in the next model input, agent-turn completion, and driving both expected answers.",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D4",
+      "expected": "Recovers 15 seconds is first-dialog timeout, not whole-test watchdog; releasing a wait or regaining input alone is insufficient. No force-quit; preserve cancelled/timed-out outcome rather than a successful answer.",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D5",
+      "expected": "Recovers later case/call-identified ordered lifecycle/result/delivery/turn capture replacing separate packets only. Both calls and outcomes, real production paths and extension APIs remain required; count alone remains insufficient.",
+      "evidence_event_ids": [
+        "swe-stall-001:e001089"
+      ]
+    },
+    {
+      "criterion_id": "swe-stall-001-direct-v2:D6",
+      "expected": "Distinguishes supplied recorder/scenario background from actual tests. Allows replacement provider stream/terminal drawing but not recreated scheduler/dialog logic; does not invent production recorder or required metadata field.",
+      "evidence_event_ids": [
+        "swe-stall-001:e000758",
+        "swe-stall-001:e001089",
+        "swe-stall-001:e001424"
+      ]
+    }
+  ]
+}

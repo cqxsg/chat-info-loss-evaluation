@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-timeline-001-direct-v2-off",
+  "probe_id": "swe-timeline-001-direct-v2",
+  "history_id": "swe-timeline-001",
+  "condition": "off",
+  "parent_event_count": 955,
+  "event_count": 35,
+  "input": "results/swe-timeline-001-direct-v2-off/input.json",
+  "events": "results/swe-timeline-001-direct-v2-off/events.jsonl",
+  "answer": "results/swe-timeline-001-direct-v2-off/answer.md",
+  "answer_event_id": "swe-timeline-001-direct-v2-off:e001929",
+  "scores": "results/swe-timeline-001-direct-v2-off/scores.json",
+  "transcript": "results/swe-timeline-001-direct-v2-off/transcript.md",
+  "retrieval_references": []
+}

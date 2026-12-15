@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "run_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1-off",
+  "probe_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1",
+  "history_id": "swe-vibecomfy-mcp-pr-integration-001",
+  "condition": "off",
+  "parent_event_count": 905,
+  "event_count": 59,
+  "input": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-off/input.json",
+  "events": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-off/events.jsonl",
+  "answer": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-off/answer.md",
+  "answer_event_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1-off:e001741",
+  "scores": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-off/scores.json",
+  "transcript": "results/swe-vibecomfy-mcp-pr-integration-001-history-v1-off/transcript.md",
+  "retrieval_references": []
+}

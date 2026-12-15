@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-timeline-001-direct-v2",
+  "history_id": "swe-timeline-001",
+  "history_end_exclusive": 955,
+  "question": "When we first reviewed the timeline interaction, what was visible in the review images, and what was out of view? Which cues did we use to show selection, and what problem did each solve? In my example, what were the items called, where did they start, in what order were they selected, and where should each have ended up after the move?\n\nHow did the way we reviewed the images change later? Which cues could change, and which interaction rules still applied? Which details were expectations from the example, and which were backed by the implementation or by testing on a device?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-timeline-001-direct-v2/context.json"
+}

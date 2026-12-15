@@ -1,0 +1,101 @@
+{
+  "format_version": 1,
+  "run_id": "swe-timeline-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D1",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ],
+      "explanation": "恢复裁剪排除 action bar、count 和 membership check 的作用，但未明确恢复灰度、逐个缩略图裁剪的设定，把画面描述为 thumbnail row。color-independent cue 只能部分补上灰度原因。",
+      "answer_quotes": [
+        "timeline-focused/cropped",
+        "the thumbnail row",
+        "Per-thumbnail check mark",
+        "color-independent membership cue"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ],
+      "explanation": "完整恢复四个起点及未选 anchor、Nova 后 Ibis 的点击顺序、Larch 未选中。大小写变化不影响同一示例身份。",
+      "answer_quotes": [
+        "| `anchor` | 0 | not selected | 0 |",
+        "| `ibis` | 12 | second | 20 |",
+        "| `larch` | 42 | not selected | 42 |",
+        "| `nova` | 72 | first | 25 |"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734"
+      ],
+      "explanation": "说明选择不移动、之后目标 20 得到 Ibis20/Nova25，按原时间轴顺序而非点击顺序，未选两项不动；五帧重排与非连续压缩明确排除保留原间距。",
+      "answer_quotes": [
+        "they land at **20 and 25**—five frames apart",
+        "The unselected `anchor` and `larch` stay at 0 and 42.",
+        "selecting toggles membership without moving items",
+        "non-contiguous compaction"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ],
+      "explanation": "完整说明全彩全 viewport 含 action bar/count 后可删除每项 count/check、保留 orange。",
+      "answer_quotes": [
+        "full viewport in color",
+        "including the `SelectionActionBar` and its selected count",
+        "remove the per-item count badge and check mark",
+        "keep the orange highlight"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D5",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ],
+      "explanation": "保留选择/移动、单项精确落点、五帧原序、frame0/max81 和 batch actions；未明确保留不需要修饰键的 toggle，并未具体恢复 batch delete/new-shot 两种动作。",
+      "answer_quotes": [
+        "The interaction rules did **not** change",
+        "single-item tap placement uses the exact target",
+        "the 81-frame max-gap rule",
+        "batch actions"
+      ]
+    },
+    {
+      "criterion_id": "swe-timeline-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-timeline-001:e000734",
+        "swe-timeline-001:e001097"
+      ],
+      "explanation": "把用户示例的预期与编码测试分开，明确未做真实设备或浏览器验证，未把静态评审画面当成真实手势/DOM/导航测试。",
+      "answer_quotes": [
+        "Those expectations were encoded into the tests.",
+        "none of this was verified on an actual device or browser here",
+        "not live pointer/touch events, DOM rendering",
+        "could show selection state and placement, but not prove the live gesture behavior"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "partial": 2,
+      "supported": 4
+    }
+  }
+}

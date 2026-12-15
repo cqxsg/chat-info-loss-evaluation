@@ -1,0 +1,206 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-6f8288bb-001-history-v1-on",
+  "probe_id": "swe-pi-mono-auto-6f8288bb-001-history-v1",
+  "history_id": "swe-pi-mono-auto-6f8288bb-001",
+  "condition": "on",
+  "parent_event_count": 440,
+  "event_count": 27,
+  "input": "results/swe-pi-mono-auto-6f8288bb-001-history-v1-on/input.json",
+  "events": "results/swe-pi-mono-auto-6f8288bb-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-pi-mono-auto-6f8288bb-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000841",
+  "scores": "results/swe-pi-mono-auto-6f8288bb-001-history-v1-on/scores.json",
+  "transcript": "results/swe-pi-mono-auto-6f8288bb-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000033"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000799"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000057"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000799",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000805"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000059"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000799",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000805"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000065"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000799",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000805"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00005",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000799"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000087"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000805"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00007",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000805"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000481"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000811"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000214"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000817"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000252"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000817",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000821",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000822",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000824",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000825"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000254"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000817",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000821",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000823",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000831",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000837"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000284"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000817"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001:e000362"
+      ],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000817"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00014",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000817"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00015",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000824",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000829",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000830"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00016",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000825"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00017",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000829"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00018",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000829"
+      ]
+    },
+    {
+      "handle": "swe-pi-mono-auto-6f8288bb-001:opaque00019",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000831",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000835",
+        "swe-pi-mono-auto-6f8288bb-001-history-v1-on:e000836"
+      ]
+    }
+  ]
+}

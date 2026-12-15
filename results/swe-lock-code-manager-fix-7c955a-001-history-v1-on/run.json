@@ -1,0 +1,318 @@
+{
+  "format_version": 1,
+  "run_id": "swe-lock-code-manager-fix-7c955a-001-history-v1-on",
+  "probe_id": "swe-lock-code-manager-fix-7c955a-001-history-v1",
+  "history_id": "swe-lock-code-manager-fix-7c955a-001",
+  "condition": "on",
+  "parent_event_count": 316,
+  "event_count": 49,
+  "input": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-on/input.json",
+  "events": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000705",
+  "scores": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-on/scores.json",
+  "transcript": "results/swe-lock-code-manager-fix-7c955a-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000267"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000618",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000640",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000641",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000675",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000679",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000680",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000681"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000235"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000618",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000642",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000687"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000228"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000618",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000628",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000629",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000630",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000691",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000692"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000222"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000618",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000196"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000618",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000693"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000194"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000618",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000693"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000087"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000618",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00008",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000618"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00009",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000622"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000025"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000055"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000081"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000237"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000654"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000237"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000654"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00015",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000624"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00016",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000628"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000636",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000687"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00018",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000642",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000646",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000647",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000652",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000653"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000237"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000654"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00020",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000239"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000654"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00021",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000654",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000667",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000668"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00022",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000241"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000669"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00023",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000669"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00024",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000691"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000196"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000693"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00026",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000196"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000693"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00027",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000198"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000693"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001:e000200"
+      ],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000693"
+      ]
+    },
+    {
+      "handle": "swe-lock-code-manager-fix-7c955a-001:opaque00029",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000693",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000699",
+        "swe-lock-code-manager-fix-7c955a-001-history-v1-on:e000700"
+      ]
+    }
+  ]
+}

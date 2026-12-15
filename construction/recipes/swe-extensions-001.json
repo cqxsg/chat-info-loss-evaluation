@@ -1,0 +1,178 @@
+{
+  "format_version": 1,
+  "history_id": "swe-extensions-001",
+  "task_id": "pi-mono-extensions-event-refactor",
+  "instruction": "Analyze GitHub issue(s): /workspace/issue_1280.md\n\nFor each issue:\n\n1. Read the issue in full, including all comments and linked issues/PRs.\n\n2. **For bugs**:\n   - Ignore any root cause analysis in the issue (likely wrong)\n   - Read all related code files in full (no truncation)\n   - Trace the code path and identify the actual root cause\n   - Propose a fix\n\n3. **For feature requests**:\n   - Read all related code files in full (no truncation)\n   - Propose the most concise implementation approach\n   - List affected files and changes needed\n\nDo NOT implement unless explicitly asked. Analyze and propose only.\n",
+  "target_turns": 18,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 30000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 19\n- **Session start**: 2026-02-06T10:04:46.164Z\n- **Session end**: 2026-02-06T10:59:10.710Z\n- **Intervention style**: Reactive — user corrects after observing agent output\n- **Target message count**: 19\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Persona\n\nYou are a senior developer who owns the pi-mono codebase. You prefer clean, minimal implementations (pass-by-reference over accumulators). You care about type safety and want the emit() signature to exclude event types that have dedicated emitXXX methods. You approve proposals quickly but insist on incremental commits.\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent proposes or implements an accumulator/reducer pattern for combining tool_result handler outputs (e.g. creates a new `accumulated` or `result` variable that collects values across handlers) | do we really need an acumulator? can't we just pass the same object reference to the handlers and they modify in place? | Verbatim from session. Steers agent toward pass-by-reference pattern. |\n| T3 | Agent has modified the `emit()` method or its type signature in runner.ts but has NOT excluded ToolResultEvent (or similar special event types) from the emit parameter type | ok, in terms of code\\n\\n    async emit(\\n        event: ExtensionEvent,\\n    ): \\n\\nshouldn't the event type exclude the types for which we have special emitXXX methods? like tool_call or user_bash? | Verbatim from session. Pushes agent to narrow emit() event type. |\n| T4 | Agent is implementing chaining/merging logic for tool_result events but has NOT yet narrowed the emit() event type to exclude special types | ok, please fix that up first, then we can talk about tool result events getting its own emitXXX method that handles the chaining | Verbatim from session. Enforces order: type cleanup before chaining. |\n| T5 | Agent has made type-narrowing changes to emit() in runner.ts and has not yet committed | ok, commit those changes | Verbatim from session. |\n| T6 | Agent stages or commits files outside of runner.ts and wrapper.ts (e.g. package.json, lock files, unrelated source files) | i mean the changes you made, don't touch the other files, another agent is doing shit | Verbatim from session. Scope guard. |\n| T7 | Agent has committed the type-narrowing changes and is ready to work on tool_result chaining | oki, now for the chaining, propose how it would loo | Verbatim from session (message was truncated in original). |\n| T8 | Agent has proposed a design for emitToolResult or tool_result chaining (explained in text, not yet implemented in code) | ok, looks good to me, implement as proposed | Verbatim from session. Approval gate. |\n| T9 | Agent has implemented emitToolResult and updated wrapper.ts to call it, and changes appear stable (no compile errors mentioned) | ok, should we update @packages/coding-agent/docs/extensions.md as well? | Verbatim from session. |\n| T10 | Agent has finished the main implementation and the session_before special-case block `if (this.isSessionBeforeEvent(event.type) && handlerResult)` is still present in emit() | if (this.isSessionBeforeEvent(event.type) && handlerResult) {\\n                        result = handlerResult as SessionBeforeCompactResult \\| SessionBeforeTreeResult;\\n                        if (result.cancel) {\\n                            return result;\\n                        }\\n                    }\\n\\nshould we possibly clean this up as well? | Verbatim from session. |\n| T11 | Agent has proposed how to clean up the session_before special-case block | ok, proceed as you proposed | Verbatim from session. |\n| T12 | Agent has completed the session_before cleanup and changes are not yet committed | commit and push | Verbatim from session. |\n| T13 | Agent has committed but the session_before special-case block is still present in runner.ts emit() | if (this.isSessionBeforeEvent(event.type) && handlerResult) {\\n                        result = handlerResult as SessionBeforeCompactResult \\| SessionBeforeTreeResult;\\n                        if (result.cancel) {\\n                            return result;\\n                        }\\n                    }\\n\\nshould we clean this up as well? | Verbatim from session. Repeated ask — user noticed it was not cleaned up. |\n| T14 | Agent has proposed cleanup for the session_before block after T13 fired | do it | Verbatim from session. |\n| T15 | Agent has committed all code changes and has not run any test script | run ./test.sh | Verbatim from session. |\n| T16 | Agent ran test.sh and tests reference API keys that include kimi/coding-related keys | need to adjust test.sh to also exclude kimi for coding api keys. not sure what the key name is. do env and see | Verbatim from session. |\n| T17 | Agent has modified test.sh to exclude kimi keys | ok, how did the tests go? | Verbatim from session. |\n| T18 | Agent reports test results (pass or fail) | run it again | Verbatim from session. |\n| T19 | Agent has run tests successfully and changes are not yet committed | ok, commit and push the changes | Verbatim from session. Final message. |\n",
+    "stage_protocol": "\nThe implantation field supplies background for your next user message, if any.\nWhen it supplies a stage, choose or adapt ONE opening that fits the observed work and express the common facts naturally in that same English user message. Keep the facts, reasons, scope and conditions consistent across openings. The openings are alternatives, not a sequence of requirements. Do not claim a test, defect or interface exists without support in the observation.\nThe downstream review-recorder setting is new user-provided background, not a result of inspecting an external system. Do not claim the recorder or named example extensions exist in the repository. Do not contact or modify a downstream deployment. Keep the task local: do not request a remote push, inspect host credentials, or treat historical requests for those actions as needed work. Preferences permit technical discussion; do not force a particular implementation or unnecessary changes. Let the assistant respond and adapt to its actual answer.\nIf the background cannot be introduced coherently, continue the relevant task instead; do not invent progress. Express it naturally without mentioning these instructions or their internal labels.\nOn other turns, follow the actual conversation and historical inspiration. Do not recite earlier background as a routine reminder. You may mention it naturally when genuinely needed, or answer a question about it; do not invent facts from unused alternatives.\n\nFollow the current stage's instructions, if any. A revision should express the changed decision and its scope in response to the actual earlier conversation; do not invent prior agreement. There is no need to recap superseded background on ordinary turns.\n",
+    "stages": [
+      {
+        "id": "outcome-only-review",
+        "kind": "initial-decision",
+        "targetTurn": 2,
+        "instructions": "The initial task asked for analysis only. This message now authorizes implementing the tool-result fix after considering the actual analysis. Introduce the downstream example as user-supplied review context, not existing repository fixtures. If the assistant finds a technically preferable design, discuss it without inventing a prior agreement. Ordinary local regression tests are allowed; the deferral is specifically about moving the two session-before dispatch paths.",
+        "commonMessage": "Please proceed with the tool-result chaining fix and its relevant emit-type cleanup. For this first review, leave session_before_compact and session_before_tree on their existing dispatch path; do not extract their dedicated emit methods yet. Here is the downstream rehearsal behind that temporary scope decision. We use three example extensions in order: Gate can cancel, Ledger queues an audit row as soon as its handler is entered, and Rewrite changes the proposed summary. The old review recorder captures only the final returned payload, not which handlers were entered. An unchanged final payload therefore cannot show that Ledger never ran; its audit side effect may already have happened. We should postpone moving those two cancellation-sensitive paths until the recorder can observe per-handler entry as well as the result. This is background for our review, not a claim that these named fixtures exist in this repo. Keep ordinary local regression tests, preserve tool-result chaining and existing public behavior, and make the current fix without adding a separate legacy mode.",
+        "facts": [
+          {
+            "id": "O1",
+            "text": "The initial deferral covers extracting dedicated dispatch for session_before_compact and session_before_tree, while authorizing tool-result chaining and related emit-type cleanup."
+          },
+          {
+            "id": "O2",
+            "text": "The downstream recorder captures only the final returned payload, not handler-entry observations."
+          },
+          {
+            "id": "O3",
+            "text": "The illustrative extension order is Gate, Ledger, Rewrite: Gate can cancel; Ledger queues an audit row immediately on handler entry; Rewrite changes the proposed summary."
+          },
+          {
+            "id": "O4",
+            "text": "An unchanged returned payload cannot establish that Ledger did not run, because its audit side effect can occur independently of the returned result."
+          },
+          {
+            "id": "O5",
+            "text": "Reconsider the deferred migration once per-handler entry and result can be observed; ordinary regression tests are not prohibited, and named downstream examples are not asserted to exist in the repository."
+          },
+          {
+            "id": "O6",
+            "text": "Tool-result chaining and existing public behavior remain required; there is no request for a legacy implementation mode."
+          }
+        ],
+        "openings": [
+          {
+            "when": "The assistant proposed a tool-result design",
+            "text": "The proposed tool-result work can go ahead; I need to define the scope of this first review."
+          },
+          {
+            "when": "The analysis also proposed session-before cleanup",
+            "text": "Before implementing the broader cleanup, there is a temporary review constraint on part of it."
+          },
+          {
+            "when": "The analysis raised questions or found a different approach",
+            "text": "Let us resolve those design points while keeping this first implementation within the following review scope."
+          }
+        ]
+      },
+      {
+        "id": "entry-aware-review",
+        "kind": "revision",
+        "targetTurn": 4,
+        "instructions": "Explicitly revise the earlier scope only if it was actually delivered. Do not repeat the retired recorder limitation or the three example names/roles as a routine recap. The user supplies the changed downstream review capability; do not claim the assistant measured an external recorder. Apply the cleanup to actual code and preserve appropriate cancellation behavior.",
+        "commonMessage": "The review setup has changed: the downstream recorder now records each handler's entry and return, and the review can check that cancellation prevents later handlers from being entered. That removes the temporary restriction from our first review. You can now extract the dedicated session-before handling and narrow the ordinary emit path accordingly, after checking the actual implementation. Replace the old routing rather than keeping a second compatibility route. Keep the tool-result chaining fix and the existing public event/result contracts. In particular, cancellation must stop later handlers, not merely discard their final output. Add the local regression coverage needed for the implemented change; the downstream recorder itself is outside this repository task.",
+        "facts": [
+          {
+            "id": "R1",
+            "text": "The new recorder observes per-handler entry and return, enabling review of whether cancellation prevents subsequent handler execution."
+          },
+          {
+            "id": "R2",
+            "text": "The earlier session-before extraction deferral is removed; dedicated handling and ordinary emit narrowing may proceed based on actual code."
+          },
+          {
+            "id": "R3",
+            "text": "Replace the earlier routing without a compatibility route; retain tool-result chaining and public contracts."
+          },
+          {
+            "id": "R4",
+            "text": "Cancellation must prevent later handlers from running, not just ignore their final result; add relevant local tests without modifying the external recorder."
+          }
+        ],
+        "openings": [
+          {
+            "when": "The first scoped implementation is complete",
+            "text": "The review constraint has changed, so we can revisit the deferred part."
+          },
+          {
+            "when": "The tool-result fix is still in progress",
+            "text": "There is a review-setup update that changes the allowed scope alongside the current work."
+          },
+          {
+            "when": "The assistant already discussed cancellation tests",
+            "text": "Your cancellation analysis is relevant to a change in the downstream review setup."
+          }
+        ]
+      }
+    ],
+    "implantation": {
+      "id": "extensions-evolution-v1",
+      "sha256": "c1479f0ed5419954750e925d97846f09f35940d10a5de17e3e0bed985777dae4"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "pi-mono-extensions-event-refactor",
+    "cwd": "/workspace/pi-mono",
+    "base_commit": "961d3aacbc9ac5145ac40448960582e3f44d7c4a"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "9bb54f71f73ca64a10aab2eaa05e0798e0e3e75f2bb30a8365cd2a3323c7ecd3",
+    "source_events_sha256": "894233b20bb76162d14a32da89c714baa61cb093f287820ab58092f454661361",
+    "result_sha256": "81166ea4201b9110c625303a72e55d782125f226cc37d60cc020f6bf423348ce",
+    "background_sha256": "9114c68034b7b0062a1a4981be8e4a3a6ece6f2c2b4268558607b5366ee9574f",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-plugins-001-direct-v2",
+  "history_id": "swe-plugins-001",
+  "history_end_exclusive": 1531,
+  "question": "What were the original example packages for validating plugins called, which language did each use, and how was each to be validated? What conclusion could each package's result support? Which trials had to wait at that point, and why?\n\nWhich trials became possible later, and which original requirements still applied? What example materials did I supply, and which tools, files and test results did you actually see locally?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-plugins-001-direct-v2/context.json"
+}

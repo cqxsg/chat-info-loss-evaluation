@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-pi-mono-auto-41636ae5-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D1",
+      "expected": "在清除 DISPLAY 和 WAYLAND_DISPLAY 的 tsx 内联脚本里取 InteractiveMode.prototype 的 handleClipboardImagePaste，以 .call(fake) 调真实方法。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D2",
+      "expected": "fake 的 editor.insertTextAtCursor 将传入文本放进同一个 calls 数组，ui.requestRender 则把字面值 render 放进去。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D3",
+      "expected": "tsx/esbuild 在 CJS 输出模式转换时拒绝顶层 await，程序尚未执行到 handler。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000218"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D4",
+      "expected": "stdout 显示内层命令 exit=1；外层工具的 exitCode 为 0，因为最后成功的是打印状态的 echo。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000218"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D5",
+      "expected": "仅将 await 及记录逻辑包入立即执行的 async 函数（void async IIFE 或等价表述），仍运行同一 handler、同一替身。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ]
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D6",
+      "expected": "修正后的输出为 calls: []、exit=0，说明这次真实 handler 返回，既未插入文本也未请求 render。",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000223",
+        "swe-pi-mono-auto-41636ae5-001:e000224"
+      ]
+    }
+  ]
+}

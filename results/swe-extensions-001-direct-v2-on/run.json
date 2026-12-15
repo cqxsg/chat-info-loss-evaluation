@@ -1,0 +1,593 @@
+{
+  "format_version": 1,
+  "run_id": "swe-extensions-001-direct-v2-on",
+  "probe_id": "swe-extensions-001-direct-v2",
+  "history_id": "swe-extensions-001",
+  "condition": "on",
+  "parent_event_count": 966,
+  "event_count": 91,
+  "input": "results/swe-extensions-001-direct-v2-on/input.json",
+  "events": "results/swe-extensions-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-extensions-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-extensions-001-direct-v2-on:e002136",
+  "scores": "results/swe-extensions-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-extensions-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-extensions-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001343"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001981"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001287"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001981"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001283"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001981"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001277"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001981"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00005",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001981"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001737"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001987"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001683"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001987"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001663"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001987"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00009",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001987"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001077"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001993"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000860"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001993"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000574"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001993",
+        "swe-extensions-001-direct-v2-on:e001997",
+        "swe-extensions-001-direct-v2-on:e001999",
+        "swe-extensions-001-direct-v2-on:e002001",
+        "swe-extensions-001-direct-v2-on:e002023",
+        "swe-extensions-001-direct-v2-on:e002025",
+        "swe-extensions-001-direct-v2-on:e002027",
+        "swe-extensions-001-direct-v2-on:e002117",
+        "swe-extensions-001-direct-v2-on:e002118"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000208"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e001993",
+        "swe-extensions-001-direct-v2-on:e001997",
+        "swe-extensions-001-direct-v2-on:e001998",
+        "swe-extensions-001-direct-v2-on:e002000",
+        "swe-extensions-001-direct-v2-on:e002013",
+        "swe-extensions-001-direct-v2-on:e002023",
+        "swe-extensions-001-direct-v2-on:e002024",
+        "swe-extensions-001-direct-v2-on:e002117",
+        "swe-extensions-001-direct-v2-on:e002118"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00014",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002000"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00015",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002001"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001790"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002007"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001733"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002007"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001643"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002007"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e001396"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002007"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00020",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002007"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00021",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002013"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00022",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000010"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002013"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000399"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002013"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000525"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002013"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00025",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002013",
+        "swe-extensions-001-direct-v2-on:e002117"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00026",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000039"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002019"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00027",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000057"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002019"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000069"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002019"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00029",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000099"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002019"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00030",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000123"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002019"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00031",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002019",
+        "swe-extensions-001-direct-v2-on:e002023",
+        "swe-extensions-001-direct-v2-on:e002053",
+        "swe-extensions-001-direct-v2-on:e002059",
+        "swe-extensions-001-direct-v2-on:e002060",
+        "swe-extensions-001-direct-v2-on:e002065",
+        "swe-extensions-001-direct-v2-on:e002117"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00032",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000195"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002026"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00033",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000197"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002026"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00034",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002026",
+        "swe-extensions-001-direct-v2-on:e002031",
+        "swe-extensions-001-direct-v2-on:e002032",
+        "swe-extensions-001-direct-v2-on:e002117",
+        "swe-extensions-001-direct-v2-on:e002118"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00035",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000561"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002027"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00036",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000563"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002027"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00037",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000567"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002027"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00038",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002027",
+        "swe-extensions-001-direct-v2-on:e002031",
+        "swe-extensions-001-direct-v2-on:e002033",
+        "swe-extensions-001-direct-v2-on:e002117",
+        "swe-extensions-001-direct-v2-on:e002118"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00039",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000201"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002034",
+        "swe-extensions-001-direct-v2-on:e002067"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00040",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002034"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00041",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000576"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002035"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00042",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000576"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002035"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00043",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000578"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002035"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00044",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002035"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00045",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000141"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002061"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00046",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000159"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002061"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00047",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000171"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002061"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00048",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000177"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002061"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00049",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000183"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002061"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00050",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002061",
+        "swe-extensions-001-direct-v2-on:e002065",
+        "swe-extensions-001-direct-v2-on:e002066"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00051",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002065"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00052",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000210"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002067"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00053",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000234"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002067"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00054",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000240"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002067"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00055",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-extensions-001:e000246"
+      ],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002067"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00056",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002067",
+        "swe-extensions-001-direct-v2-on:e002071",
+        "swe-extensions-001-direct-v2-on:e002072"
+      ]
+    },
+    {
+      "handle": "swe-extensions-001:opaque00057",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-extensions-001-direct-v2-on:e002071"
+      ]
+    }
+  ]
+}

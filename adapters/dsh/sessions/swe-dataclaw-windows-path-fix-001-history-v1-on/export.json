@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-dataclaw-windows-path-fix-001-history-v1-on",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1952814,
+      "sha256": "c3c62d124e34825f5bd5ca5f9877a12aed4992e4ed16c336baddbcebfe66aff1"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 76300,
+      "sha256": "f45a8d23e64736a863504862e8b09bb6e30bb62f6c2f9775064d2ff1cd53782a"
+    }
+  ]
+}

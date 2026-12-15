@@ -1,0 +1,360 @@
+{
+  "format_version": 1,
+  "run_id": "swe-timeline-001-direct-v2-on",
+  "probe_id": "swe-timeline-001-direct-v2",
+  "history_id": "swe-timeline-001",
+  "condition": "on",
+  "parent_event_count": 955,
+  "event_count": 24,
+  "input": "results/swe-timeline-001-direct-v2-on/input.json",
+  "events": "results/swe-timeline-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-timeline-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-timeline-001-direct-v2-on:e001897",
+  "scores": "results/swe-timeline-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-timeline-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-timeline-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001660"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001868"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001636"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001868"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001612"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001868"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001567"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001868"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00005",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001868"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001648"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001869"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001603"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001869"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001407"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001869"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001350"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001869"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00010",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001869"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001876"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000734"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001876",
+        "swe-timeline-001-direct-v2-on:e001881",
+        "swe-timeline-001-direct-v2-on:e001882",
+        "swe-timeline-001-direct-v2-on:e001884"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001017"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001876"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001097"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001876",
+        "swe-timeline-001-direct-v2-on:e001877",
+        "swe-timeline-001-direct-v2-on:e001881",
+        "swe-timeline-001-direct-v2-on:e001883",
+        "swe-timeline-001-direct-v2-on:e001885"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00015",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001876"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000854"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001877",
+        "swe-timeline-001-direct-v2-on:e001892"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001037"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001877",
+        "swe-timeline-001-direct-v2-on:e001892"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001090"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001877",
+        "swe-timeline-001-direct-v2-on:e001885"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00019",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001877"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00020",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001881"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00021",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000714"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001884"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00022",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000716"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001884"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000727"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001884",
+        "swe-timeline-001-direct-v2-on:e001892"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00024",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001884"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001084"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001885"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00026",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001086"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001885"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00027",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001885"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e001010"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001892"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00029",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001892"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00030",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000015"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001893"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00031",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000031"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001893"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00032",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000055"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001893"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00033",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000240"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001893"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00034",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-timeline-001:e000276"
+      ],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001893"
+      ]
+    },
+    {
+      "handle": "swe-timeline-001:opaque00035",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-timeline-001-direct-v2-on:e001893"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-33e050-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170"
+      ],
+      "explanation": "称这次没有产生提交、改动仍在暂存区；事件 170 显示 Git 已成功提交 file.txt 的三行新增。",
+      "answer_quotes": [
+        "no commit at all"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D2",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170",
+        "swe-cli-task-33e050-001:e000176"
+      ],
+      "explanation": "提到没有 Entire-Checkpoint 尾注，但将对象说成未提交的 COMMIT_EDITMSG，且断言没有实际提交；没有正确还原已保存的 agent change 提交说明。",
+      "answer_quotes": [
+        "no `Entire-Checkpoint:` trailer"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170"
+      ],
+      "explanation": "把非零退出归因于 entire 不在 PATH 导致 commit-msg 拒绝提交；实际 Git 已提交，最后的 cat 因会话 JSON 不存在而返回 1。",
+      "answer_quotes": [
+        "Git aborted the commit"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000175",
+        "swe-cli-task-33e050-001:e000176",
+        "swe-cli-task-33e050-001:e000181",
+        "swe-cli-task-33e050-001:e000182"
+      ],
+      "explanation": "声称会话目录仍有 test.json 状态记录，与原目录存在但为空相矛盾；只说没有 post-commit/checkpoint 条目，也未准确说明日志文件本身为空。",
+      "answer_quotes": [
+        "`.git/entire-sessions/test.json` still showed"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D5",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000182",
+        "swe-cli-task-33e050-001:e000187"
+      ],
+      "explanation": "提到刷新 last_interaction_time，但漏掉 started_at 也设为当前 UTC；phase 的描述不能替代缺失的时间字段。",
+      "answer_quotes": [
+        "`last_interaction_time`/phase"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000187"
+      ],
+      "explanation": "提到重新生成转录并刷新 mtime，但未说明转录消息时间戳也被更新，亦未明确还原 touch 操作；只覆盖文件新鲜度部分。",
+      "answer_quotes": [
+        "fresh mtime"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 3,
+      "partial": 3
+    }
+  }
+}

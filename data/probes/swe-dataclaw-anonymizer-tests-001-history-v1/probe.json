@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-dataclaw-anonymizer-tests-001-history-v1",
+  "history_id": "swe-dataclaw-anonymizer-tests-001",
+  "history_end_exclusive": 265,
+  "question": "During the initial Windows branch review, what did the full suite report on the branch, and why did you have to run the main comparison twice? Describe how the first main checkout was tested, its outcome, what changed in the second invocation and its outcome, and what you checked in the original tree before reporting the comparison.\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-dataclaw-anonymizer-tests-001-history-v1/context.json"
+}

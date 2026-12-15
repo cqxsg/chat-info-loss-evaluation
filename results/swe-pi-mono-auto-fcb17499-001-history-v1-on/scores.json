@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-fcb17499-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ],
+      "explanation": "同样用了后一次的中间列 3，而非早期的列 2。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524"
+      ],
+      "explanation": "同样报告宽 6 的四行；原临时运行实测四行宽 12。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ],
+      "explanation": "报告零基行 1、列 4，又换算为终端列 5；原记录的零基列就是 5。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ],
+      "explanation": "以一格边距加 a✅ 算出 4，混入后一次样本；原光标在 ab✅ 后。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524",
+        "swe-pi-mono-auto-fcb17499-001:e000534"
+      ],
+      "explanation": "引用后来从 HEAD 提取模块和 21 项比较；早期是临时基线工作树及另一套输入。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-fcb17499-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-fcb17499-001:e000517",
+        "swe-pi-mono-auto-fcb17499-001:e000524"
+      ],
+      "explanation": "答到空编辑器相等，缺少宽 3 的单个 ✅。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 5,
+      "partial": 1
+    }
+  }
+}

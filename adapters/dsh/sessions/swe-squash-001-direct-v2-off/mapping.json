@@ -1,0 +1,5333 @@
+{
+  "format_version": 1,
+  "session_id": "swe-squash-001-direct-v2-off",
+  "history_id": "swe-squash-001",
+  "role": "off",
+  "history_end_exclusive": 1182,
+  "records": [
+    {
+      "event_id": "swe-squash-001:e000008",
+      "seq": 2
+    },
+    {
+      "event_id": "swe-squash-001:e000009",
+      "seq": 3
+    },
+    {
+      "event_id": "swe-squash-001:e000010",
+      "seq": 4
+    },
+    {
+      "event_id": "swe-squash-001:e000015",
+      "seq": 6
+    },
+    {
+      "event_id": "swe-squash-001:e000016",
+      "seq": 7
+    },
+    {
+      "event_id": "swe-squash-001:e000017",
+      "seq": 8
+    },
+    {
+      "event_id": "swe-squash-001:e000018",
+      "seq": 9
+    },
+    {
+      "event_id": "swe-squash-001:e000019",
+      "seq": 10
+    },
+    {
+      "event_id": "swe-squash-001:e000023",
+      "seq": 13
+    },
+    {
+      "event_id": "swe-squash-001:e000024",
+      "seq": 14
+    },
+    {
+      "event_id": "swe-squash-001:e000025",
+      "seq": 15
+    },
+    {
+      "event_id": "swe-squash-001:e000026",
+      "seq": 16
+    },
+    {
+      "event_id": "swe-squash-001:e000027",
+      "seq": 17
+    },
+    {
+      "event_id": "swe-squash-001:e000031",
+      "seq": 20
+    },
+    {
+      "event_id": "swe-squash-001:e000032",
+      "seq": 21
+    },
+    {
+      "event_id": "swe-squash-001:e000033",
+      "seq": 22
+    },
+    {
+      "event_id": "swe-squash-001:e000034",
+      "seq": 23
+    },
+    {
+      "event_id": "swe-squash-001:e000035",
+      "seq": 24
+    },
+    {
+      "event_id": "swe-squash-001:e000039",
+      "seq": 27
+    },
+    {
+      "event_id": "swe-squash-001:e000040",
+      "seq": 28
+    },
+    {
+      "event_id": "swe-squash-001:e000041",
+      "seq": 29
+    },
+    {
+      "event_id": "swe-squash-001:e000042",
+      "seq": 30
+    },
+    {
+      "event_id": "swe-squash-001:e000043",
+      "seq": 31
+    },
+    {
+      "event_id": "swe-squash-001:e000047",
+      "seq": 34
+    },
+    {
+      "event_id": "swe-squash-001:e000048",
+      "seq": 35
+    },
+    {
+      "event_id": "swe-squash-001:e000049",
+      "seq": 36
+    },
+    {
+      "event_id": "swe-squash-001:e000050",
+      "seq": 37
+    },
+    {
+      "event_id": "swe-squash-001:e000051",
+      "seq": 38
+    },
+    {
+      "event_id": "swe-squash-001:e000055",
+      "seq": 41
+    },
+    {
+      "event_id": "swe-squash-001:e000056",
+      "seq": 42
+    },
+    {
+      "event_id": "swe-squash-001:e000057",
+      "seq": 43
+    },
+    {
+      "event_id": "swe-squash-001:e000061",
+      "seq": 46
+    },
+    {
+      "event_id": "swe-squash-001:e000062",
+      "seq": 47
+    },
+    {
+      "event_id": "swe-squash-001:e000063",
+      "seq": 48
+    },
+    {
+      "event_id": "swe-squash-001:e000067",
+      "seq": 51
+    },
+    {
+      "event_id": "swe-squash-001:e000068",
+      "seq": 52
+    },
+    {
+      "event_id": "swe-squash-001:e000069",
+      "seq": 53
+    },
+    {
+      "event_id": "swe-squash-001:e000073",
+      "seq": 56
+    },
+    {
+      "event_id": "swe-squash-001:e000074",
+      "seq": 57
+    },
+    {
+      "event_id": "swe-squash-001:e000075",
+      "seq": 58
+    },
+    {
+      "event_id": "swe-squash-001:e000079",
+      "seq": 61
+    },
+    {
+      "event_id": "swe-squash-001:e000080",
+      "seq": 62
+    },
+    {
+      "event_id": "swe-squash-001:e000081",
+      "seq": 63
+    },
+    {
+      "event_id": "swe-squash-001:e000082",
+      "seq": 64
+    },
+    {
+      "event_id": "swe-squash-001:e000083",
+      "seq": 65
+    },
+    {
+      "event_id": "swe-squash-001:e000087",
+      "seq": 68
+    },
+    {
+      "event_id": "swe-squash-001:e000088",
+      "seq": 69
+    },
+    {
+      "event_id": "swe-squash-001:e000089",
+      "seq": 70
+    },
+    {
+      "event_id": "swe-squash-001:e000093",
+      "seq": 73
+    },
+    {
+      "event_id": "swe-squash-001:e000094",
+      "seq": 74
+    },
+    {
+      "event_id": "swe-squash-001:e000095",
+      "seq": 75
+    },
+    {
+      "event_id": "swe-squash-001:e000096",
+      "seq": 76
+    },
+    {
+      "event_id": "swe-squash-001:e000097",
+      "seq": 77
+    },
+    {
+      "event_id": "swe-squash-001:e000101",
+      "seq": 80
+    },
+    {
+      "event_id": "swe-squash-001:e000102",
+      "seq": 81
+    },
+    {
+      "event_id": "swe-squash-001:e000103",
+      "seq": 82
+    },
+    {
+      "event_id": "swe-squash-001:e000104",
+      "seq": 83
+    },
+    {
+      "event_id": "swe-squash-001:e000105",
+      "seq": 84
+    },
+    {
+      "event_id": "swe-squash-001:e000109",
+      "seq": 87
+    },
+    {
+      "event_id": "swe-squash-001:e000110",
+      "seq": 88
+    },
+    {
+      "event_id": "swe-squash-001:e000111",
+      "seq": 89
+    },
+    {
+      "event_id": "swe-squash-001:e000115",
+      "seq": 92
+    },
+    {
+      "event_id": "swe-squash-001:e000116",
+      "seq": 93
+    },
+    {
+      "event_id": "swe-squash-001:e000117",
+      "seq": 94
+    },
+    {
+      "event_id": "swe-squash-001:e000121",
+      "seq": 97
+    },
+    {
+      "event_id": "swe-squash-001:e000122",
+      "seq": 98
+    },
+    {
+      "event_id": "swe-squash-001:e000123",
+      "seq": 99
+    },
+    {
+      "event_id": "swe-squash-001:e000127",
+      "seq": 102
+    },
+    {
+      "event_id": "swe-squash-001:e000128",
+      "seq": 103
+    },
+    {
+      "event_id": "swe-squash-001:e000129",
+      "seq": 104
+    },
+    {
+      "event_id": "swe-squash-001:e000133",
+      "seq": 107
+    },
+    {
+      "event_id": "swe-squash-001:e000134",
+      "seq": 108
+    },
+    {
+      "event_id": "swe-squash-001:e000135",
+      "seq": 109
+    },
+    {
+      "event_id": "swe-squash-001:e000139",
+      "seq": 112
+    },
+    {
+      "event_id": "swe-squash-001:e000140",
+      "seq": 113
+    },
+    {
+      "event_id": "swe-squash-001:e000141",
+      "seq": 114
+    },
+    {
+      "event_id": "swe-squash-001:e000145",
+      "seq": 117
+    },
+    {
+      "event_id": "swe-squash-001:e000146",
+      "seq": 118
+    },
+    {
+      "event_id": "swe-squash-001:e000147",
+      "seq": 119
+    },
+    {
+      "event_id": "swe-squash-001:e000151",
+      "seq": 122
+    },
+    {
+      "event_id": "swe-squash-001:e000152",
+      "seq": 123
+    },
+    {
+      "event_id": "swe-squash-001:e000153",
+      "seq": 124
+    },
+    {
+      "event_id": "swe-squash-001:e000154",
+      "seq": 125
+    },
+    {
+      "event_id": "swe-squash-001:e000155",
+      "seq": 126
+    },
+    {
+      "event_id": "swe-squash-001:e000159",
+      "seq": 129
+    },
+    {
+      "event_id": "swe-squash-001:e000160",
+      "seq": 130
+    },
+    {
+      "event_id": "swe-squash-001:e000161",
+      "seq": 131
+    },
+    {
+      "event_id": "swe-squash-001:e000165",
+      "seq": 134
+    },
+    {
+      "event_id": "swe-squash-001:e000166",
+      "seq": 135
+    },
+    {
+      "event_id": "swe-squash-001:e000167",
+      "seq": 136
+    },
+    {
+      "event_id": "swe-squash-001:e000171",
+      "seq": 139
+    },
+    {
+      "event_id": "swe-squash-001:e000178",
+      "seq": 142
+    },
+    {
+      "event_id": "swe-squash-001:e000180",
+      "seq": 145
+    },
+    {
+      "event_id": "swe-squash-001:e000181",
+      "seq": 146
+    },
+    {
+      "event_id": "swe-squash-001:e000182",
+      "seq": 147
+    },
+    {
+      "event_id": "swe-squash-001:e000183",
+      "seq": 148
+    },
+    {
+      "event_id": "swe-squash-001:e000184",
+      "seq": 149
+    },
+    {
+      "event_id": "swe-squash-001:e000188",
+      "seq": 152
+    },
+    {
+      "event_id": "swe-squash-001:e000189",
+      "seq": 153
+    },
+    {
+      "event_id": "swe-squash-001:e000190",
+      "seq": 154
+    },
+    {
+      "event_id": "swe-squash-001:e000191",
+      "seq": 155
+    },
+    {
+      "event_id": "swe-squash-001:e000192",
+      "seq": 156
+    },
+    {
+      "event_id": "swe-squash-001:e000196",
+      "seq": 159
+    },
+    {
+      "event_id": "swe-squash-001:e000197",
+      "seq": 160
+    },
+    {
+      "event_id": "swe-squash-001:e000198",
+      "seq": 161
+    },
+    {
+      "event_id": "swe-squash-001:e000202",
+      "seq": 164
+    },
+    {
+      "event_id": "swe-squash-001:e000203",
+      "seq": 165
+    },
+    {
+      "event_id": "swe-squash-001:e000204",
+      "seq": 166
+    },
+    {
+      "event_id": "swe-squash-001:e000208",
+      "seq": 169
+    },
+    {
+      "event_id": "swe-squash-001:e000209",
+      "seq": 170
+    },
+    {
+      "event_id": "swe-squash-001:e000210",
+      "seq": 171
+    },
+    {
+      "event_id": "swe-squash-001:e000211",
+      "seq": 172
+    },
+    {
+      "event_id": "swe-squash-001:e000212",
+      "seq": 173
+    },
+    {
+      "event_id": "swe-squash-001:e000216",
+      "seq": 176
+    },
+    {
+      "event_id": "swe-squash-001:e000217",
+      "seq": 177
+    },
+    {
+      "event_id": "swe-squash-001:e000218",
+      "seq": 178
+    },
+    {
+      "event_id": "swe-squash-001:e000222",
+      "seq": 181
+    },
+    {
+      "event_id": "swe-squash-001:e000223",
+      "seq": 182
+    },
+    {
+      "event_id": "swe-squash-001:e000224",
+      "seq": 183
+    },
+    {
+      "event_id": "swe-squash-001:e000225",
+      "seq": 184
+    },
+    {
+      "event_id": "swe-squash-001:e000226",
+      "seq": 185
+    },
+    {
+      "event_id": "swe-squash-001:e000230",
+      "seq": 188
+    },
+    {
+      "event_id": "swe-squash-001:e000231",
+      "seq": 189
+    },
+    {
+      "event_id": "swe-squash-001:e000232",
+      "seq": 190
+    },
+    {
+      "event_id": "swe-squash-001:e000236",
+      "seq": 193
+    },
+    {
+      "event_id": "swe-squash-001:e000237",
+      "seq": 194
+    },
+    {
+      "event_id": "swe-squash-001:e000238",
+      "seq": 195
+    },
+    {
+      "event_id": "swe-squash-001:e000242",
+      "seq": 198
+    },
+    {
+      "event_id": "swe-squash-001:e000243",
+      "seq": 199
+    },
+    {
+      "event_id": "swe-squash-001:e000244",
+      "seq": 200
+    },
+    {
+      "event_id": "swe-squash-001:e000248",
+      "seq": 203
+    },
+    {
+      "event_id": "swe-squash-001:e000249",
+      "seq": 204
+    },
+    {
+      "event_id": "swe-squash-001:e000250",
+      "seq": 205
+    },
+    {
+      "event_id": "swe-squash-001:e000254",
+      "seq": 208
+    },
+    {
+      "event_id": "swe-squash-001:e000255",
+      "seq": 209
+    },
+    {
+      "event_id": "swe-squash-001:e000256",
+      "seq": 210
+    },
+    {
+      "event_id": "swe-squash-001:e000260",
+      "seq": 213
+    },
+    {
+      "event_id": "swe-squash-001:e000261",
+      "seq": 214
+    },
+    {
+      "event_id": "swe-squash-001:e000262",
+      "seq": 215
+    },
+    {
+      "event_id": "swe-squash-001:e000266",
+      "seq": 218
+    },
+    {
+      "event_id": "swe-squash-001:e000267",
+      "seq": 219
+    },
+    {
+      "event_id": "swe-squash-001:e000268",
+      "seq": 220
+    },
+    {
+      "event_id": "swe-squash-001:e000272",
+      "seq": 223
+    },
+    {
+      "event_id": "swe-squash-001:e000273",
+      "seq": 224
+    },
+    {
+      "event_id": "swe-squash-001:e000274",
+      "seq": 225
+    },
+    {
+      "event_id": "swe-squash-001:e000278",
+      "seq": 228
+    },
+    {
+      "event_id": "swe-squash-001:e000279",
+      "seq": 229
+    },
+    {
+      "event_id": "swe-squash-001:e000280",
+      "seq": 230
+    },
+    {
+      "event_id": "swe-squash-001:e000284",
+      "seq": 233
+    },
+    {
+      "event_id": "swe-squash-001:e000285",
+      "seq": 234
+    },
+    {
+      "event_id": "swe-squash-001:e000286",
+      "seq": 235
+    },
+    {
+      "event_id": "swe-squash-001:e000288",
+      "seq": 237
+    },
+    {
+      "event_id": "swe-squash-001:e000289",
+      "seq": 238
+    },
+    {
+      "event_id": "swe-squash-001:e000290",
+      "seq": 239
+    },
+    {
+      "event_id": "swe-squash-001:e000291",
+      "seq": 240
+    },
+    {
+      "event_id": "swe-squash-001:e000292",
+      "seq": 241
+    },
+    {
+      "event_id": "swe-squash-001:e000293",
+      "seq": 242
+    },
+    {
+      "event_id": "swe-squash-001:e000294",
+      "seq": 243
+    },
+    {
+      "event_id": "swe-squash-001:e000295",
+      "seq": 244
+    },
+    {
+      "event_id": "swe-squash-001:e000296",
+      "seq": 245
+    },
+    {
+      "event_id": "swe-squash-001:e000297",
+      "seq": 246
+    },
+    {
+      "event_id": "swe-squash-001:e000298",
+      "seq": 247
+    },
+    {
+      "event_id": "swe-squash-001:e000299",
+      "seq": 248
+    },
+    {
+      "event_id": "swe-squash-001:e000300",
+      "seq": 249
+    },
+    {
+      "event_id": "swe-squash-001:e000301",
+      "seq": 250
+    },
+    {
+      "event_id": "swe-squash-001:e000302",
+      "seq": 251
+    },
+    {
+      "event_id": "swe-squash-001:e000303",
+      "seq": 252
+    },
+    {
+      "event_id": "swe-squash-001:e000304",
+      "seq": 253
+    },
+    {
+      "event_id": "swe-squash-001:e000305",
+      "seq": 254
+    },
+    {
+      "event_id": "swe-squash-001:e000306",
+      "seq": 255
+    },
+    {
+      "event_id": "swe-squash-001:e000307",
+      "seq": 256
+    },
+    {
+      "event_id": "swe-squash-001:e000308",
+      "seq": 257
+    },
+    {
+      "event_id": "swe-squash-001:e000309",
+      "seq": 258
+    },
+    {
+      "event_id": "swe-squash-001:e000313",
+      "seq": 261
+    },
+    {
+      "event_id": "swe-squash-001:e000314",
+      "seq": 262
+    },
+    {
+      "event_id": "swe-squash-001:e000315",
+      "seq": 263
+    },
+    {
+      "event_id": "swe-squash-001:e000319",
+      "seq": 266
+    },
+    {
+      "event_id": "swe-squash-001:e000320",
+      "seq": 267
+    },
+    {
+      "event_id": "swe-squash-001:e000321",
+      "seq": 268
+    },
+    {
+      "event_id": "swe-squash-001:e000325",
+      "seq": 271
+    },
+    {
+      "event_id": "swe-squash-001:e000326",
+      "seq": 272
+    },
+    {
+      "event_id": "swe-squash-001:e000327",
+      "seq": 273
+    },
+    {
+      "event_id": "swe-squash-001:e000331",
+      "seq": 276
+    },
+    {
+      "event_id": "swe-squash-001:e000332",
+      "seq": 277
+    },
+    {
+      "event_id": "swe-squash-001:e000333",
+      "seq": 278
+    },
+    {
+      "event_id": "swe-squash-001:e000337",
+      "seq": 281
+    },
+    {
+      "event_id": "swe-squash-001:e000338",
+      "seq": 282
+    },
+    {
+      "event_id": "swe-squash-001:e000339",
+      "seq": 283
+    },
+    {
+      "event_id": "swe-squash-001:e000343",
+      "seq": 286
+    },
+    {
+      "event_id": "swe-squash-001:e000344",
+      "seq": 287
+    },
+    {
+      "event_id": "swe-squash-001:e000345",
+      "seq": 288
+    },
+    {
+      "event_id": "swe-squash-001:e000349",
+      "seq": 291
+    },
+    {
+      "event_id": "swe-squash-001:e000350",
+      "seq": 292
+    },
+    {
+      "event_id": "swe-squash-001:e000351",
+      "seq": 293
+    },
+    {
+      "event_id": "swe-squash-001:e000355",
+      "seq": 296
+    },
+    {
+      "event_id": "swe-squash-001:e000356",
+      "seq": 297
+    },
+    {
+      "event_id": "swe-squash-001:e000357",
+      "seq": 298
+    },
+    {
+      "event_id": "swe-squash-001:e000361",
+      "seq": 301
+    },
+    {
+      "event_id": "swe-squash-001:e000362",
+      "seq": 302
+    },
+    {
+      "event_id": "swe-squash-001:e000363",
+      "seq": 303
+    },
+    {
+      "event_id": "swe-squash-001:e000367",
+      "seq": 306
+    },
+    {
+      "event_id": "swe-squash-001:e000368",
+      "seq": 307
+    },
+    {
+      "event_id": "swe-squash-001:e000369",
+      "seq": 308
+    },
+    {
+      "event_id": "swe-squash-001:e000373",
+      "seq": 311
+    },
+    {
+      "event_id": "swe-squash-001:e000374",
+      "seq": 312
+    },
+    {
+      "event_id": "swe-squash-001:e000375",
+      "seq": 313
+    },
+    {
+      "event_id": "swe-squash-001:e000379",
+      "seq": 316
+    },
+    {
+      "event_id": "swe-squash-001:e000380",
+      "seq": 317
+    },
+    {
+      "event_id": "swe-squash-001:e000381",
+      "seq": 318
+    },
+    {
+      "event_id": "swe-squash-001:e000385",
+      "seq": 321
+    },
+    {
+      "event_id": "swe-squash-001:e000386",
+      "seq": 322
+    },
+    {
+      "event_id": "swe-squash-001:e000389",
+      "seq": 324
+    },
+    {
+      "event_id": "swe-squash-001:e000392",
+      "seq": 327
+    },
+    {
+      "event_id": "swe-squash-001:e000393",
+      "seq": 328
+    },
+    {
+      "event_id": "swe-squash-001:e000394",
+      "seq": 329
+    },
+    {
+      "event_id": "swe-squash-001:e000398",
+      "seq": 332
+    },
+    {
+      "event_id": "swe-squash-001:e000399",
+      "seq": 333
+    },
+    {
+      "event_id": "swe-squash-001:e000400",
+      "seq": 334
+    },
+    {
+      "event_id": "swe-squash-001:e000404",
+      "seq": 337
+    },
+    {
+      "event_id": "swe-squash-001:e000405",
+      "seq": 338
+    },
+    {
+      "event_id": "swe-squash-001:e000406",
+      "seq": 339
+    },
+    {
+      "event_id": "swe-squash-001:e000410",
+      "seq": 342
+    },
+    {
+      "event_id": "swe-squash-001:e000411",
+      "seq": 343
+    },
+    {
+      "event_id": "swe-squash-001:e000412",
+      "seq": 344
+    },
+    {
+      "event_id": "swe-squash-001:e000416",
+      "seq": 347
+    },
+    {
+      "event_id": "swe-squash-001:e000417",
+      "seq": 348
+    },
+    {
+      "event_id": "swe-squash-001:e000418",
+      "seq": 349
+    },
+    {
+      "event_id": "swe-squash-001:e000422",
+      "seq": 352
+    },
+    {
+      "event_id": "swe-squash-001:e000423",
+      "seq": 353
+    },
+    {
+      "event_id": "swe-squash-001:e000424",
+      "seq": 354
+    },
+    {
+      "event_id": "swe-squash-001:e000428",
+      "seq": 357
+    },
+    {
+      "event_id": "swe-squash-001:e000429",
+      "seq": 358
+    },
+    {
+      "event_id": "swe-squash-001:e000430",
+      "seq": 359
+    },
+    {
+      "event_id": "swe-squash-001:e000434",
+      "seq": 362
+    },
+    {
+      "event_id": "swe-squash-001:e000435",
+      "seq": 363
+    },
+    {
+      "event_id": "swe-squash-001:e000436",
+      "seq": 364
+    },
+    {
+      "event_id": "swe-squash-001:e000440",
+      "seq": 367
+    },
+    {
+      "event_id": "swe-squash-001:e000441",
+      "seq": 368
+    },
+    {
+      "event_id": "swe-squash-001:e000442",
+      "seq": 369
+    },
+    {
+      "event_id": "swe-squash-001:e000446",
+      "seq": 372
+    },
+    {
+      "event_id": "swe-squash-001:e000447",
+      "seq": 373
+    },
+    {
+      "event_id": "swe-squash-001:e000448",
+      "seq": 374
+    },
+    {
+      "event_id": "swe-squash-001:e000452",
+      "seq": 377
+    },
+    {
+      "event_id": "swe-squash-001:e000453",
+      "seq": 378
+    },
+    {
+      "event_id": "swe-squash-001:e000454",
+      "seq": 379
+    },
+    {
+      "event_id": "swe-squash-001:e000458",
+      "seq": 382
+    },
+    {
+      "event_id": "swe-squash-001:e000459",
+      "seq": 383
+    },
+    {
+      "event_id": "swe-squash-001:e000460",
+      "seq": 384
+    },
+    {
+      "event_id": "swe-squash-001:e000464",
+      "seq": 387
+    },
+    {
+      "event_id": "swe-squash-001:e000465",
+      "seq": 388
+    },
+    {
+      "event_id": "swe-squash-001:e000466",
+      "seq": 389
+    },
+    {
+      "event_id": "swe-squash-001:e000470",
+      "seq": 392
+    },
+    {
+      "event_id": "swe-squash-001:e000471",
+      "seq": 393
+    },
+    {
+      "event_id": "swe-squash-001:e000472",
+      "seq": 394
+    },
+    {
+      "event_id": "swe-squash-001:e000476",
+      "seq": 397
+    },
+    {
+      "event_id": "swe-squash-001:e000477",
+      "seq": 398
+    },
+    {
+      "event_id": "swe-squash-001:e000478",
+      "seq": 399
+    },
+    {
+      "event_id": "swe-squash-001:e000482",
+      "seq": 402
+    },
+    {
+      "event_id": "swe-squash-001:e000483",
+      "seq": 403
+    },
+    {
+      "event_id": "swe-squash-001:e000484",
+      "seq": 404
+    },
+    {
+      "event_id": "swe-squash-001:e000488",
+      "seq": 407
+    },
+    {
+      "event_id": "swe-squash-001:e000489",
+      "seq": 408
+    },
+    {
+      "event_id": "swe-squash-001:e000490",
+      "seq": 409
+    },
+    {
+      "event_id": "swe-squash-001:e000494",
+      "seq": 412
+    },
+    {
+      "event_id": "swe-squash-001:e000495",
+      "seq": 413
+    },
+    {
+      "event_id": "swe-squash-001:e000496",
+      "seq": 414
+    },
+    {
+      "event_id": "swe-squash-001:e000500",
+      "seq": 417
+    },
+    {
+      "event_id": "swe-squash-001:e000501",
+      "seq": 418
+    },
+    {
+      "event_id": "swe-squash-001:e000502",
+      "seq": 419
+    },
+    {
+      "event_id": "swe-squash-001:e000506",
+      "seq": 422
+    },
+    {
+      "event_id": "swe-squash-001:e000507",
+      "seq": 423
+    },
+    {
+      "event_id": "swe-squash-001:e000508",
+      "seq": 424
+    },
+    {
+      "event_id": "swe-squash-001:e000512",
+      "seq": 427
+    },
+    {
+      "event_id": "swe-squash-001:e000513",
+      "seq": 428
+    },
+    {
+      "event_id": "swe-squash-001:e000514",
+      "seq": 429
+    },
+    {
+      "event_id": "swe-squash-001:e000518",
+      "seq": 432
+    },
+    {
+      "event_id": "swe-squash-001:e000519",
+      "seq": 433
+    },
+    {
+      "event_id": "swe-squash-001:e000520",
+      "seq": 434
+    },
+    {
+      "event_id": "swe-squash-001:e000524",
+      "seq": 437
+    },
+    {
+      "event_id": "swe-squash-001:e000525",
+      "seq": 438
+    },
+    {
+      "event_id": "swe-squash-001:e000526",
+      "seq": 439
+    },
+    {
+      "event_id": "swe-squash-001:e000530",
+      "seq": 442
+    },
+    {
+      "event_id": "swe-squash-001:e000531",
+      "seq": 443
+    },
+    {
+      "event_id": "swe-squash-001:e000532",
+      "seq": 444
+    },
+    {
+      "event_id": "swe-squash-001:e000536",
+      "seq": 447
+    },
+    {
+      "event_id": "swe-squash-001:e000537",
+      "seq": 448
+    },
+    {
+      "event_id": "swe-squash-001:e000538",
+      "seq": 449
+    },
+    {
+      "event_id": "swe-squash-001:e000542",
+      "seq": 452
+    },
+    {
+      "event_id": "swe-squash-001:e000550",
+      "seq": 455
+    },
+    {
+      "event_id": "swe-squash-001:e000552",
+      "seq": 458
+    },
+    {
+      "event_id": "swe-squash-001:e000553",
+      "seq": 459
+    },
+    {
+      "event_id": "swe-squash-001:e000554",
+      "seq": 460
+    },
+    {
+      "event_id": "swe-squash-001:e000558",
+      "seq": 463
+    },
+    {
+      "event_id": "swe-squash-001:e000559",
+      "seq": 464
+    },
+    {
+      "event_id": "swe-squash-001:e000560",
+      "seq": 465
+    },
+    {
+      "event_id": "swe-squash-001:e000564",
+      "seq": 468
+    },
+    {
+      "event_id": "swe-squash-001:e000565",
+      "seq": 469
+    },
+    {
+      "event_id": "swe-squash-001:e000566",
+      "seq": 470
+    },
+    {
+      "event_id": "swe-squash-001:e000570",
+      "seq": 473
+    },
+    {
+      "event_id": "swe-squash-001:e000571",
+      "seq": 474
+    },
+    {
+      "event_id": "swe-squash-001:e000572",
+      "seq": 475
+    },
+    {
+      "event_id": "swe-squash-001:e000576",
+      "seq": 478
+    },
+    {
+      "event_id": "swe-squash-001:e000577",
+      "seq": 479
+    },
+    {
+      "event_id": "swe-squash-001:e000578",
+      "seq": 480
+    },
+    {
+      "event_id": "swe-squash-001:e000582",
+      "seq": 483
+    },
+    {
+      "event_id": "swe-squash-001:e000583",
+      "seq": 484
+    },
+    {
+      "event_id": "swe-squash-001:e000584",
+      "seq": 485
+    },
+    {
+      "event_id": "swe-squash-001:e000588",
+      "seq": 488
+    },
+    {
+      "event_id": "swe-squash-001:e000589",
+      "seq": 489
+    },
+    {
+      "event_id": "swe-squash-001:e000590",
+      "seq": 490
+    },
+    {
+      "event_id": "swe-squash-001:e000594",
+      "seq": 493
+    },
+    {
+      "event_id": "swe-squash-001:e000595",
+      "seq": 494
+    },
+    {
+      "event_id": "swe-squash-001:e000596",
+      "seq": 495
+    },
+    {
+      "event_id": "swe-squash-001:e000600",
+      "seq": 498
+    },
+    {
+      "event_id": "swe-squash-001:e000601",
+      "seq": 499
+    },
+    {
+      "event_id": "swe-squash-001:e000602",
+      "seq": 500
+    },
+    {
+      "event_id": "swe-squash-001:e000606",
+      "seq": 503
+    },
+    {
+      "event_id": "swe-squash-001:e000613",
+      "seq": 506
+    },
+    {
+      "event_id": "swe-squash-001:e000615",
+      "seq": 509
+    },
+    {
+      "event_id": "swe-squash-001:e000616",
+      "seq": 510
+    },
+    {
+      "event_id": "swe-squash-001:e000617",
+      "seq": 511
+    },
+    {
+      "event_id": "swe-squash-001:e000621",
+      "seq": 514
+    },
+    {
+      "event_id": "swe-squash-001:e000622",
+      "seq": 515
+    },
+    {
+      "event_id": "swe-squash-001:e000623",
+      "seq": 516
+    },
+    {
+      "event_id": "swe-squash-001:e000627",
+      "seq": 519
+    },
+    {
+      "event_id": "swe-squash-001:e000628",
+      "seq": 520
+    },
+    {
+      "event_id": "swe-squash-001:e000629",
+      "seq": 521
+    },
+    {
+      "event_id": "swe-squash-001:e000633",
+      "seq": 524
+    },
+    {
+      "event_id": "swe-squash-001:e000634",
+      "seq": 525
+    },
+    {
+      "event_id": "swe-squash-001:e000635",
+      "seq": 526
+    },
+    {
+      "event_id": "swe-squash-001:e000637",
+      "seq": 528
+    },
+    {
+      "event_id": "swe-squash-001:e000638",
+      "seq": 529
+    },
+    {
+      "event_id": "swe-squash-001:e000639",
+      "seq": 530
+    },
+    {
+      "event_id": "swe-squash-001:e000640",
+      "seq": 531
+    },
+    {
+      "event_id": "swe-squash-001:e000641",
+      "seq": 532
+    },
+    {
+      "event_id": "swe-squash-001:e000642",
+      "seq": 533
+    },
+    {
+      "event_id": "swe-squash-001:e000643",
+      "seq": 534
+    },
+    {
+      "event_id": "swe-squash-001:e000644",
+      "seq": 535
+    },
+    {
+      "event_id": "swe-squash-001:e000645",
+      "seq": 536
+    },
+    {
+      "event_id": "swe-squash-001:e000646",
+      "seq": 537
+    },
+    {
+      "event_id": "swe-squash-001:e000647",
+      "seq": 538
+    },
+    {
+      "event_id": "swe-squash-001:e000648",
+      "seq": 539
+    },
+    {
+      "event_id": "swe-squash-001:e000652",
+      "seq": 542
+    },
+    {
+      "event_id": "swe-squash-001:e000653",
+      "seq": 543
+    },
+    {
+      "event_id": "swe-squash-001:e000654",
+      "seq": 544
+    },
+    {
+      "event_id": "swe-squash-001:e000658",
+      "seq": 547
+    },
+    {
+      "event_id": "swe-squash-001:e000659",
+      "seq": 548
+    },
+    {
+      "event_id": "swe-squash-001:e000660",
+      "seq": 549
+    },
+    {
+      "event_id": "swe-squash-001:e000664",
+      "seq": 552
+    },
+    {
+      "event_id": "swe-squash-001:e000665",
+      "seq": 553
+    },
+    {
+      "event_id": "swe-squash-001:e000666",
+      "seq": 554
+    },
+    {
+      "event_id": "swe-squash-001:e000670",
+      "seq": 557
+    },
+    {
+      "event_id": "swe-squash-001:e000671",
+      "seq": 558
+    },
+    {
+      "event_id": "swe-squash-001:e000672",
+      "seq": 559
+    },
+    {
+      "event_id": "swe-squash-001:e000676",
+      "seq": 562
+    },
+    {
+      "event_id": "swe-squash-001:e000677",
+      "seq": 563
+    },
+    {
+      "event_id": "swe-squash-001:e000678",
+      "seq": 564
+    },
+    {
+      "event_id": "swe-squash-001:e000682",
+      "seq": 567
+    },
+    {
+      "event_id": "swe-squash-001:e000683",
+      "seq": 568
+    },
+    {
+      "event_id": "swe-squash-001:e000684",
+      "seq": 569
+    },
+    {
+      "event_id": "swe-squash-001:e000688",
+      "seq": 572
+    },
+    {
+      "event_id": "swe-squash-001:e000689",
+      "seq": 573
+    },
+    {
+      "event_id": "swe-squash-001:e000690",
+      "seq": 574
+    },
+    {
+      "event_id": "swe-squash-001:e000694",
+      "seq": 577
+    },
+    {
+      "event_id": "swe-squash-001:e000695",
+      "seq": 578
+    },
+    {
+      "event_id": "swe-squash-001:e000696",
+      "seq": 579
+    },
+    {
+      "event_id": "swe-squash-001:e000700",
+      "seq": 582
+    },
+    {
+      "event_id": "swe-squash-001:e000701",
+      "seq": 583
+    },
+    {
+      "event_id": "swe-squash-001:e000702",
+      "seq": 584
+    },
+    {
+      "event_id": "swe-squash-001:e000706",
+      "seq": 587
+    },
+    {
+      "event_id": "swe-squash-001:e000707",
+      "seq": 588
+    },
+    {
+      "event_id": "swe-squash-001:e000708",
+      "seq": 589
+    },
+    {
+      "event_id": "swe-squash-001:e000712",
+      "seq": 592
+    },
+    {
+      "event_id": "swe-squash-001:e000713",
+      "seq": 593
+    },
+    {
+      "event_id": "swe-squash-001:e000714",
+      "seq": 594
+    },
+    {
+      "event_id": "swe-squash-001:e000718",
+      "seq": 597
+    },
+    {
+      "event_id": "swe-squash-001:e000719",
+      "seq": 598
+    },
+    {
+      "event_id": "swe-squash-001:e000720",
+      "seq": 599
+    },
+    {
+      "event_id": "swe-squash-001:e000724",
+      "seq": 602
+    },
+    {
+      "event_id": "swe-squash-001:e000725",
+      "seq": 603
+    },
+    {
+      "event_id": "swe-squash-001:e000726",
+      "seq": 604
+    },
+    {
+      "event_id": "swe-squash-001:e000730",
+      "seq": 607
+    },
+    {
+      "event_id": "swe-squash-001:e000731",
+      "seq": 608
+    },
+    {
+      "event_id": "swe-squash-001:e000732",
+      "seq": 609
+    },
+    {
+      "event_id": "swe-squash-001:e000736",
+      "seq": 612
+    },
+    {
+      "event_id": "swe-squash-001:e000737",
+      "seq": 613
+    },
+    {
+      "event_id": "swe-squash-001:e000738",
+      "seq": 614
+    },
+    {
+      "event_id": "swe-squash-001:e000742",
+      "seq": 617
+    },
+    {
+      "event_id": "swe-squash-001:e000743",
+      "seq": 618
+    },
+    {
+      "event_id": "swe-squash-001:e000746",
+      "seq": 620
+    },
+    {
+      "event_id": "swe-squash-001:e000749",
+      "seq": 623
+    },
+    {
+      "event_id": "swe-squash-001:e000750",
+      "seq": 624
+    },
+    {
+      "event_id": "swe-squash-001:e000751",
+      "seq": 625
+    },
+    {
+      "event_id": "swe-squash-001:e000755",
+      "seq": 628
+    },
+    {
+      "event_id": "swe-squash-001:e000756",
+      "seq": 629
+    },
+    {
+      "event_id": "swe-squash-001:e000757",
+      "seq": 630
+    },
+    {
+      "event_id": "swe-squash-001:e000761",
+      "seq": 633
+    },
+    {
+      "event_id": "swe-squash-001:e000762",
+      "seq": 634
+    },
+    {
+      "event_id": "swe-squash-001:e000763",
+      "seq": 635
+    },
+    {
+      "event_id": "swe-squash-001:e000767",
+      "seq": 638
+    },
+    {
+      "event_id": "swe-squash-001:e000768",
+      "seq": 639
+    },
+    {
+      "event_id": "swe-squash-001:e000769",
+      "seq": 640
+    },
+    {
+      "event_id": "swe-squash-001:e000773",
+      "seq": 643
+    },
+    {
+      "event_id": "swe-squash-001:e000774",
+      "seq": 644
+    },
+    {
+      "event_id": "swe-squash-001:e000775",
+      "seq": 645
+    },
+    {
+      "event_id": "swe-squash-001:e000779",
+      "seq": 648
+    },
+    {
+      "event_id": "swe-squash-001:e000780",
+      "seq": 649
+    },
+    {
+      "event_id": "swe-squash-001:e000781",
+      "seq": 650
+    },
+    {
+      "event_id": "swe-squash-001:e000785",
+      "seq": 653
+    },
+    {
+      "event_id": "swe-squash-001:e000786",
+      "seq": 654
+    },
+    {
+      "event_id": "swe-squash-001:e000787",
+      "seq": 655
+    },
+    {
+      "event_id": "swe-squash-001:e000791",
+      "seq": 658
+    },
+    {
+      "event_id": "swe-squash-001:e000792",
+      "seq": 659
+    },
+    {
+      "event_id": "swe-squash-001:e000793",
+      "seq": 660
+    },
+    {
+      "event_id": "swe-squash-001:e000797",
+      "seq": 663
+    },
+    {
+      "event_id": "swe-squash-001:e000798",
+      "seq": 664
+    },
+    {
+      "event_id": "swe-squash-001:e000799",
+      "seq": 665
+    },
+    {
+      "event_id": "swe-squash-001:e000803",
+      "seq": 668
+    },
+    {
+      "event_id": "swe-squash-001:e000804",
+      "seq": 669
+    },
+    {
+      "event_id": "swe-squash-001:e000805",
+      "seq": 670
+    },
+    {
+      "event_id": "swe-squash-001:e000809",
+      "seq": 673
+    },
+    {
+      "event_id": "swe-squash-001:e000810",
+      "seq": 674
+    },
+    {
+      "event_id": "swe-squash-001:e000811",
+      "seq": 675
+    },
+    {
+      "event_id": "swe-squash-001:e000815",
+      "seq": 678
+    },
+    {
+      "event_id": "swe-squash-001:e000816",
+      "seq": 679
+    },
+    {
+      "event_id": "swe-squash-001:e000817",
+      "seq": 680
+    },
+    {
+      "event_id": "swe-squash-001:e000821",
+      "seq": 683
+    },
+    {
+      "event_id": "swe-squash-001:e000822",
+      "seq": 684
+    },
+    {
+      "event_id": "swe-squash-001:e000823",
+      "seq": 685
+    },
+    {
+      "event_id": "swe-squash-001:e000827",
+      "seq": 688
+    },
+    {
+      "event_id": "swe-squash-001:e000834",
+      "seq": 691
+    },
+    {
+      "event_id": "swe-squash-001:e000836",
+      "seq": 694
+    },
+    {
+      "event_id": "swe-squash-001:e000837",
+      "seq": 695
+    },
+    {
+      "event_id": "swe-squash-001:e000838",
+      "seq": 696
+    },
+    {
+      "event_id": "swe-squash-001:e000842",
+      "seq": 699
+    },
+    {
+      "event_id": "swe-squash-001:e000843",
+      "seq": 700
+    },
+    {
+      "event_id": "swe-squash-001:e000844",
+      "seq": 701
+    },
+    {
+      "event_id": "swe-squash-001:e000848",
+      "seq": 704
+    },
+    {
+      "event_id": "swe-squash-001:e000849",
+      "seq": 705
+    },
+    {
+      "event_id": "swe-squash-001:e000850",
+      "seq": 706
+    },
+    {
+      "event_id": "swe-squash-001:e000854",
+      "seq": 709
+    },
+    {
+      "event_id": "swe-squash-001:e000855",
+      "seq": 710
+    },
+    {
+      "event_id": "swe-squash-001:e000856",
+      "seq": 711
+    },
+    {
+      "event_id": "swe-squash-001:e000860",
+      "seq": 714
+    },
+    {
+      "event_id": "swe-squash-001:e000861",
+      "seq": 715
+    },
+    {
+      "event_id": "swe-squash-001:e000862",
+      "seq": 716
+    },
+    {
+      "event_id": "swe-squash-001:e000866",
+      "seq": 719
+    },
+    {
+      "event_id": "swe-squash-001:e000867",
+      "seq": 720
+    },
+    {
+      "event_id": "swe-squash-001:e000868",
+      "seq": 721
+    },
+    {
+      "event_id": "swe-squash-001:e000872",
+      "seq": 724
+    },
+    {
+      "event_id": "swe-squash-001:e000873",
+      "seq": 725
+    },
+    {
+      "event_id": "swe-squash-001:e000874",
+      "seq": 726
+    },
+    {
+      "event_id": "swe-squash-001:e000878",
+      "seq": 729
+    },
+    {
+      "event_id": "swe-squash-001:e000879",
+      "seq": 730
+    },
+    {
+      "event_id": "swe-squash-001:e000880",
+      "seq": 731
+    },
+    {
+      "event_id": "swe-squash-001:e000884",
+      "seq": 734
+    },
+    {
+      "event_id": "swe-squash-001:e000885",
+      "seq": 735
+    },
+    {
+      "event_id": "swe-squash-001:e000886",
+      "seq": 736
+    },
+    {
+      "event_id": "swe-squash-001:e000890",
+      "seq": 739
+    },
+    {
+      "event_id": "swe-squash-001:e000891",
+      "seq": 740
+    },
+    {
+      "event_id": "swe-squash-001:e000892",
+      "seq": 741
+    },
+    {
+      "event_id": "swe-squash-001:e000896",
+      "seq": 744
+    },
+    {
+      "event_id": "swe-squash-001:e000903",
+      "seq": 747
+    },
+    {
+      "event_id": "swe-squash-001:e000905",
+      "seq": 750
+    },
+    {
+      "event_id": "swe-squash-001:e000906",
+      "seq": 751
+    },
+    {
+      "event_id": "swe-squash-001:e000907",
+      "seq": 752
+    },
+    {
+      "event_id": "swe-squash-001:e000911",
+      "seq": 755
+    },
+    {
+      "event_id": "swe-squash-001:e000912",
+      "seq": 756
+    },
+    {
+      "event_id": "swe-squash-001:e000913",
+      "seq": 757
+    },
+    {
+      "event_id": "swe-squash-001:e000917",
+      "seq": 760
+    },
+    {
+      "event_id": "swe-squash-001:e000918",
+      "seq": 761
+    },
+    {
+      "event_id": "swe-squash-001:e000919",
+      "seq": 762
+    },
+    {
+      "event_id": "swe-squash-001:e000923",
+      "seq": 765
+    },
+    {
+      "event_id": "swe-squash-001:e000924",
+      "seq": 766
+    },
+    {
+      "event_id": "swe-squash-001:e000925",
+      "seq": 767
+    },
+    {
+      "event_id": "swe-squash-001:e000929",
+      "seq": 770
+    },
+    {
+      "event_id": "swe-squash-001:e000930",
+      "seq": 771
+    },
+    {
+      "event_id": "swe-squash-001:e000931",
+      "seq": 772
+    },
+    {
+      "event_id": "swe-squash-001:e000935",
+      "seq": 775
+    },
+    {
+      "event_id": "swe-squash-001:e000936",
+      "seq": 776
+    },
+    {
+      "event_id": "swe-squash-001:e000937",
+      "seq": 777
+    },
+    {
+      "event_id": "swe-squash-001:e000941",
+      "seq": 780
+    },
+    {
+      "event_id": "swe-squash-001:e000942",
+      "seq": 781
+    },
+    {
+      "event_id": "swe-squash-001:e000943",
+      "seq": 782
+    },
+    {
+      "event_id": "swe-squash-001:e000947",
+      "seq": 785
+    },
+    {
+      "event_id": "swe-squash-001:e000948",
+      "seq": 786
+    },
+    {
+      "event_id": "swe-squash-001:e000949",
+      "seq": 787
+    },
+    {
+      "event_id": "swe-squash-001:e000953",
+      "seq": 790
+    },
+    {
+      "event_id": "swe-squash-001:e000954",
+      "seq": 791
+    },
+    {
+      "event_id": "swe-squash-001:e000955",
+      "seq": 792
+    },
+    {
+      "event_id": "swe-squash-001:e000959",
+      "seq": 795
+    },
+    {
+      "event_id": "swe-squash-001:e000960",
+      "seq": 796
+    },
+    {
+      "event_id": "swe-squash-001:e000961",
+      "seq": 797
+    },
+    {
+      "event_id": "swe-squash-001:e000965",
+      "seq": 800
+    },
+    {
+      "event_id": "swe-squash-001:e000966",
+      "seq": 801
+    },
+    {
+      "event_id": "swe-squash-001:e000967",
+      "seq": 802
+    },
+    {
+      "event_id": "swe-squash-001:e000971",
+      "seq": 805
+    },
+    {
+      "event_id": "swe-squash-001:e000972",
+      "seq": 806
+    },
+    {
+      "event_id": "swe-squash-001:e000973",
+      "seq": 807
+    },
+    {
+      "event_id": "swe-squash-001:e000977",
+      "seq": 810
+    },
+    {
+      "event_id": "swe-squash-001:e000978",
+      "seq": 811
+    },
+    {
+      "event_id": "swe-squash-001:e000979",
+      "seq": 812
+    },
+    {
+      "event_id": "swe-squash-001:e000983",
+      "seq": 815
+    },
+    {
+      "event_id": "swe-squash-001:e000984",
+      "seq": 816
+    },
+    {
+      "event_id": "swe-squash-001:e000985",
+      "seq": 817
+    },
+    {
+      "event_id": "swe-squash-001:e000989",
+      "seq": 820
+    },
+    {
+      "event_id": "swe-squash-001:e000990",
+      "seq": 821
+    },
+    {
+      "event_id": "swe-squash-001:e000991",
+      "seq": 822
+    },
+    {
+      "event_id": "swe-squash-001:e000995",
+      "seq": 825
+    },
+    {
+      "event_id": "swe-squash-001:e001002",
+      "seq": 828
+    },
+    {
+      "event_id": "swe-squash-001:e001004",
+      "seq": 831
+    },
+    {
+      "event_id": "swe-squash-001:e001005",
+      "seq": 832
+    },
+    {
+      "event_id": "swe-squash-001:e001006",
+      "seq": 833
+    },
+    {
+      "event_id": "swe-squash-001:e001010",
+      "seq": 836
+    },
+    {
+      "event_id": "swe-squash-001:e001011",
+      "seq": 837
+    },
+    {
+      "event_id": "swe-squash-001:e001012",
+      "seq": 838
+    },
+    {
+      "event_id": "swe-squash-001:e001014",
+      "seq": 840
+    },
+    {
+      "event_id": "swe-squash-001:e001015",
+      "seq": 841
+    },
+    {
+      "event_id": "swe-squash-001:e001016",
+      "seq": 842
+    },
+    {
+      "event_id": "swe-squash-001:e001017",
+      "seq": 843
+    },
+    {
+      "event_id": "swe-squash-001:e001018",
+      "seq": 844
+    },
+    {
+      "event_id": "swe-squash-001:e001019",
+      "seq": 845
+    },
+    {
+      "event_id": "swe-squash-001:e001020",
+      "seq": 846
+    },
+    {
+      "event_id": "swe-squash-001:e001021",
+      "seq": 847
+    },
+    {
+      "event_id": "swe-squash-001:e001022",
+      "seq": 848
+    },
+    {
+      "event_id": "swe-squash-001:e001023",
+      "seq": 849
+    },
+    {
+      "event_id": "swe-squash-001:e001024",
+      "seq": 850
+    },
+    {
+      "event_id": "swe-squash-001:e001025",
+      "seq": 851
+    },
+    {
+      "event_id": "swe-squash-001:e001026",
+      "seq": 852
+    },
+    {
+      "event_id": "swe-squash-001:e001027",
+      "seq": 853
+    },
+    {
+      "event_id": "swe-squash-001:e001031",
+      "seq": 856
+    },
+    {
+      "event_id": "swe-squash-001:e001032",
+      "seq": 857
+    },
+    {
+      "event_id": "swe-squash-001:e001033",
+      "seq": 858
+    },
+    {
+      "event_id": "swe-squash-001:e001037",
+      "seq": 861
+    },
+    {
+      "event_id": "swe-squash-001:e001038",
+      "seq": 862
+    },
+    {
+      "event_id": "swe-squash-001:e001039",
+      "seq": 863
+    },
+    {
+      "event_id": "swe-squash-001:e001043",
+      "seq": 866
+    },
+    {
+      "event_id": "swe-squash-001:e001044",
+      "seq": 867
+    },
+    {
+      "event_id": "swe-squash-001:e001045",
+      "seq": 868
+    },
+    {
+      "event_id": "swe-squash-001:e001047",
+      "seq": 870
+    },
+    {
+      "event_id": "swe-squash-001:e001048",
+      "seq": 871
+    },
+    {
+      "event_id": "swe-squash-001:e001052",
+      "seq": 874
+    },
+    {
+      "event_id": "swe-squash-001:e001053",
+      "seq": 875
+    },
+    {
+      "event_id": "swe-squash-001:e001054",
+      "seq": 876
+    },
+    {
+      "event_id": "swe-squash-001:e001058",
+      "seq": 879
+    },
+    {
+      "event_id": "swe-squash-001:e001059",
+      "seq": 880
+    },
+    {
+      "event_id": "swe-squash-001:e001060",
+      "seq": 881
+    },
+    {
+      "event_id": "swe-squash-001:e001062",
+      "seq": 883
+    },
+    {
+      "event_id": "swe-squash-001:e001063",
+      "seq": 884
+    },
+    {
+      "event_id": "swe-squash-001:e001066",
+      "seq": 886
+    },
+    {
+      "event_id": "swe-squash-001:e001067",
+      "seq": 887
+    },
+    {
+      "event_id": "swe-squash-001:e001070",
+      "seq": 889
+    },
+    {
+      "event_id": "swe-squash-001:e001073",
+      "seq": 892
+    },
+    {
+      "event_id": "swe-squash-001:e001074",
+      "seq": 893
+    },
+    {
+      "event_id": "swe-squash-001:e001075",
+      "seq": 894
+    },
+    {
+      "event_id": "swe-squash-001:e001079",
+      "seq": 897
+    },
+    {
+      "event_id": "swe-squash-001:e001080",
+      "seq": 898
+    },
+    {
+      "event_id": "swe-squash-001:e001081",
+      "seq": 899
+    },
+    {
+      "event_id": "swe-squash-001:e001085",
+      "seq": 902
+    },
+    {
+      "event_id": "swe-squash-001:e001086",
+      "seq": 903
+    },
+    {
+      "event_id": "swe-squash-001:e001087",
+      "seq": 904
+    },
+    {
+      "event_id": "swe-squash-001:e001091",
+      "seq": 907
+    },
+    {
+      "event_id": "swe-squash-001:e001092",
+      "seq": 908
+    },
+    {
+      "event_id": "swe-squash-001:e001093",
+      "seq": 909
+    },
+    {
+      "event_id": "swe-squash-001:e001097",
+      "seq": 912
+    },
+    {
+      "event_id": "swe-squash-001:e001098",
+      "seq": 913
+    },
+    {
+      "event_id": "swe-squash-001:e001099",
+      "seq": 914
+    },
+    {
+      "event_id": "swe-squash-001:e001103",
+      "seq": 917
+    },
+    {
+      "event_id": "swe-squash-001:e001104",
+      "seq": 918
+    },
+    {
+      "event_id": "swe-squash-001:e001105",
+      "seq": 919
+    },
+    {
+      "event_id": "swe-squash-001:e001109",
+      "seq": 922
+    },
+    {
+      "event_id": "swe-squash-001:e001110",
+      "seq": 923
+    },
+    {
+      "event_id": "swe-squash-001:e001111",
+      "seq": 924
+    },
+    {
+      "event_id": "swe-squash-001:e001115",
+      "seq": 927
+    },
+    {
+      "event_id": "swe-squash-001:e001116",
+      "seq": 928
+    },
+    {
+      "event_id": "swe-squash-001:e001117",
+      "seq": 929
+    },
+    {
+      "event_id": "swe-squash-001:e001121",
+      "seq": 932
+    },
+    {
+      "event_id": "swe-squash-001:e001122",
+      "seq": 933
+    },
+    {
+      "event_id": "swe-squash-001:e001123",
+      "seq": 934
+    },
+    {
+      "event_id": "swe-squash-001:e001127",
+      "seq": 937
+    },
+    {
+      "event_id": "swe-squash-001:e001128",
+      "seq": 938
+    },
+    {
+      "event_id": "swe-squash-001:e001129",
+      "seq": 939
+    },
+    {
+      "event_id": "swe-squash-001:e001133",
+      "seq": 942
+    },
+    {
+      "event_id": "swe-squash-001:e001134",
+      "seq": 943
+    },
+    {
+      "event_id": "swe-squash-001:e001135",
+      "seq": 944
+    },
+    {
+      "event_id": "swe-squash-001:e001139",
+      "seq": 947
+    },
+    {
+      "event_id": "swe-squash-001:e001140",
+      "seq": 948
+    },
+    {
+      "event_id": "swe-squash-001:e001141",
+      "seq": 949
+    },
+    {
+      "event_id": "swe-squash-001:e001145",
+      "seq": 952
+    },
+    {
+      "event_id": "swe-squash-001:e001146",
+      "seq": 953
+    },
+    {
+      "event_id": "swe-squash-001:e001147",
+      "seq": 954
+    },
+    {
+      "event_id": "swe-squash-001:e001151",
+      "seq": 957
+    },
+    {
+      "event_id": "swe-squash-001:e001152",
+      "seq": 958
+    },
+    {
+      "event_id": "swe-squash-001:e001153",
+      "seq": 959
+    },
+    {
+      "event_id": "swe-squash-001:e001157",
+      "seq": 962
+    },
+    {
+      "event_id": "swe-squash-001:e001158",
+      "seq": 963
+    },
+    {
+      "event_id": "swe-squash-001:e001159",
+      "seq": 964
+    },
+    {
+      "event_id": "swe-squash-001:e001163",
+      "seq": 967
+    },
+    {
+      "event_id": "swe-squash-001:e001164",
+      "seq": 968
+    },
+    {
+      "event_id": "swe-squash-001:e001165",
+      "seq": 969
+    },
+    {
+      "event_id": "swe-squash-001:e001169",
+      "seq": 972
+    },
+    {
+      "event_id": "swe-squash-001:e001170",
+      "seq": 973
+    },
+    {
+      "event_id": "swe-squash-001:e001171",
+      "seq": 974
+    },
+    {
+      "event_id": "swe-squash-001:e001175",
+      "seq": 977
+    },
+    {
+      "event_id": "swe-squash-001:e001182",
+      "seq": 980
+    },
+    {
+      "event_id": "swe-squash-001:e001184",
+      "seq": 983
+    },
+    {
+      "event_id": "swe-squash-001:e001185",
+      "seq": 984
+    },
+    {
+      "event_id": "swe-squash-001:e001186",
+      "seq": 985
+    },
+    {
+      "event_id": "swe-squash-001:e001190",
+      "seq": 988
+    },
+    {
+      "event_id": "swe-squash-001:e001191",
+      "seq": 989
+    },
+    {
+      "event_id": "swe-squash-001:e001192",
+      "seq": 990
+    },
+    {
+      "event_id": "swe-squash-001:e001196",
+      "seq": 993
+    },
+    {
+      "event_id": "swe-squash-001:e001197",
+      "seq": 994
+    },
+    {
+      "event_id": "swe-squash-001:e001198",
+      "seq": 995
+    },
+    {
+      "event_id": "swe-squash-001:e001202",
+      "seq": 998
+    },
+    {
+      "event_id": "swe-squash-001:e001203",
+      "seq": 999
+    },
+    {
+      "event_id": "swe-squash-001:e001204",
+      "seq": 1000
+    },
+    {
+      "event_id": "swe-squash-001:e001208",
+      "seq": 1003
+    },
+    {
+      "event_id": "swe-squash-001:e001209",
+      "seq": 1004
+    },
+    {
+      "event_id": "swe-squash-001:e001210",
+      "seq": 1005
+    },
+    {
+      "event_id": "swe-squash-001:e001214",
+      "seq": 1008
+    },
+    {
+      "event_id": "swe-squash-001:e001215",
+      "seq": 1009
+    },
+    {
+      "event_id": "swe-squash-001:e001216",
+      "seq": 1010
+    },
+    {
+      "event_id": "swe-squash-001:e001220",
+      "seq": 1013
+    },
+    {
+      "event_id": "swe-squash-001:e001221",
+      "seq": 1014
+    },
+    {
+      "event_id": "swe-squash-001:e001222",
+      "seq": 1015
+    },
+    {
+      "event_id": "swe-squash-001:e001226",
+      "seq": 1018
+    },
+    {
+      "event_id": "swe-squash-001:e001227",
+      "seq": 1019
+    },
+    {
+      "event_id": "swe-squash-001:e001228",
+      "seq": 1020
+    },
+    {
+      "event_id": "swe-squash-001:e001232",
+      "seq": 1023
+    },
+    {
+      "event_id": "swe-squash-001:e001233",
+      "seq": 1024
+    },
+    {
+      "event_id": "swe-squash-001:e001234",
+      "seq": 1025
+    },
+    {
+      "event_id": "swe-squash-001:e001236",
+      "seq": 1027
+    },
+    {
+      "event_id": "swe-squash-001:e001237",
+      "seq": 1028
+    },
+    {
+      "event_id": "swe-squash-001:e001238",
+      "seq": 1029
+    },
+    {
+      "event_id": "swe-squash-001:e001239",
+      "seq": 1030
+    },
+    {
+      "event_id": "swe-squash-001:e001240",
+      "seq": 1031
+    },
+    {
+      "event_id": "swe-squash-001:e001241",
+      "seq": 1032
+    },
+    {
+      "event_id": "swe-squash-001:e001242",
+      "seq": 1033
+    },
+    {
+      "event_id": "swe-squash-001:e001243",
+      "seq": 1034
+    },
+    {
+      "event_id": "swe-squash-001:e001244",
+      "seq": 1035
+    },
+    {
+      "event_id": "swe-squash-001:e001245",
+      "seq": 1036
+    },
+    {
+      "event_id": "swe-squash-001:e001246",
+      "seq": 1037
+    },
+    {
+      "event_id": "swe-squash-001:e001247",
+      "seq": 1038
+    },
+    {
+      "event_id": "swe-squash-001:e001248",
+      "seq": 1039
+    },
+    {
+      "event_id": "swe-squash-001:e001249",
+      "seq": 1040
+    },
+    {
+      "event_id": "swe-squash-001:e001250",
+      "seq": 1041
+    },
+    {
+      "event_id": "swe-squash-001:e001251",
+      "seq": 1042
+    },
+    {
+      "event_id": "swe-squash-001:e001252",
+      "seq": 1043
+    },
+    {
+      "event_id": "swe-squash-001:e001253",
+      "seq": 1044
+    },
+    {
+      "event_id": "swe-squash-001:e001254",
+      "seq": 1045
+    },
+    {
+      "event_id": "swe-squash-001:e001255",
+      "seq": 1046
+    },
+    {
+      "event_id": "swe-squash-001:e001259",
+      "seq": 1049
+    },
+    {
+      "event_id": "swe-squash-001:e001260",
+      "seq": 1050
+    },
+    {
+      "event_id": "swe-squash-001:e001261",
+      "seq": 1051
+    },
+    {
+      "event_id": "swe-squash-001:e001265",
+      "seq": 1054
+    },
+    {
+      "event_id": "swe-squash-001:e001266",
+      "seq": 1055
+    },
+    {
+      "event_id": "swe-squash-001:e001267",
+      "seq": 1056
+    },
+    {
+      "event_id": "swe-squash-001:e001271",
+      "seq": 1059
+    },
+    {
+      "event_id": "swe-squash-001:e001272",
+      "seq": 1060
+    },
+    {
+      "event_id": "swe-squash-001:e001273",
+      "seq": 1061
+    },
+    {
+      "event_id": "swe-squash-001:e001277",
+      "seq": 1064
+    },
+    {
+      "event_id": "swe-squash-001:e001278",
+      "seq": 1065
+    },
+    {
+      "event_id": "swe-squash-001:e001279",
+      "seq": 1066
+    },
+    {
+      "event_id": "swe-squash-001:e001283",
+      "seq": 1069
+    },
+    {
+      "event_id": "swe-squash-001:e001284",
+      "seq": 1070
+    },
+    {
+      "event_id": "swe-squash-001:e001285",
+      "seq": 1071
+    },
+    {
+      "event_id": "swe-squash-001:e001289",
+      "seq": 1074
+    },
+    {
+      "event_id": "swe-squash-001:e001290",
+      "seq": 1075
+    },
+    {
+      "event_id": "swe-squash-001:e001291",
+      "seq": 1076
+    },
+    {
+      "event_id": "swe-squash-001:e001295",
+      "seq": 1079
+    },
+    {
+      "event_id": "swe-squash-001:e001302",
+      "seq": 1082
+    },
+    {
+      "event_id": "swe-squash-001:e001304",
+      "seq": 1085
+    },
+    {
+      "event_id": "swe-squash-001:e001305",
+      "seq": 1086
+    },
+    {
+      "event_id": "swe-squash-001:e001306",
+      "seq": 1087
+    },
+    {
+      "event_id": "swe-squash-001:e001310",
+      "seq": 1090
+    },
+    {
+      "event_id": "swe-squash-001:e001311",
+      "seq": 1091
+    },
+    {
+      "event_id": "swe-squash-001:e001312",
+      "seq": 1092
+    },
+    {
+      "event_id": "swe-squash-001:e001316",
+      "seq": 1095
+    },
+    {
+      "event_id": "swe-squash-001:e001317",
+      "seq": 1096
+    },
+    {
+      "event_id": "swe-squash-001:e001318",
+      "seq": 1097
+    },
+    {
+      "event_id": "swe-squash-001:e001322",
+      "seq": 1100
+    },
+    {
+      "event_id": "swe-squash-001:e001323",
+      "seq": 1101
+    },
+    {
+      "event_id": "swe-squash-001:e001324",
+      "seq": 1102
+    },
+    {
+      "event_id": "swe-squash-001:e001328",
+      "seq": 1105
+    },
+    {
+      "event_id": "swe-squash-001:e001329",
+      "seq": 1106
+    },
+    {
+      "event_id": "swe-squash-001:e001330",
+      "seq": 1107
+    },
+    {
+      "event_id": "swe-squash-001:e001334",
+      "seq": 1110
+    },
+    {
+      "event_id": "swe-squash-001:e001335",
+      "seq": 1111
+    },
+    {
+      "event_id": "swe-squash-001:e001336",
+      "seq": 1112
+    },
+    {
+      "event_id": "swe-squash-001:e001340",
+      "seq": 1115
+    },
+    {
+      "event_id": "swe-squash-001:e001347",
+      "seq": 1118
+    },
+    {
+      "event_id": "swe-squash-001:e001349",
+      "seq": 1121
+    },
+    {
+      "event_id": "swe-squash-001:e001350",
+      "seq": 1122
+    },
+    {
+      "event_id": "swe-squash-001:e001351",
+      "seq": 1123
+    },
+    {
+      "event_id": "swe-squash-001:e001355",
+      "seq": 1126
+    },
+    {
+      "event_id": "swe-squash-001:e001356",
+      "seq": 1127
+    },
+    {
+      "event_id": "swe-squash-001:e001357",
+      "seq": 1128
+    },
+    {
+      "event_id": "swe-squash-001:e001361",
+      "seq": 1131
+    },
+    {
+      "event_id": "swe-squash-001:e001362",
+      "seq": 1132
+    },
+    {
+      "event_id": "swe-squash-001:e001363",
+      "seq": 1133
+    },
+    {
+      "event_id": "swe-squash-001:e001367",
+      "seq": 1136
+    },
+    {
+      "event_id": "swe-squash-001:e001368",
+      "seq": 1137
+    },
+    {
+      "event_id": "swe-squash-001:e001369",
+      "seq": 1138
+    },
+    {
+      "event_id": "swe-squash-001:e001373",
+      "seq": 1141
+    },
+    {
+      "event_id": "swe-squash-001:e001374",
+      "seq": 1142
+    },
+    {
+      "event_id": "swe-squash-001:e001375",
+      "seq": 1143
+    },
+    {
+      "event_id": "swe-squash-001:e001377",
+      "seq": 1145
+    },
+    {
+      "event_id": "swe-squash-001:e001378",
+      "seq": 1146
+    },
+    {
+      "event_id": "swe-squash-001:e001379",
+      "seq": 1147
+    },
+    {
+      "event_id": "swe-squash-001:e001380",
+      "seq": 1148
+    },
+    {
+      "event_id": "swe-squash-001:e001381",
+      "seq": 1149
+    },
+    {
+      "event_id": "swe-squash-001:e001382",
+      "seq": 1150
+    },
+    {
+      "event_id": "swe-squash-001:e001386",
+      "seq": 1153
+    },
+    {
+      "event_id": "swe-squash-001:e001387",
+      "seq": 1154
+    },
+    {
+      "event_id": "swe-squash-001:e001388",
+      "seq": 1155
+    },
+    {
+      "event_id": "swe-squash-001:e001392",
+      "seq": 1158
+    },
+    {
+      "event_id": "swe-squash-001:e001393",
+      "seq": 1159
+    },
+    {
+      "event_id": "swe-squash-001:e001394",
+      "seq": 1160
+    },
+    {
+      "event_id": "swe-squash-001:e001396",
+      "seq": 1162
+    },
+    {
+      "event_id": "swe-squash-001:e001397",
+      "seq": 1163
+    },
+    {
+      "event_id": "swe-squash-001:e001401",
+      "seq": 1166
+    },
+    {
+      "event_id": "swe-squash-001:e001402",
+      "seq": 1167
+    },
+    {
+      "event_id": "swe-squash-001:e001403",
+      "seq": 1168
+    },
+    {
+      "event_id": "swe-squash-001:e001405",
+      "seq": 1170
+    },
+    {
+      "event_id": "swe-squash-001:e001406",
+      "seq": 1171
+    },
+    {
+      "event_id": "swe-squash-001:e001409",
+      "seq": 1173
+    },
+    {
+      "event_id": "swe-squash-001:e001410",
+      "seq": 1174
+    },
+    {
+      "event_id": "swe-squash-001:e001413",
+      "seq": 1176
+    },
+    {
+      "event_id": "swe-squash-001:e001416",
+      "seq": 1179
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001425",
+      "seq": 1182
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001428",
+      "seq": 1185
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001429",
+      "seq": 1186
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001430",
+      "seq": 1187
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001434",
+      "seq": 1190
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001435",
+      "seq": 1191
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001436",
+      "seq": 1192
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001440",
+      "seq": 1195
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001441",
+      "seq": 1196
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001442",
+      "seq": 1197
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001446",
+      "seq": 1200
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001447",
+      "seq": 1201
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001448",
+      "seq": 1202
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001452",
+      "seq": 1205
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001453",
+      "seq": 1206
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001454",
+      "seq": 1207
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001458",
+      "seq": 1210
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001459",
+      "seq": 1211
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001460",
+      "seq": 1212
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001464",
+      "seq": 1215
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001465",
+      "seq": 1216
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001466",
+      "seq": 1217
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001470",
+      "seq": 1220
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001471",
+      "seq": 1221
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001472",
+      "seq": 1222
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001476",
+      "seq": 1225
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001477",
+      "seq": 1226
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001478",
+      "seq": 1227
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001482",
+      "seq": 1230
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001483",
+      "seq": 1231
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001484",
+      "seq": 1232
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001488",
+      "seq": 1235
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001489",
+      "seq": 1236
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001490",
+      "seq": 1237
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001494",
+      "seq": 1240
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001495",
+      "seq": 1241
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001496",
+      "seq": 1242
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001500",
+      "seq": 1245
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001501",
+      "seq": 1246
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001502",
+      "seq": 1247
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001506",
+      "seq": 1250
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001507",
+      "seq": 1251
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001508",
+      "seq": 1252
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001512",
+      "seq": 1255
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001513",
+      "seq": 1256
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001514",
+      "seq": 1257
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001518",
+      "seq": 1260
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001519",
+      "seq": 1261
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001520",
+      "seq": 1262
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001524",
+      "seq": 1265
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001525",
+      "seq": 1266
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001526",
+      "seq": 1267
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001530",
+      "seq": 1270
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001531",
+      "seq": 1271
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001532",
+      "seq": 1272
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001536",
+      "seq": 1275
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001537",
+      "seq": 1276
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001538",
+      "seq": 1277
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001542",
+      "seq": 1280
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001543",
+      "seq": 1281
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001544",
+      "seq": 1282
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001548",
+      "seq": 1285
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001549",
+      "seq": 1286
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001550",
+      "seq": 1287
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001554",
+      "seq": 1290
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001555",
+      "seq": 1291
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001556",
+      "seq": 1292
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001560",
+      "seq": 1295
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001561",
+      "seq": 1296
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001562",
+      "seq": 1297
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001566",
+      "seq": 1300
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001567",
+      "seq": 1301
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001568",
+      "seq": 1302
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001572",
+      "seq": 1305
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001573",
+      "seq": 1306
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001574",
+      "seq": 1307
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001578",
+      "seq": 1310
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001579",
+      "seq": 1311
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001580",
+      "seq": 1312
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001584",
+      "seq": 1315
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001585",
+      "seq": 1316
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001586",
+      "seq": 1317
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001590",
+      "seq": 1320
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001591",
+      "seq": 1321
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001592",
+      "seq": 1322
+    },
+    {
+      "event_id": "swe-squash-001-direct-v2-off:e001596",
+      "seq": 1325
+    }
+  ],
+  "structural_records": [
+    {
+      "seq": 0,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 5,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 11,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 12,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 18,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 19,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 25,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 26,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 32,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 33,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 39,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 40,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 44,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 45,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 49,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 50,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 54,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 55,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 59,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 60,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 66,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 67,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 71,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 72,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 78,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 79,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 85,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 86,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 90,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 91,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 95,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 96,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 100,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 101,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 105,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 106,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 110,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 111,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 115,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 116,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 120,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 121,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 127,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 128,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 132,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 133,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 137,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 138,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 140,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 141,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 143,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 144,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 150,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 151,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 157,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 158,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 162,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 163,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 167,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 168,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 174,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 175,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 179,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 180,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 186,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 187,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 191,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 192,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 196,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 197,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 201,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 202,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 206,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 207,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 211,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 212,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 216,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 217,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 221,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 222,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 226,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 227,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 231,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 232,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 236,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 259,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 260,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 264,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 265,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 269,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 270,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 274,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 275,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 279,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 280,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 284,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 285,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 289,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 290,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 294,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 295,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 299,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 300,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 304,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 305,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 309,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 310,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 314,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 315,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 319,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 320,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 323,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 325,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 326,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 330,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 331,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 335,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 336,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 340,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 341,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 345,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 346,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 350,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 351,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 355,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 356,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 360,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 361,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 365,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 366,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 370,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 371,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 375,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 376,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 380,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 381,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 385,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 386,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 390,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 391,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 395,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 396,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 400,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 401,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 405,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 406,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 410,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 411,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 415,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 416,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 420,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 421,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 425,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 426,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 430,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 431,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 435,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 436,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 440,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 441,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 445,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 446,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 450,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 451,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 453,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 454,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 456,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 457,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 461,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 462,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 466,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 467,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 471,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 472,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 476,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 477,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 481,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 482,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 486,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 487,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 491,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 492,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 496,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 497,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 501,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 502,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 504,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 505,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 507,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 508,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 512,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 513,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 517,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 518,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 522,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 523,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 527,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 540,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 541,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 545,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 546,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 550,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 551,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 555,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 556,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 560,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 561,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 565,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 566,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 570,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 571,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 575,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 576,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 580,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 581,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 585,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 586,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 590,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 591,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 595,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 596,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 600,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 601,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 605,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 606,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 610,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 611,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 615,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 616,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 619,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 621,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 622,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 626,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 627,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 631,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 632,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 636,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 637,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 641,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 642,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 646,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 647,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 651,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 652,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 656,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 657,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 661,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 662,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 666,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 667,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 671,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 672,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 676,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 677,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 681,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 682,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 686,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 687,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 689,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 690,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 692,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 693,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 697,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 698,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 702,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 703,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 707,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 708,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 712,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 713,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 717,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 718,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 722,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 723,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 727,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 728,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 732,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 733,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 737,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 738,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 742,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 743,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 745,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 746,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 748,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 749,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 753,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 754,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 758,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 759,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 763,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 764,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 768,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 769,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 773,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 774,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 778,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 779,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 783,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 784,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 788,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 789,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 793,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 794,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 798,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 799,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 803,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 804,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 808,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 809,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 813,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 814,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 818,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 819,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 823,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 824,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 826,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 827,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 829,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 830,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 834,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 835,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 839,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 854,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 855,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 859,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 860,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 864,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 865,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 869,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 872,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 873,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 877,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 878,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 882,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 885,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 888,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 890,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 891,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 895,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 896,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 900,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 901,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 905,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 906,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 910,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 911,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 915,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 916,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 920,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 921,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 925,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 926,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 930,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 931,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 935,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 936,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 940,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 941,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 945,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 946,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 950,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 951,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 955,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 956,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 960,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 961,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 965,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 966,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 970,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 971,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 975,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 976,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 978,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 979,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 981,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 982,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 986,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 987,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 991,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 992,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 996,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 997,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1001,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1002,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1006,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1007,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1011,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1012,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1016,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1017,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1021,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1022,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1026,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1047,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1048,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1052,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1053,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1057,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1058,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1062,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1063,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1067,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1068,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1072,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1073,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1077,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1078,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1080,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1081,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1083,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1084,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1088,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1089,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1093,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1094,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1098,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1099,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1103,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1104,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1108,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1109,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1113,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1114,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1116,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1117,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1119,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1120,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1124,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1125,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1129,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1130,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1134,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1135,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1139,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1140,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1144,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1151,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1152,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1156,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1157,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1161,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1164,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1165,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1169,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1172,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 1175,
+      "purpose": "compaction_boundary"
+    },
+    {
+      "seq": 1177,
+      "purpose": "tool_configuration"
+    },
+    {
+      "seq": 1178,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1180,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1181,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1183,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1184,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1188,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1189,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1193,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1194,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1198,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1199,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1203,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1204,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1208,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1209,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1213,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1214,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1218,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1219,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1223,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1224,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1228,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1229,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1233,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1234,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1238,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1239,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1243,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1244,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1248,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1249,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1253,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1254,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1258,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1259,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1263,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1264,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1268,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1269,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1273,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1274,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1278,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1279,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1283,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1284,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1288,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1289,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1293,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1294,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1298,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1299,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1303,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1304,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1308,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1309,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1313,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1314,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1318,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1319,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1323,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1324,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1326,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1327,
+      "purpose": "lifecycle"
+    },
+    {
+      "seq": 1328,
+      "purpose": "load_boundary"
+    }
+  ],
+  "attachments": [],
+  "attachment_occurrences": [],
+  "input_boundary": {
+    "end_exclusive": 1183,
+    "question_event_id": "swe-squash-001-direct-v2-off:e001425"
+  }
+}

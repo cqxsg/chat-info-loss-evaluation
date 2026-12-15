@@ -1,0 +1,337 @@
+{
+  "format_version": 1,
+  "run_id": "swe-plugins-001-direct-v2-on",
+  "probe_id": "swe-plugins-001-direct-v2",
+  "history_id": "swe-plugins-001",
+  "condition": "on",
+  "parent_event_count": 1531,
+  "event_count": 76,
+  "input": "results/swe-plugins-001-direct-v2-on/input.json",
+  "events": "results/swe-plugins-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-plugins-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-plugins-001-direct-v2-on:e002972",
+  "scores": "results/swe-plugins-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-plugins-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-plugins-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002865",
+        "swe-plugins-001-direct-v2-on:e002869",
+        "swe-plugins-001-direct-v2-on:e002870",
+        "swe-plugins-001-direct-v2-on:e002871",
+        "swe-plugins-001-direct-v2-on:e002877"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000065"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002865"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000230"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002865"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000445"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002865"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00005",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002865"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00006",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002869"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00007",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002871",
+        "swe-plugins-001-direct-v2-on:e002875",
+        "swe-plugins-001-direct-v2-on:e002876"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002883",
+        "swe-plugins-001-direct-v2-on:e002893",
+        "swe-plugins-001-direct-v2-on:e002894",
+        "swe-plugins-001-direct-v2-on:e002895",
+        "swe-plugins-001-direct-v2-on:e002921",
+        "swe-plugins-001-direct-v2-on:e002922",
+        "swe-plugins-001-direct-v2-on:e002923"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001911"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002883"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e002046"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002883"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000041"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002889"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000145"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002889"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000147"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002889"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00014",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002889",
+        "swe-plugins-001-direct-v2-on:e002915",
+        "swe-plugins-001-direct-v2-on:e002916"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001816"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002895"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001818"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002895"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001822"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002895"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00018",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002895",
+        "swe-plugins-001-direct-v2-on:e002899",
+        "swe-plugins-001-direct-v2-on:e002900"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001831"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002901",
+        "swe-plugins-001-direct-v2-on:e002923"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00020",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001833"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002901",
+        "swe-plugins-001-direct-v2-on:e002923"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00021",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002915"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00022",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002915"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000543"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002917"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e000767"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002917"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001135"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002917"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00026",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002917"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00027",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001837"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002923"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001839"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002923"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00029",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002923",
+        "swe-plugins-001-direct-v2-on:e002927",
+        "swe-plugins-001-direct-v2-on:e002928"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00030",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001843"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002929"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00031",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-plugins-001:e001845"
+      ],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002929"
+      ]
+    },
+    {
+      "handle": "swe-plugins-001:opaque00032",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-plugins-001-direct-v2-on:e002929"
+      ]
+    }
+  ]
+}

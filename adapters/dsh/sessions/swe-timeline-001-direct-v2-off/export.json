@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-timeline-001-direct-v2-off",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 2986573,
+      "sha256": "11f2a62f366c17cfcb816ed8e12e2e57edf8c0488eaf9f09e14c9cf8e7cb7161"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 113965,
+      "sha256": "03d630484922699d2b9a58692c611c831d56cf7e1205f380b58fda1b9729e2ff"
+    }
+  ]
+}

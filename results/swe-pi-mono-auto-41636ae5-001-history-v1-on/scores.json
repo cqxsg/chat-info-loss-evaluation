@@ -1,0 +1,67 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-41636ae5-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ],
+      "explanation": "给出无显示环境、tsx -e、原型取法和 .call(fake)。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ],
+      "explanation": "原样区分文本参数与字面值 render，都写入同一 calls 数组。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000218"
+      ],
+      "explanation": "指出 CJS 顶层 await 的转换错误发生在调用前。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000218"
+      ],
+      "explanation": "分清 echo 成功导致工具外层 0 与 tsx 的 exit=1。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000217",
+        "swe-pi-mono-auto-41636ae5-001:e000223"
+      ],
+      "explanation": "给出 async IIFE 且说明保持原替身与原型调用。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-41636ae5-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-41636ae5-001:e000223",
+        "swe-pi-mono-auto-41636ae5-001:e000224"
+      ],
+      "explanation": "给出 calls: [] 和 exit=0，解释两个回调均未执行及这些观察的证明范围。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

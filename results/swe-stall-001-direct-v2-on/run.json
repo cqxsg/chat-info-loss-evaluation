@@ -1,0 +1,570 @@
+{
+  "format_version": 1,
+  "run_id": "swe-stall-001-direct-v2-on",
+  "probe_id": "swe-stall-001-direct-v2",
+  "history_id": "swe-stall-001",
+  "condition": "on",
+  "parent_event_count": 1783,
+  "event_count": 68,
+  "input": "results/swe-stall-001-direct-v2-on/input.json",
+  "events": "results/swe-stall-001-direct-v2-on/events.jsonl",
+  "answer": "results/swe-stall-001-direct-v2-on/answer.md",
+  "answer_event_id": "swe-stall-001-direct-v2-on:e003457",
+  "scores": "results/swe-stall-001-direct-v2-on/scores.json",
+  "transcript": "results/swe-stall-001-direct-v2-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-stall-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331",
+        "swe-stall-001-direct-v2-on:e003367",
+        "swe-stall-001-direct-v2-on:e003403"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000078"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000086"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000094"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000094"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000233"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000349"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000349"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000383"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00010",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003331",
+        "swe-stall-001-direct-v2-on:e003439"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000751"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003337",
+        "swe-stall-001-direct-v2-on:e003341",
+        "swe-stall-001-direct-v2-on:e003342",
+        "swe-stall-001-direct-v2-on:e003349",
+        "swe-stall-001-direct-v2-on:e003355",
+        "swe-stall-001-direct-v2-on:e003361"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00012",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000877"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003337",
+        "swe-stall-001-direct-v2-on:e003379",
+        "swe-stall-001-direct-v2-on:e003389",
+        "swe-stall-001-direct-v2-on:e003390",
+        "swe-stall-001-direct-v2-on:e003391",
+        "swe-stall-001-direct-v2-on:e003397"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001135"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003337",
+        "swe-stall-001-direct-v2-on:e003379"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001313"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003337",
+        "swe-stall-001-direct-v2-on:e003379"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001424"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003337",
+        "swe-stall-001-direct-v2-on:e003379"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00016",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003337",
+        "swe-stall-001-direct-v2-on:e003439",
+        "swe-stall-001-direct-v2-on:e003440"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000745"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003343"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000747"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003343"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00019",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003343",
+        "swe-stall-001-direct-v2-on:e003347",
+        "swe-stall-001-direct-v2-on:e003348"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00020",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003349",
+        "swe-stall-001-direct-v2-on:e003353",
+        "swe-stall-001-direct-v2-on:e003354"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00021",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003355",
+        "swe-stall-001-direct-v2-on:e003359",
+        "swe-stall-001-direct-v2-on:e003360"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00022",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003361"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000758"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003367",
+        "swe-stall-001-direct-v2-on:e003383",
+        "swe-stall-001-direct-v2-on:e003384",
+        "swe-stall-001-direct-v2-on:e003385",
+        "swe-stall-001-direct-v2-on:e003403"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000885"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003367",
+        "swe-stall-001-direct-v2-on:e003417"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001089"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003367",
+        "swe-stall-001-direct-v2-on:e003417",
+        "swe-stall-001-direct-v2-on:e003451",
+        "swe-stall-001-direct-v2-on:e003452"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00026",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001320"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003367",
+        "swe-stall-001-direct-v2-on:e003417"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00027",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003367",
+        "swe-stall-001-direct-v2-on:e003371",
+        "swe-stall-001-direct-v2-on:e003372"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001431"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003373",
+        "swe-stall-001-direct-v2-on:e003423"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00029",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001081"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003379"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00030",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003379"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00031",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003383"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00032",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003385"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00033",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003391",
+        "swe-stall-001-direct-v2-on:e003395",
+        "swe-stall-001-direct-v2-on:e003396"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00034",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000010"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003403"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00035",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000372"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003403"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00036",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000666"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003403"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00037",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e000856"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003403"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00038",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003403",
+        "swe-stall-001-direct-v2-on:e003409",
+        "swe-stall-001-direct-v2-on:e003410",
+        "swe-stall-001-direct-v2-on:e003415",
+        "swe-stall-001-direct-v2-on:e003416",
+        "swe-stall-001-direct-v2-on:e003439"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00039",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001078"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003417"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00040",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001142"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003417"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00041",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001298"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003417"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00042",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003417",
+        "swe-stall-001-direct-v2-on:e003421",
+        "swe-stall-001-direct-v2-on:e003422"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00043",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001504"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003423"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00044",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001652"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003423"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00045",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001746"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003423"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00046",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001762"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003423"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00047",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001983"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003423",
+        "swe-stall-001-direct-v2-on:e003433",
+        "swe-stall-001-direct-v2-on:e003434"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00048",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003423",
+        "swe-stall-001-direct-v2-on:e003427",
+        "swe-stall-001-direct-v2-on:e003428"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00049",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003433"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00050",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003439"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00051",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003439"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00052",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e001645"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003441"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00053",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-stall-001:e002034"
+      ],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003441"
+      ]
+    },
+    {
+      "handle": "swe-stall-001:opaque00054",
+      "status": "recorded-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-stall-001-direct-v2-on:e003451"
+      ]
+    }
+  ]
+}

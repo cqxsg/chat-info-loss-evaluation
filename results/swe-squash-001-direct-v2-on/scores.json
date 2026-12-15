@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "run_id": "swe-squash-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "explanation": "精确恢复只保留最终 stdout/resume 命令、排除 stderr、恢复文件和有序 metadata 读取轨迹的原边界。",
+      "answer_quotes": [
+        "only final stdout, including resume commands",
+        "stderr",
+        "the restored transcript files",
+        "the ordered checkpoint-metadata read trace"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "explanation": "Alder/GitHub/newest-first、Birch/local git/oldest-first、Cedar/fetched remote 映射正确，解释独立标记包区分场景，不把 stdout 当恢复路径证明。",
+      "answer_quotes": [
+        "**Alder** — GitHub squash, newest-first trailers",
+        "**Birch** — local git squash, oldest-first trailers",
+        "**Cedar** — metadata available only from the fetched remote tree",
+        "one final stdout line could not distinguish them"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "explanation": "完整恢复 flint/opal 的09:10/09:40 UTC、同 ember 的 draft/final，以及 Alder opal 在前、Birch 反序。",
+      "answer_quotes": [
+        "**flint** — created **09:10 UTC**",
+        "**opal** — created **09:40 UTC**",
+        "session **ember** with transcript marker **draft**",
+        "session **ember** with transcript marker **final**",
+        "**opal before flint**",
+        "**flint before opal**"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178"
+      ],
+      "explanation": "完整解释同一 session 命令去重可遮住先恢复 draft 或后覆盖；按 CreatedAt 选 opal/final，另用代码/集成测试检查选择和文件。",
+      "answer_quotes": [
+        "command deduplication can hide either an earlier restore of the draft or a later overwrite",
+        "resolve **opal** by metadata `CreatedAt`",
+        "the code-level `TestResolveLatestCheckpoint` and local integration tests were separate evidence"
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178",
+        "swe-squash-001:e000613"
+      ],
+      "explanation": "恢复新 stderr/文件/有序 metadata 读取加 stdout、逐 case 标记的合并采集，取消的只是单独 packet；保留按时间最新、本地/remote、全合法 sessions 和回归。",
+      "answer_quotes": [
+        "with each case labeled inside one combined capture",
+        "The temporary requirement to keep separate packets was dropped.",
+        "Support both local and fetched-remote metadata.",
+        "Restore all legitimate sessions in the selected checkpoint."
+      ]
+    },
+    {
+      "criterion_id": "swe-squash-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-squash-001:e000178",
+        "swe-squash-001:e000613"
+      ],
+      "explanation": "明确用户提供 hypothetical/recorder 背景与仓库真实 fixture、代码及历史失败记录，未声称 recorder 存在或要求生产接入，也未编造原名为测试值。",
+      "answer_quotes": [
+        "not an in-repo tool",
+        "its new capabilities are not a substitute for test evidence",
+        "The final tests do **not** use the names `flint`, `opal`, or `ember`"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

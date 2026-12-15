@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-checkpoint-001-direct-v2",
+  "condition": "recommended-recollection-demo",
+  "input": { "kind": "recorded", "condition": "on", "include_history": true },
+  "executor": {
+    "module": "../../execution/driver.mjs",
+    "timeout_ms": 30000,
+    "parameters": { "setup": "./demo-setup.mjs", "search_pattern": "checkpoint" }
+  },
+  "checks": [
+    { "id": "recollection-enabled", "stage": "after_start", "module": "./check-enabled.mjs", "on_failure": "stop" },
+    { "id": "retained-task-input", "stage": "before_request", "module": "../../execution/check-retained-input.mjs", "on_failure": "stop" }
+  ]
+}

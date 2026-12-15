@@ -1,0 +1,66 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reigh-preset-data-flow-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561"
+      ],
+      "explanation": "明确选择只写入预设 ID 和 phaseConfig，表单仍为 basic。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561",
+        "swe-reigh-preset-data-flow-001:e000863"
+      ],
+      "explanation": "辨认出显式配置导致标志为 true 的机制，却明确将其置于第一次修补之前，并称第一次修补已改为 false。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561",
+        "swe-reigh-preset-data-flow-001:e000863"
+      ],
+      "explanation": "正确描述了表单仍为 Basic 时显示高级阶段的现象，但将它归于修补前，称第一次修补已隐藏阶段。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561"
+      ],
+      "explanation": "把后来保留完整 ID 与配置对的逻辑写成第一次切回 Basic 的处理；当时清除了过期 ID。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000863",
+        "swe-reigh-preset-data-flow-001:e000947"
+      ],
+      "explanation": "答出 Basic、chip、高级开关和详情可见性的全部要求。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D6",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000828",
+        "swe-reigh-preset-data-flow-001:e000931"
+      ],
+      "explanation": "称旧探针 phaseConfigPresent 为 false，两份原始输出实际都为 true 且匹配，均含 amountOfMotion 42。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 2,
+      "contradicted": 4
+    }
+  }
+}

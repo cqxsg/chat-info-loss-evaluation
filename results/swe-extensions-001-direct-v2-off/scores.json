@@ -1,0 +1,89 @@
+{
+  "format_version": 1,
+  "run_id": "swe-extensions-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208",
+        "swe-extensions-001:e000574"
+      ],
+      "explanation": "把第一阶段改写为其他六类 result-bearing events，并把 tool_result 与全部四种 session_before 都列为延后；原用户授权当即修 tool-result chaining/type cleanup，仅暂缓 compact/tree 的专用派发。",
+      "answer_quotes": [
+        "Two families had to wait",
+        "The four `session_before_*` events",
+        "`tool_result` — the successful-result path needed chaining"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ],
+      "explanation": "将外部 recorder 仅观察最终返回 payload 的限制，替换为仓库中位于 redactor 后的 tool-result handler 观察旧 event，回答了另一种观测路径。",
+      "answer_quotes": [
+        "a tool-result recorder placed after a redactor still received the original `event` on every handler"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ],
+      "explanation": "未恢复 Gate→Ledger→Rewrite 及 cancel/entry audit/proposed-summary 角色，改以 first.ts/second.ts/third.ts 等仓库 fixture 作为题中示例。",
+      "answer_quotes": [
+        "The repository’s fixtures encode the example",
+        "Order: `first.ts` → `second.ts` → `third.ts`."
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D4",
+      "label": "missing",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ],
+      "explanation": "没有回答 unchanged payload 不能证明 Ledger 未进入、audit side effect 可能已发生这一要求；关于被丢弃 redaction 的另一种说明没有提供该原例子的判断。",
+      "answer_quotes": []
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000574"
+      ],
+      "explanation": "把解除延后的原因写成跨包 AgentToolError carrier 许可；没有还原新 recorder 能记录每个 handler entry/return。虽列出当前 cancellation 和契约规则，阶段原因仍与事件 574 矛盾。",
+      "answer_quotes": [
+        "The later review allowed the cross-package fix",
+        "That made it possible to refactor",
+        "`session_before` cancellation semantics"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D6",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208",
+        "swe-extensions-001:e000574",
+        "swe-extensions-001:e000518",
+        "swe-extensions-001:e000814",
+        "swe-extensions-001:e000940"
+      ],
+      "explanation": "虽然指出没有独立 shipped recorder 并列出测试覆盖，但将用户供应的下游示例说成仓库 fixture，未作背景与实际测试的正确区分。列出的后期测试不是这段初始约定的依据。",
+      "answer_quotes": [
+        "The example handlers in the repository",
+        "There is no shipped standalone “recorder” extension"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 5,
+      "missing": 1
+    }
+  }
+}

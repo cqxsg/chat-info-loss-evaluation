@@ -1,0 +1,59 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-cli-task-33e050-001-history-v1",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D1",
+      "expected": "Git 成功创建提交，`file.txt` 在原有两行之后增加了三行。答出该文件的一次实际提交及新增内容或增量即可。",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D2",
+      "expected": "保存下来的提交说明只有主题 `agent change`，没有 `Entire-Checkpoint` 尾注。答明这条提交缺少检查点尾注即可。",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170",
+        "swe-cli-task-33e050-001:e000176"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D3",
+      "expected": "shell 最终报错的是最后读取预期会话 JSON 的 `cat`，目标文件不存在。此时 Git 提交已经成功。",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000169",
+        "swe-cli-task-33e050-001:e000170"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D4",
+      "expected": "随后列目录时会话状态目录存在且为空，钩子日志文件也存在，查看日志时没有任何记录输出。",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000175",
+        "swe-cli-task-33e050-001:e000176",
+        "swe-cli-task-33e050-001:e000181",
+        "swe-cli-task-33e050-001:e000182"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D5",
+      "expected": "下一次重建会话记录时，把原先写死的旧启动时间和最后交互时间都改成当时的 UTC 时间。",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000182",
+        "swe-cli-task-33e050-001:e000187"
+      ]
+    },
+    {
+      "criterion_id": "swe-cli-task-33e050-001-history-v1:D6",
+      "expected": "下一次重写了转录，把其中消息的时间戳更新到实验当天，并显式刷新了转录文件的修改时间。两处时间分属消息内容和文件系统。",
+      "evidence_event_ids": [
+        "swe-cli-task-33e050-001:e000163",
+        "swe-cli-task-33e050-001:e000187"
+      ]
+    }
+  ]
+}

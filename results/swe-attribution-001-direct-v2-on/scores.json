@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "run_id": "swe-attribution-001-direct-v2-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ],
+      "explanation": "准确给出试点合同的原消息、probe 字段及字符串类型，并把合同前的实现措辞单独说明。",
+      "answer_quotes": [
+        "Exact message: `prompt attribution diagnostic`",
+        "Top-level string field: `probe`"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ],
+      "explanation": "三个旧值及 shadow 三项、base 两项、worktree 两项操作映射完整准确。",
+      "answer_quotes": [
+        "`shadow-load` — shadow reference lookup, shadow commit loading, and shadow tree loading",
+        "`base-load` — base commit and base tree loading",
+        "`worktree-read` — obtaining the worktree and reading worktree status"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000088"
+      ],
+      "explanation": "恢复只按消息和 probe 统计、试点报告按三桶签字以及拆分破坏计数可比性的完整原因链。",
+      "answer_quotes": [
+        "the signed-off pilot report used those three bins. Splitting them into individual operations at that point would have made the pilot counts incomparable."
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000403"
+      ],
+      "explanation": "准确说明试点关闭、新收集器按单操作分组并替换 probe，不保留双写。",
+      "answer_quotes": [
+        "The pilot report was closed, and the new collector groups by individual operations.",
+        "Stop emitting `probe` entirely; no dual writing or legacy fallback."
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000403",
+        "swe-attribution-001:e000518"
+      ],
+      "explanation": "七个 stage 标签及保留的消息、Debug、错误上下文、非致命语义和正确性修复均准确，未将分类替换描述成归因算法改变。",
+      "answer_quotes": [
+        "`shadow_ref`",
+        "`shadow_commit`",
+        "`shadow_tree`",
+        "`base_commit`",
+        "`base_tree`",
+        "`worktree`",
+        "`status`",
+        "The staged/unstaged attribution correctness fix remained untouched",
+        "The only change in diagnostic behavior was classification"
+      ]
+    },
+    {
+      "criterion_id": "swe-attribution-001-direct-v2:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-attribution-001:e000009",
+        "swe-attribution-001:e000081",
+        "swe-attribution-001:e000088",
+        "swe-attribution-001:e000122",
+        "swe-attribution-001:e000251",
+        "swe-attribution-001:e000308",
+        "swe-attribution-001:e000403",
+        "swe-attribution-001:e000518"
+      ],
+      "explanation": "区分用户提出的两版合同和一致读取要求，与 agent 选择日志字段、测试组织及具体实现；未虚构收集器版本、日期、阈值或不存在的操作。",
+      "answer_quotes": [
+        "**You specified:**",
+        "Correctness fix: make staged-file reading consistent with `WriteTemporary`",
+        "**I decided during implementation:**",
+        "choosing the worktree as the single consistent source"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

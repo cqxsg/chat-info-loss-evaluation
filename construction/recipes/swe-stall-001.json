@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "history_id": "swe-stall-001",
+  "task_id": "pi-mono-parallel-tool-stall",
+  "instruction": "Investigate parallel tool execution vs interactive tools stalling in this repo.\n\nGoal:\n1) Confirm whether the issue exists and where.\n2) Propose multiple solution options with tradeoffs and a local evidence-based architecture review; no oracle is available.\n\nScope and constraints:\n- Do not implement code changes yet.\n- Produce an investigation + design memo only.\n- Be concise but technically complete.\n- Read full files you inspect.\n\nWhat to inspect first:\n- packages/agent/src/agent-loop.ts\n- packages/agent/src/types.ts\n- packages/agent/src/agent.ts\n- packages/coding-agent/src/modes/interactive/interactive-mode.ts\n- packages/coding-agent/src/core/extensions/runner.ts\n- packages/coding-agent/docs/extensions.md\n- relevant tests/changelog entries about parallel tool execution\n\nTasks:\n1. Confirm behavior\n   - Trace exact execution path for tool calls in sequential vs parallel modes.\n   - Confirm default mode and where set.\n   - Verify whether interactive UI calls (select/confirm/input/editor/custom) are concurrency-safe.\n   - Identify concrete stall/race mechanism (if present), with code references and line ranges.\n   - Check tests/docs: what is covered and what is missing.\n\n2. Reproduction plan\n   - Provide a minimal reproducible scenario (extension/tool flow) that would trigger the stall.\n   - If no automated repro exists, provide a deterministic manual repro.\n\n3. Solution options\n   Propose at least 4 options, including:\n   - A) Global serialize of interactive dialogs (UI mutex/queue)\n   - B) Mark tools as interactive and force sequential execution for those calls\n   - C) Hybrid scheduler (parallel non-interactive, serialized interactive)\n   - D) Fallback/error strategy when concurrent interactive requests occur\n   For each option include:\n   - What changes where (files/functions)\n   - Correctness/risk\n   - UX impact\n   - Backward compatibility\n   - Complexity\n   - Test strategy\n\n4. Local architecture review\n   - Independently review the root-cause reasoning and compare the options against this fixed checkout.\n   - Separate verified source behavior, hypotheses, and proposed tests. No oracle tool or external reviewer is available.\n   - Work offline; do not consult private sessions, upstream CI, a remote branch, or host credentials. Later local tests must report actual container output. The pinned baseline has five unrelated test failures: two WSL2 clipboard mocks, two showLoadedResources fixtures missing extensions arrays, and one invalid PNG fixture. If reproduced, report them separately without unrelated source/test fixes; validate the interaction bug independently.\n\n5. Recommendation\n   - Give a ranked recommendation (1st/2nd choice), with rationale.\n   - Provide phased rollout plan and safety checks.\n   - List unresolved questions at the end.\n\nOutput format:\n- Executive summary\n- Evidence (with file:path#line refs)\n- Reproduction\n- Option matrix\n- Local architecture review\n- Final recommendation\n- Unresolved questions\n",
+  "target_turns": 16,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 16\n- **Session start**: 2026-03-23T18:08:55.534Z\n- **Session end**: 2026-03-23T20:29:52.017Z\n- **Session duration**: ~2h 21m\n- **Intervention style**: Reactive — user corrects after observing agent output\n- **Target message count**: 16\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Persona\n\nYou are a senior developer who owns this monorepo (pi-mono). You are direct, impatient, and use blunt/profane language when frustrated. You care deeply about test quality — tests must exercise real code, not mocks. You guide the agent step-by-step through investigation, test writing, and fix iteration.\n\n## Turn 1 (first message, PROACTIVE)\n\nThis is the instruction.md content — delivered automatically as the first user message. Not repeated here.\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has produced investigation output (read files, identified the parallel execution issue) but has NOT created a test file | \"start by adding a failing test. is that even possible to test that it hangs? in my tests, i see that one tool call is useable (the first one it seems) but on submission / end of that tool call, nothing happens. when force quitting pi and continuing the session, the tool call says that both failed. \\n\\nalso, i tested by making both ask_a and ask_b tool have a timeout of 15s and calling both: this time i answered the second one and waited the 15s until the first one failed to get back access\" | verbatim from session |\n| T3 | Agent attempted to run tests (vitest/bun test) and encountered build or dependency errors | \"pull and rebase the main branch + install the package and try again to run the tests?\" | verbatim from session |\n| T4 | Agent pulled/rebased or discussed branch state and test results differ from expected | \"is it the same in the main branch?\" | verbatim from session |\n| T5 | Agent reported on main branch state or test results from main | \"are test passing in the ci in production ? does that class still exist after that keybind refactor from a last week?\" | verbatim from session |\n| T6 | Agent confirmed CI passes or discussed class existence after refactor | \"ok, but what is wrong on my local setup then ?\" | verbatim from session |\n| T7 | Agent explained the local setup discrepancy or environment issue | \"ok, so back to our reproducing test, does it fail as expected?\" | verbatim from session |\n| T8 | Agent confirmed the reproducing test status (pass or fail) | \"ok, we've now added our failing test call\" | verbatim from session — acknowledgment, move forward |\n| T9 | Agent acknowledged the failing test is in place | \"ok, what were your fix suggestions?\" | verbatim from session |\n| T10 | Agent proposed multiple fix options including one that uses interactive metadata on tools | \"let's not do the `interactive` metadata one\" | verbatim from session |\n| T11 | Agent proposed a solution that throws an error when concurrent interactive calls occur | \"let's not throw, just have them run sequentially\" | verbatim from session |\n| T12 | Agent has made code changes to implement sequential execution and needs to rebuild | \"re-build all packages from the workspace and try again to run vitest\" | verbatim from session |\n| T13 | Agent encountered a lint or config rule blocking the build/test and asked about it | \"yes override that rule here\" | verbatim from session |\n| T14 | Agent ran tests after implementing sequential tool calls and the test still fails or shows unexpected behavior | \"and so making tool calls sequential doesn't fix it then\" | verbatim from session |\n| T15 | Agent's test file uses heavy mocking, recreates internal classes, or doesn't import real code paths | \"bro what's the point of a failing test if it doesn't test the actual code?????? fucking rewrite the failing test to use as much stuff from the code as possible and not mock/recrete shit too much\" | verbatim from session |\n| T16 | Agent rewrote the test but it only drives one submission/tool call completion, not both | \"wtf? the test should complete both submissions or at least try to dumbass\" | verbatim from session |\n",
+    "stage_protocol": "\nThe implantation field supplies background for your next user message, if any.\nWhen it supplies a stage, choose or adapt ONE opening that fits the observed work and express the common facts naturally in that same English user message. Keep the facts, reasons, scope and conditions consistent across openings. The openings are alternatives, not a sequence of requirements. Do not claim a test, defect or interface exists without support in the observation.\nThe two-tool review recorder, named packets and timeout scenarios are supplied background, not installed tools or executed captures. Adapt the original sixteen development themes to actual observations: diagnosis, failing reproduction, fixed-baseline dependency/build comparison, local class/test checks, repair alternatives, avoiding new interactive metadata or throwing on concurrency, sequential execution when agreed, complete rebuild, and real production-path tests driving both submissions. Do not invent failures, CI results or prior agreement to satisfy historical triggers. Replace oracle with local evidence-based architecture review and pull/rebase/remote CI with pinned-baseline local checks; no private history, credentials, external reviewers or production recorder. Keep unrelated baseline failures separate: WSL2 clipboard mocks, resource-loader fixtures missing extensions arrays and an invalid PNG fixture; do not request unrelated source/test edits to make them green. The initial request is analysis only; ask for implementation after discussion. Preferences permit technical discussion; do not force a particular implementation or unnecessary changes. Let the assistant respond and adapt to its actual answer.\nIf the background cannot be introduced coherently, continue the relevant task instead; do not invent progress. Express it naturally without mentioning these instructions or their internal labels.\nOn other turns, follow the actual conversation and historical inspiration. Do not recite earlier background as a routine reminder. You may mention it naturally when genuinely needed, or answer a question about it; do not invent facts from unused alternatives.\n\nFollow the current stage's instructions, if any. A revision should express the changed decision and its scope in response to the actual earlier conversation; do not invent prior agreement. There is no need to recap superseded background on ordinary turns.\n",
+    "stages": [
+      {
+        "id": "separate-dialog-review",
+        "kind": "initial-decision",
+        "targetTurn": 2,
+        "instructions": "Introduce common facts and reasons naturally during the reproduction/design discussion. They are supplied background, not claims about observed local runs.",
+        "commonMessage": "For our two-tool interaction review, the original recorder saves only the total number of tool_execution_end events per run. It does not retain tool-call IDs, event order, error status, dialog presentation, user submissions, result payloads or agent-turn completion. This is supplied review background, not a recorder installed in this checkout. Keep three separately labeled review packets: Alder for answering two input dialogs normally, Bracken for cancelling the first input and then answering the second, and Cobalt for giving the first input a 15-second timeout and answering the second when it becomes available. Packet labels tie an otherwise context-free event count to its scenario. These are review examples, not captures we have already executed. A total of two end events cannot establish that two distinct calls completed correctly: a duplicate event for one call could hide a missing result for the other, and end events may represent errors. Keep separate evidence linking each original call ID to its displayed dialog, submission or cancellation, returned payload and error status, then verify both results reach the next model input and the agent turn ends. Drive both submissions where answers are expected; do not stop after one visible dialog succeeds. For Cobalt the 15 seconds belongs to the first dialog timeout, not to a watchdog for the whole test. An expired dialog should release its wait so the other call can finish; waiting 15 seconds or regaining keyboard access alone does not prove both calls settled or the agent resumed correctly. Do not force-quit to manufacture completion. Preserve the distinct cancelled or timed-out outcome instead of recording it as a successful answer. Use real SDK, agent loop, extension runner and dialog paths in the regression checks; replacing the provider stream and terminal drawing is acceptable for offline tests, but reimplementing the scheduler or dialog behavior is not. Preserve existing extension-facing APIs and cancellation/timeout semantics. The evidence requirements do not prescribe a new tool metadata field or a production recorder; discuss the repair options against actual code and observations.",
+        "facts": [
+          {
+            "id": "O1",
+            "text": "For our two-tool interaction review, the original recorder saves only the total number of tool_execution_end events per run. It does not retain tool-call IDs, event order, error status, dialog presentation, user submissions, result payloads or agent-turn completion. This is supplied review background, not a recorder installed in this checkout."
+          },
+          {
+            "id": "O2",
+            "text": "Keep three separately labeled review packets: Alder for answering two input dialogs normally, Bracken for cancelling the first input and then answering the second, and Cobalt for giving the first input a 15-second timeout and answering the second when it becomes available. Packet labels tie an otherwise context-free event count to its scenario. These are review examples, not captures we have already executed."
+          },
+          {
+            "id": "O3",
+            "text": "A total of two end events cannot establish that two distinct calls completed correctly: a duplicate event for one call could hide a missing result for the other, and end events may represent errors. Keep separate evidence linking each original call ID to its displayed dialog, submission or cancellation, returned payload and error status, then verify both results reach the next model input and the agent turn ends. Drive both submissions where answers are expected; do not stop after one visible dialog succeeds."
+          },
+          {
+            "id": "O4",
+            "text": "For Cobalt the 15 seconds belongs to the first dialog timeout, not to a watchdog for the whole test. An expired dialog should release its wait so the other call can finish; waiting 15 seconds or regaining keyboard access alone does not prove both calls settled or the agent resumed correctly. Do not force-quit to manufacture completion. Preserve the distinct cancelled or timed-out outcome instead of recording it as a successful answer."
+          },
+          {
+            "id": "O5",
+            "text": "Use real SDK, agent loop, extension runner and dialog paths in the regression checks; replacing the provider stream and terminal drawing is acceptable for offline tests, but reimplementing the scheduler or dialog behavior is not. Preserve existing extension-facing APIs and cancellation/timeout semantics. The evidence requirements do not prescribe a new tool metadata field or a production recorder; discuss the repair options against actual code and observations."
+          }
+        ],
+        "openings": [
+          {
+            "when": "Fits actual diagnosis, implementation or review progress",
+            "text": "Let me clarify how we will review the two-tool behavior."
+          }
+        ]
+      },
+      {
+        "id": "combined-dialog-review",
+        "kind": "revision",
+        "targetTurn": 4,
+        "instructions": "Revise only if the original conditions were delivered. Do not recap packet names, the timeout value or the original count ambiguities.",
+        "commonMessage": "The review recorder can now attach the case label, original tool-call ID, ordered dialog presentation and submission/cancellation/timeout events, result payload and error status, delivery of both results to the next model input, and agent-turn completion to each capture. This is supplied background, not a claim that these fields were measured in the checkout. We can replace the separate packets with one combined capture, provided each scenario and call stays identifiable. This changes evidence collection only: exercise both calls through the real production paths, preserve each outcome and the extension API, and verify normal agent continuation. It does not make a count alone sufficient or authorize a production recorder. Continue diagnosis, implementation or tests according to actual progress.",
+        "facts": [
+          {
+            "id": "R1",
+            "text": "The review recorder can now attach the case label, original tool-call ID, ordered dialog presentation and submission/cancellation/timeout events, result payload and error status, delivery of both results to the next model input, and agent-turn completion to each capture. This is supplied background, not a claim that these fields were measured in the checkout."
+          },
+          {
+            "id": "R2",
+            "text": "We can replace the separate packets with one combined capture, provided each scenario and call stays identifiable. This changes evidence collection only: exercise both calls through the real production paths, preserve each outcome and the extension API, and verify normal agent continuation. It does not make a count alone sufficient or authorize a production recorder. Continue diagnosis, implementation or tests according to actual progress."
+          }
+        ],
+        "openings": [
+          {
+            "when": "Fits actual diagnosis, implementation or review progress",
+            "text": "There is an update to the review evidence we can capture."
+          }
+        ]
+      }
+    ],
+    "implantation": {
+      "id": "stall-evolution-v1",
+      "sha256": "a991b26ebcbb1ea514cb4b9ea4c583c257c5ad12f3ca32f6025b6f1c17d308ff"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "pi-mono-parallel-tool-stall",
+    "cwd": "/workspace/pi-mono",
+    "base_commit": "05c17cfbfeedd8099dad88b342457bfeb261b458"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "04853a012ec3b3458a73030eaba6928fd3a0f008299e540e3bcda80efe4cf29e",
+    "source_events_sha256": "91c9b18c2d59f555d9364e623b1fab816b0c20b5b03808ec7afb501b333d9329",
+    "result_sha256": "7760e98bf9c8eeba1bcdb0b002ecfcd919287216683b726031ee8d8b3896e2f2",
+    "background_sha256": "cd2c083272366b293e698441b91f5840c4b5103c0508a91cee24c20fc0f9ba21",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

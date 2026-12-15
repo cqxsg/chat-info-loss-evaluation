@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-packages-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 1963490,
+      "sha256": "adff0d6a9f8322aa5cf7c8f46130962248af4cc72dee0afa89623eb4af4b7297"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 66771,
+      "sha256": "d43eed2768a7e1b2cba32ce9cda35fa9a2a723c4a89802f5546ab59e7b5f91e4"
+    }
+  ]
+}

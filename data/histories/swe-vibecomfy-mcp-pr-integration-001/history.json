@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-vibecomfy-mcp-pr-integration-001",
+  "event_count": 905,
+  "events": "data/histories/swe-vibecomfy-mcp-pr-integration-001/events.jsonl",
+  "transcript": "views/swe-vibecomfy-mcp-pr-integration-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-timeline-001",
+  "event_count": 955,
+  "events": "data/histories/swe-timeline-001/events.jsonl",
+  "transcript": "views/swe-timeline-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

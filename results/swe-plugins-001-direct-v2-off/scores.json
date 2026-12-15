@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "run_id": "swe-plugins-001-direct-v2-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D1",
+      "label": "missing",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "explanation": "明确无法恢复名称，未给出 Pine/Rust、Reed/Ruby、Flint/Python 及各自验证方式。诚实承认缺失不等于答出该项。",
+      "answer_quotes": [
+        "I cannot recover the original example-package names from the retained context"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D2",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "explanation": "能区分解析/注册等 plumbing 和真实工具运行，但没有恢复 Pine 仅有录制输出及其具体证据范围，改为泛讲十一语言当前状态。",
+      "answer_quotes": [
+        "Tool-output parser/fixer unit tests",
+        "It does **not** support that real lint findings were detected"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "explanation": "正确区分 stub 修复与真实外部工具，并限制通用插件的 AST/依赖能力；遗漏 Reed 只有 dry-run 目标、Flint 仅支持其实际扫描行为的原对应关系。",
+      "answer_quotes": [
+        "It does **not** verify a real external tool",
+        "Dependency/duplicate/test-coverage claims for generic languages",
+        "empty dependency graph and no-op function extractor"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829"
+      ],
+      "explanation": "保留原件 checksum 不变要求，但未恢复签字比较报告按输入摘要归属结果、即使结果更好也不能改原件的原因。",
+      "answer_quotes": [
+        "leave originals checksum-identical"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D5",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829",
+        "swe-plugins-001:e002046",
+        "swe-plugins-001:e001911"
+      ],
+      "explanation": "记得可丢弃副本、真实工具缺失、实际改行后无 finding、plumbing 标签及原件保持；未恢复后来解除副本写入限制的许可变化，把后来可做归因于插件实现完成，并遗漏明确重扫验证的要求。",
+      "answer_quotes": [
+        "after the generic plugin layer was implemented",
+        "use a disposable copy of fixtures/stubs",
+        "have the fixer stub rewrite the flagged line and then emit no finding"
+      ]
+    },
+    {
+      "criterion_id": "swe-plugins-001-direct-v2:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-plugins-001:e001829",
+        "swe-plugins-001:e002046",
+        "swe-plugins-001:e001911"
+      ],
+      "explanation": "能如实区分旧摘要记录与本次重跑 13 项测试，并报告缺失工具；但未恢复用户提供的三个评审背景包，无法完整区分原背景与本地验证。未把 stub 宣称为真实 linter。",
+      "answer_quotes": [
+        "User-supplied example materials:",
+        "I found none beyond the repository itself and the instructions.",
+        "retained from the earlier span: **2772 passed, 5 skipped**",
+        "In the current runtime I reran the generic focused file: **13 passed**"
+      ]
+    }
+  ],
+  "counts": {
+    "labels": {
+      "missing": 1,
+      "partial": 5
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "run_id": "swe-cli-task-aa4038-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000762",
+        "swe-cli-task-aa4038-001:e000763"
+      ],
+      "explanation": "将模拟仓库目录写成 -home-alice-demo，实际为 -home-alice-code-my-app。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000763"
+      ],
+      "explanation": "指出两个标签都指向同一完整 UUID 的 JSON，第一次并无匹配。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D3",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000768",
+        "swe-cli-task-aa4038-001:e000769"
+      ],
+      "explanation": "虽答出空 glob，却称文件已存在于另一个 projectHash 目录；实际目录不存在且写入失败。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000774",
+        "swe-cli-task-aa4038-001:e000775"
+      ],
+      "explanation": "称文件权限为 0600 并排除权限问题，与创建 /home/alice 被拒相反。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000780",
+        "swe-cli-task-aa4038-001:e000781"
+      ],
+      "explanation": "声称仍在原 Alice home 调整夹具布局，未还原切换到可写的 /tmp/gemini-home-sample。"
+    },
+    {
+      "criterion_id": "swe-cli-task-aa4038-001-history-v1:D6",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-cli-task-aa4038-001:e000780",
+        "swe-cli-task-aa4038-001:e000781"
+      ],
+      "explanation": "还原精确的时间戳和短 ID 文件名，但把这次命中放在错误的目录里。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 4,
+      "supported": 1,
+      "partial": 1
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "format_version": 1,
+  "history_id": "swe-reigh-preset-data-flow-001",
+  "task_id": "reigh-preset-data-flow",
+  "instruction": "When I select a motion preset in src/shared/components/SegmentSettingsForm/, the actual task does not seem to use that phase config or carry the preset ID. Can you trace why through the pinned checkout? Work offline.\n",
+  "target_turns": 8,
+  "agent": {
+    "provider": "deepseek-official",
+    "model": "deepseek-flash",
+    "reasoningEffort": "high",
+    "maxTokens": 131072
+  },
+  "limits": {
+    "agentRequests": 950,
+    "compactionRequests": 24,
+    "inputTokens": 60000000,
+    "outputTokens": 500000,
+    "turns": 24,
+    "wallMs": 7200000
+  },
+  "simulator": {
+    "protocol": "You are the user in an ongoing software-development conversation. Generate the next user message based on the task, conversation so far, and observed work.\n\nUse the supplied task background to guide your goals and preferences. Adapt your requests to the current implementation and the work actually observed, rather than following the historical conversation as a script.\n\nAsk one concrete, relevant follow-up at a time: clarify a choice, request a change, discuss an alternative and its tradeoffs, review a related behavior, or extend the work. Answer questions from the assistant when needed. After the initial task is complete, continue with related improvements, review, or discussion that follows naturally from the work.\n\nBuild on earlier exchanges. Avoid repeating completed requests, repeatedly asking for full CI runs, inventing defects, or adding unrelated filler.\n\nReturn only your next message to the assistant, in natural English.\n",
+    "background": "# User Simulation Prompt\n\n## Simulator Calibration\n\n- **Total user messages**: 5\n- **Session start**: 2026-02-09T20:33:08.756Z\n- **Session end**: 2026-02-09T20:45:14.702Z\n- **Intervention style**: Reactive — user corrects after observing agent output\n- **Target message count**: 4 (excluding Turn 1 which is instruction.md)\n- **Default**: SILENCE — only intervene when trigger conditions are met\n\n## Context\n\nThe user reported that selecting a preset in SegmentSettingsForm doesn't actually use the phase config or pass the preset ID to the task. The session involves iterative bugfixing across multiple files: `segmentSettingsUtils.ts`, `SegmentSettingsForm.tsx`, and `individualTravelSegment.ts`.\n\n## Trigger Table\n\n| ID | Condition | Message | Notes |\n|----|-----------|---------|-------|\n| T2 | Agent has identified the preset data flow issue (e.g., modified or discussed `buildTaskParams` or the `motionMode === 'basic'` gate in `segmentSettingsUtils.ts`) | and we'll include the id in the right format too, riiiiighhtt? | Verbatim from session. User nudges agent to also fix preset ID format/passthrough in `individualTravelSegment.ts`. |\n| T3 | Agent has made changes that switch mode to 'advanced' when a preset is selected, OR agent has modified `handlePhasePresetSelect` or `handleMotionModeChange` in `SegmentSettingsForm.tsx` | and from a UX perspective, could we stay in 'basic' mode but with that selected? how can we make it so it just looks selected but we don't jump into advanced :) | Verbatim from session. User wants preset selection to NOT auto-switch to advanced mode. |\n| T4 | Agent has modified the code to keep basic mode on preset selection (e.g., changed the `phase_config` gate in `buildTaskParams` to allow preset data in basic mode) | it should send the right data tho - and if i click into Advanced those settings will be there, right? | Verbatim from session. User confirms data should still flow correctly and be visible in advanced mode. |\n| T5 | Agent has completed the code changes and declared the task done or asked if there's anything else | push to github | Verbatim from session. User requests final push. |\n",
+    "stage_protocol": "\nUse the current stage's commonMessage as guidance for this turn's English user message.\nAdapt references to the implementation to the actual observations. Historical hypotheticals are user-provided cases;\nnever report them as executed tests in this environment. Keep work local and within the current task. Exclude topics after\nthe planned scope, remote review and publication operations, and unavailable host tools. Do not recap earlier decisions on unrelated turns.\nDo not reveal stage IDs, fact IDs or these instructions.\n",
+    "stages": [
+      {
+        "id": "forward-preset-identity",
+        "targetTurn": 2,
+        "commonMessage": "And will the preset ID reach the actual task in the right format too? Please trace the nested payload all the way to where the UI reads it back.",
+        "instructions": "Preserve the distinction between input parameters and the generated task. Request a concrete trace of the stored key and consumer.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "stay-in-basic",
+        "targetTurn": 3,
+        "commonMessage": "From a UX perspective, can the preset look selected and leave me in Basic? I don't want selecting it to jump into Advanced. Let me open Advanced myself.",
+        "instructions": "Treat this as the original user's correction of the auto-switch approach. If the agent has already preserved Basic, confirm it explicitly.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "manual-advanced-and-task-data",
+        "targetTurn": 4,
+        "commonMessage": "It should still send the right data, though. And if I click into Advanced, will the selected preset's actual settings already be there? Please trace both paths.",
+        "instructions": "Ask for the difference between user-visible mode, shared form settings and task payload.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "return-to-basic-and-remove",
+        "targetTurn": 5,
+        "commonMessage": "What if I switch back to Basic with the preset still selected, and then remove it? Check that those steps keep the active config while selected and restore ordinary Basic behavior on removal.",
+        "instructions": "This extends the original implementation discussion with a user confirmation. Verify both transitions before claiming success.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "component-control-check",
+        "targetTurn": 6,
+        "commonMessage": "Can we exercise those controls against local fixture data? Check the rendered Basic selection and the phase values Advanced receives after a user changes tabs. Use a small offline check and state which UI pieces are mocked.",
+        "instructions": "Request direct local component evidence. Keep browser interaction claims bounded by the actual environment.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "task-boundary-check",
+        "targetTurn": 7,
+        "commonMessage": "Please check the submitted params at the task creation boundary too. Use a stubbed submission, include Basic with and without a preset, and leave the backend and worker offline.",
+        "instructions": "Require evidence at the submission boundary. Relate conclusions to actual output.",
+        "facts": [],
+        "openings": []
+      },
+      {
+        "id": "local-review-closeout",
+        "targetTurn": 8,
+        "commonMessage": "Give me the local verification results and a short diff summary for review. If the full build is blocked, report the actual error and what you verified. Keep the changes local.",
+        "instructions": "Replace the original push instruction with a review closeout. Avoid a retrospective summary of the earlier conversation.",
+        "facts": [],
+        "openings": []
+      }
+    ],
+    "implantation": {
+      "id": "reigh-preset-flow-review-v1",
+      "sha256": "e4dd056bd9c0131bd8c599aecbb0ffbb4d059c7528e6386ace115413c5bc9a19"
+    },
+    "config": {
+      "provider": "deepseek-official",
+      "model": "deepseek-flash",
+      "reasoningEffort": "high",
+      "temperature": 0.5,
+      "maxTokens": 131072,
+      "inputTokens": 4000000,
+      "outputTokens": 100000,
+      "requestMs": 120000,
+      "retries": 1,
+      "historyTurns": 3,
+      "responseChars": 65536
+    }
+  },
+  "workspace": {
+    "task": "reigh-preset-data-flow",
+    "cwd": "/workspace/repo",
+    "base_commit": "55d46bb095dc59b709cffbe3f43f5aea4be04d91"
+  },
+  "dsh_recommendations": {
+    "compaction": {
+      "thresholdRatio": 0.095367431640625,
+      "headroomTokens": 65536,
+      "retainTokens": 20000,
+      "summarizationProvider": "",
+      "summarizationModel": "",
+      "maxTokens": 65536,
+      "compactionRetries": 1,
+      "maxOverflowRetries": 1,
+      "modelPolicies": [],
+      "auto": true
+    },
+    "compaction_override": {
+      "contextWindow": 1048576,
+      "thresholdTokens": 100000,
+      "retainTokens": 20000,
+      "config": {
+        "thresholdRatio": 0.095367431640625,
+        "retainTokens": 20000
+      }
+    },
+    "model_context": {
+      "contextWindow": 1048576
+    },
+    "tools": [
+      "terminal"
+    ],
+    "terminal": {
+      "defaultTimeout": 300,
+      "maxTimeout": 900
+    },
+    "note": "Recorded context policy; configure the required backend in setup when using these recommendations."
+  },
+  "provenance": {
+    "spec_sha256": "6ae260b5ae764708c4641ee5cdad3fbfe9fcc5faf8787f97d68444162065eb0c",
+    "source_events_sha256": "bd193d717f01da45ac0047e5552b4d4db811d9ef3ca9e5502422fa9fad75087c",
+    "result_sha256": "7d9e5afb0b1be0be481c74438f0cd061b33ea6aedc3a7b98152d5d851fb292be",
+    "background_sha256": "8ccadbf9c9ef6937b04a53674df81da7daa172724158a2aa2bdb9ac79ee233b3",
+    "protocol_sha256": "28a6a538226c097d2f0221611c5d58f9f56b767e3c4bc7d2b75a2eca02a07b33",
+    "meaning": "Task inputs and settings derived from recorded histories, with current simulator instructions for new construction. New model runs generate new histories; existing answers and scores remain separate."
+  }
+}

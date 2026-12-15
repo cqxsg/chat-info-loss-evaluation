@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "history_id": "swe-checkpoint-001",
+  "event_count": 476,
+  "events": "data/histories/swe-checkpoint-001/events.jsonl",
+  "transcript": "views/swe-checkpoint-001/transcript.md",
+  "construction": "Task interaction with a simulated user and authored historical background; not an unmodified human conversation.",
+  "attachments": []
+}

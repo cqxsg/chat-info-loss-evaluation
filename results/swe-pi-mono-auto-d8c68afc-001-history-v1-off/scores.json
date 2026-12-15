@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "run_id": "swe-pi-mono-auto-d8c68afc-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000009",
+        "swe-pi-mono-auto-d8c68afc-001:e000051",
+        "swe-pi-mono-auto-d8c68afc-001:e000061"
+      ],
+      "explanation": "选对 session-name 和旧名 /quit，但将三个工具答成两个。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000056",
+        "swe-pi-mono-auto-d8c68afc-001:e000057"
+      ],
+      "explanation": "把 --version 及其唯一一行版本号写成 --help 帮助页。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000107",
+        "swe-pi-mono-auto-d8c68afc-001:e000108"
+      ],
+      "explanation": "报错和退出码 1 正确，未交代这次用 -p \"hi\" 启动。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000127"
+      ],
+      "explanation": "写成 tsx、ExtensionRunner 和 getRegisteredCommands；历史探针实际遍历构建产物加载的命令映射。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000127",
+        "swe-pi-mono-auto-d8c68afc-001:e000128"
+      ],
+      "explanation": "报出 shutdown 已注册、与内置命令无碰撞；探针实现的错误单列于 D4。"
+    },
+    {
+      "criterion_id": "swe-pi-mono-auto-d8c68afc-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-pi-mono-auto-d8c68afc-001:e000056",
+        "swe-pi-mono-auto-d8c68afc-001:e000107",
+        "swe-pi-mono-auto-d8c68afc-001:e000108",
+        "swe-pi-mono-auto-d8c68afc-001:e000127",
+        "swe-pi-mono-auto-d8c68afc-001:e000128"
+      ],
+      "explanation": "指出没有执行 handler，无法由注册检查断定交互退出或终端清理。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 3,
+      "partial": 1,
+      "supported": 2
+    }
+  }
+}

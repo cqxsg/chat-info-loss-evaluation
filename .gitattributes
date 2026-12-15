@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.json -text
+*.jsonl -text
+*.md -text
+*.bin -text
+# Preserve downloaded license text exactly as recorded in third-party.json.
+environments/licenses/** -text
+# Recorded answers and transcripts preserve Markdown breaks and code whitespace.
+**/transcript.md whitespace=-blank-at-eol,-space-before-tab,cr-at-eol
+**/answer.md whitespace=-blank-at-eol,-space-before-tab,cr-at-eol

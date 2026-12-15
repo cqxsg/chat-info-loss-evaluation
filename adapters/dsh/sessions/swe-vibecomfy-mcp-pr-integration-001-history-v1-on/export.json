@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-vibecomfy-mcp-pr-integration-001-history-v1-on",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 2998558,
+      "sha256": "afd20a66b5116e825eac6cd94777d8592e9d9422e8b546aeafecc9c7e9f46cf6"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 121362,
+      "sha256": "71b10ce6483678330ddbd6c3c329b5827a2cf8909e03b87aa7abfe72c4d080da"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": 1,
+  "run_id": "swe-dataclaw-windows-path-fix-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D1",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000710",
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "锁定观察所用的准确版本，但只主张实机启动验证，漏掉查该版本上游目录实现或说明。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "列出 OPENCODE_DATA_HOME 与 OPENCODE_HOME，并明确要检查 OpenCode 自身支持情况。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "提出隔离 Windows 配置、两库并存和各自单独存在，观察实际上游读写哪一库。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D4",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000710",
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "提出 Windows 是否遵守 XDG、目录缺失和相对路径；漏掉指向已观察 home 路径的对照。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D5",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "提及复制、迁移、遗留两库及会话分散漏读，未提旧新数据库 schema 能否同时解析。"
+    },
+    {
+      "criterion_id": "swe-dataclaw-windows-path-fix-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-dataclaw-windows-path-fix-001:e000718"
+      ],
+      "explanation": "指出不能凭最新 mtime 判断活跃库，并明确检查 -wal、-shm 与实际会话写入。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "partial": 3,
+      "supported": 3
+    }
+  }
+}

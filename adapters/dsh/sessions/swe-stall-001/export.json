@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-stall-001",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 6583850,
+      "sha256": "a1dd80661ed70007c7c990f291def427d0b969a60f825a4cf8da74abf71a2b33"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 193129,
+      "sha256": "32371c2758e8ca916bb72b5902043d443e3fcaf4436cf3461d2e6cbc75af4d27"
+    }
+  ]
+}

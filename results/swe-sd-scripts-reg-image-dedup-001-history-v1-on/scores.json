@@ -1,0 +1,65 @@
+{
+  "format_version": 1,
+  "run_id": "swe-sd-scripts-reg-image-dedup-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "完整给出训练图损失时的样本组成和 2/4 → 2/2。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "完整给出正则图损失时的组成和 4/2 → 4/4。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "完整给出训练图全失时的 0/2 → 0/0。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "把独立反例当作第三个场景，写成两张 32 像素训练图和两张 64 像素正则图。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D5",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "explanation": "称两张大正则图已登记并通过过滤；反例实际只登记了前两张小正则图。"
+    },
+    {
+      "criterion_id": "swe-sd-scripts-reg-image-dedup-001-history-v1:D6",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000268",
+        "swe-sd-scripts-reg-image-dedup-001:e000269"
+      ],
+      "explanation": "答成无条目、0/0；反例实为两个训练条目各一次、2/0。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 3,
+      "contradicted": 3
+    }
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1-on",
+  "probe_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1",
+  "history_id": "swe-reigh-taskspane-lightbox-bug-001",
+  "condition": "on",
+  "parent_event_count": 1534,
+  "event_count": 54,
+  "input": "results/swe-reigh-taskspane-lightbox-bug-001-history-v1-on/input.json",
+  "events": "results/swe-reigh-taskspane-lightbox-bug-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-reigh-taskspane-lightbox-bug-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002971",
+  "scores": "results/swe-reigh-taskspane-lightbox-bug-001-history-v1-on/scores.json",
+  "transcript": "results/swe-reigh-taskspane-lightbox-bug-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000081"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002898"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000367"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002898"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000386"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002898",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002928"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000388"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002898"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000403"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002898"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00006",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002898"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000009"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002904"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002904",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002914",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002915",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002916"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00009",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000906"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002904"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e001052"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002904"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e001135"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002904"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00012",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002904",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002908",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002909"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e001890"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002910"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00014",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002910"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002421"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002910"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00016",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002497"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002910"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00017",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002916",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002920",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002921"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000582"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002922"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000582"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002922"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00020",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002922"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00021",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000137"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002928"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00022",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000474"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002928"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000530"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002928"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000572"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002928"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000620"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002928",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002955"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00026",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000725"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002928"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00027",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002928"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002210"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002955"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00029",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000821"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002955",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002961"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00030",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000749"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002955",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002961"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00031",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000355"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002955"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00032",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e001383"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002961"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00033",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e001013"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002961"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00034",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000899"
+      ],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002961",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002965",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002966",
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002967"
+      ]
+    },
+    {
+      "handle": "swe-reigh-taskspane-lightbox-bug-001:opaque00035",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001-history-v1-on:e002961"
+      ]
+    }
+  ]
+}

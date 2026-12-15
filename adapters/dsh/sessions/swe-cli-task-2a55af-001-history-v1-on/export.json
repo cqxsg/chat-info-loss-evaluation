@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "session_id": "swe-cli-task-2a55af-001-history-v1-on",
+  "files": [
+    {
+      "path": "session.v4.jsonl",
+      "bytes": 7723577,
+      "sha256": "0c2afc9eb9efd61f05804ec0f35022d2b7aa75234c5092821bd8b9e563e62954"
+    },
+    {
+      "path": "mapping.json",
+      "bytes": 304309,
+      "sha256": "3e2a97d2bf83730936713dd9e4719008c4b0c041b8a4118f7b3711bc66ee447c"
+    }
+  ]
+}

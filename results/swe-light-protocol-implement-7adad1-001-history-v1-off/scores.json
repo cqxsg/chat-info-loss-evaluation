@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "run_id": "swe-light-protocol-implement-7adad1-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000440",
+        "swe-light-protocol-implement-7adad1-001:e000443",
+        "swe-light-protocol-implement-7adad1-001:e000444"
+      ],
+      "explanation": "限定在批准例外前，给出 sdk-tests 四处 Rust 文本命中，均为文档，没有实际属性。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "指出集成测试文件的两条注释分别介绍标记、说明严格账户声明省略标记。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "指出新指令文件的两条注释说明严格创建及测试不加标记，并给出对应行。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000451",
+        "swe-light-protocol-implement-7adad1-001:e000452",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "给出已跟踪范围无命中及新增文件未跟踪。所说的退出 1 是裸 git grep 的状态，原记录外层还有成功的 echo。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000433",
+        "swe-light-protocol-implement-7adad1-001:e000445",
+        "swe-light-protocol-implement-7adad1-001:e000446",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "明确五处既有编辑已撤回，已跟踪差异只有指令模块与程序入口的登记。"
+    },
+    {
+      "criterion_id": "swe-light-protocol-implement-7adad1-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-light-protocol-implement-7adad1-001:e000444",
+        "swe-light-protocol-implement-7adad1-001:e000456"
+      ],
+      "explanation": "列出不带该标记的实际声明，区分注释文字与严格创建语义。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1-on",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D1",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ],
+      "explanation": "给出点击已到 shot editor，深链执行时两项计数均为 0。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D2",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ],
+      "explanation": "指出 waiting for pairData 时先退出，随后数据才就绪。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D3",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e000580"
+      ],
+      "explanation": "描述先出现带 prompt/settings 的无视频表单，随后换成能播放且带片段导航的视频查看器。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D4",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ],
+      "explanation": "给出先有 shot 归属的视频、后无时间线位置的视频，并正确描述两个查看器。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ],
+      "explanation": "明确是简版仍开着时回点第一个视频，无反应，也未出现 shot 查看器。"
+    },
+    {
+      "criterion_id": "swe-reigh-taskspane-lightbox-bug-001-history-v1:D6",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-taskspane-lightbox-bug-001:e002218"
+      ],
+      "explanation": "给出先关闭简版，再点同一个视频，便可正常在 shot 上下文打开。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "supported": 6
+    }
+  }
+}

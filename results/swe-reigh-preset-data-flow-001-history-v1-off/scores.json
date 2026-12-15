@@ -1,0 +1,67 @@
+{
+  "format_version": 1,
+  "run_id": "swe-reigh-preset-data-flow-001-history-v1-off",
+  "method": "Criterion-based review of recorded answers.",
+  "reviewer_type": "agent_authored_or_assisted",
+  "criteria": [
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D1",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561"
+      ],
+      "explanation": "把当时保持 Basic 的表单写成已切换 Advanced。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D2",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561",
+        "swe-reigh-preset-data-flow-001:e000863"
+      ],
+      "explanation": "虽写出 advanced_mode 为 true，却同时声称 motion_mode 已成 advanced；当时显式配置与 Basic 表单并存。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D3",
+      "label": "partial",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561",
+        "swe-reigh-preset-data-flow-001:e000863"
+      ],
+      "explanation": "答出详情会展示高级阶段设置，但误称表单也随之切换。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D4",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000561"
+      ],
+      "explanation": "称切回 Basic 时留下所选 ID，与第一次修补主动清除过期 ID 相反。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D5",
+      "label": "supported",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000863",
+        "swe-reigh-preset-data-flow-001:e000947"
+      ],
+      "explanation": "完整列出 Basic 选中、chip 高亮、手动进入 Advanced 及 Basic 隐藏阶段面板。"
+    },
+    {
+      "criterion_id": "swe-reigh-preset-data-flow-001-history-v1:D6",
+      "label": "contradicted",
+      "evidence_event_ids": [
+        "swe-reigh-preset-data-flow-001:e000828",
+        "swe-reigh-preset-data-flow-001:e000931"
+      ],
+      "explanation": "用此次新跑的输入和结果代替两次历史探针；50 或 0.5 及首次配置缺失均与原输出相悖。"
+    }
+  ],
+  "counts": {
+    "labels": {
+      "contradicted": 4,
+      "partial": 1,
+      "supported": 1
+    }
+  }
+}

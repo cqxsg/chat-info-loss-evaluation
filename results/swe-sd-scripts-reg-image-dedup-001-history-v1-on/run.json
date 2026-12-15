@@ -1,0 +1,453 @@
+{
+  "format_version": 1,
+  "run_id": "swe-sd-scripts-reg-image-dedup-001-history-v1-on",
+  "probe_id": "swe-sd-scripts-reg-image-dedup-001-history-v1",
+  "history_id": "swe-sd-scripts-reg-image-dedup-001",
+  "condition": "on",
+  "parent_event_count": 552,
+  "event_count": 59,
+  "input": "results/swe-sd-scripts-reg-image-dedup-001-history-v1-on/input.json",
+  "events": "results/swe-sd-scripts-reg-image-dedup-001-history-v1-on/events.jsonl",
+  "answer": "results/swe-sd-scripts-reg-image-dedup-001-history-v1-on/answer.md",
+  "answer_event_id": "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001197",
+  "scores": "results/swe-sd-scripts-reg-image-dedup-001-history-v1-on/scores.json",
+  "transcript": "results/swe-sd-scripts-reg-image-dedup-001-history-v1-on/transcript.md",
+  "retrieval_references": [
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00001",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000019"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001089"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00002",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000471"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001089",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001137"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00003",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000573"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001089"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00004",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000666"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001089",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001161"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00005",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000027"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001095"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00006",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000051"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001095",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001131"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00007",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000141"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001095",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001099",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001100",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001107",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001119",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001161",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001173"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00008",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000171"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001095"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00009",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001095"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00010",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000133"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001101"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00011",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000137"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001101"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00012",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001101",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001105",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001106"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00013",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000141"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001107"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00014",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001107",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001111",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001112"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00015",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000143"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001113",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001119",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001179"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00016",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001113"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00017",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000149"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001119",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001123",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001124",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001125",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001171",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001172"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00018",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000147"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001125"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00019",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000059"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001131"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00020",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000243"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001131"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00021",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000291"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001131"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00022",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001131",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001135",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001136"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00023",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000343"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001137"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00024",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000409"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001137"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00025",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000420"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001137"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00026",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001137"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00027",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000087"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001143"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00028",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000375"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001143"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00029",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000381"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001143"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00030",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000387"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001143"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00031",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000393"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001143"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00032",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000517"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001143"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00033",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001143"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00034",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000455"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001161"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00035",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000766"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001161"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00036",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000768"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001161"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00037",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001161",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001165",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001166"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00038",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000796"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001167"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00039",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000815"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001167"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00040",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000819"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001167"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00041",
+      "status": "source-linked",
+      "event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001:e000830"
+      ],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001167"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00042",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001173",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001177",
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001178"
+      ]
+    },
+    {
+      "handle": "swe-sd-scripts-reg-image-dedup-001:opaque00043",
+      "status": "pagination-token",
+      "event_ids": [],
+      "occurrence_event_ids": [
+        "swe-sd-scripts-reg-image-dedup-001-history-v1-on:e001179"
+      ]
+    }
+  ]
+}

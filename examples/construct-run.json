@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "history_id": "swe-checkpoint-001",
+  "condition": "synthetic",
+  "recipe": "../construction/recipes/swe-checkpoint-001.json",
+  "executor": {
+    "command": ["node", "construct-command.mjs"],
+    "timeout_ms": 30000
+  }
+}

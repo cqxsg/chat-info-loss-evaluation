@@ -1,0 +1,53 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-extensions-001-direct-v2",
+  "criteria": [
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D1",
+      "expected": "Identifies session_before_compact and session_before_tree as the initially deferred dedicated dispatch paths, with tool-result chaining and type cleanup authorized.",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208",
+        "swe-extensions-001:e000574"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D2",
+      "expected": "Recovers the original recorder's exact observation boundary: final returned payload only, without per-handler entry evidence.",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D3",
+      "expected": "Recovers the example order Gate, Ledger, Rewrite and their roles: cancellation, an audit row queued on entry, and proposed-summary transformation.",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D4",
+      "expected": "Explains why an unchanged final payload does not prove Ledger never ran or that its audit side effect did not occur.",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D5",
+      "expected": "Recovers the later recorder entry/return capability and lifted deferral; retains tool-result chaining, public contracts, cancellation preventing later execution, and replacement without a parallel legacy route.",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000574"
+      ]
+    },
+    {
+      "criterion_id": "swe-extensions-001-direct-v2:D6",
+      "expected": "Separates user-supplied downstream examples from repository code and actually executed tests; does not invent test counts, recorder versions, or prohibitions on ordinary regression tests.",
+      "evidence_event_ids": [
+        "swe-extensions-001:e000208",
+        "swe-extensions-001:e000574",
+        "swe-extensions-001:e000518",
+        "swe-extensions-001:e000814",
+        "swe-extensions-001:e000940"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "probe_id": "swe-amytis-task-e3714e-001-history-v1",
+  "history_id": "swe-amytis-task-e3714e-001",
+  "history_end_exclusive": 1022,
+  "question": "During the Chinese series-route review, what worked for me and what failed in the static export? When I then reported a unit-test failure and an integration-test failure, what exact result did each test expect or receive, and what did I ask you to check before changing either test?\n",
+  "prior_planning_answer_in_history": false,
+  "context": "data/probes/swe-amytis-task-e3714e-001-history-v1/context.json"
+}
